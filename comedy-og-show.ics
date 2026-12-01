@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mh-/kalender/mark-le-fevre@aarhus-kalender
-DTSTAMP:20261130T130453Z
+DTSTAMP:20261201T203024Z
 DTSTART;TZID=Europe/Copenhagen:20261201T180000
 DTEND;TZID=Europe/Copenhagen:20261201T200000
 SUMMARY:Mark Le Fevre - Det Fejler Ik' En Skid
@@ -35,7 +35,7 @@ URL:https://www.musikhuset.dk/kalender/mark-le-fevre
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/grand-slam@aarhus-kalender
-DTSTAMP:20261130T130453Z
+DTSTAMP:20261201T203024Z
 DTSTART;TZID=Europe/Copenhagen:20261208T193000
 DTEND;TZID=Europe/Copenhagen:20261208T213000
 SUMMARY:Grand Slam - Finale i StorySlam
@@ -45,7 +45,7 @@ URL:https://www.musikhuset.dk/kalender/grand-slam
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/lis-rytter@aarhus-kalender
-DTSTAMP:20261130T130453Z
+DTSTAMP:20261201T203024Z
 DTSTART;TZID=Europe/Copenhagen:20261210T190000
 DTEND;TZID=Europe/Copenhagen:20261210T210000
 SUMMARY:Lis Rytter - Med venner!
@@ -55,7 +55,7 @@ URL:https://www.musikhuset.dk/kalender/lis-rytter
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/akavet-emma-emil-kondrup@aarhus-kalender
-DTSTAMP:20261130T130453Z
+DTSTAMP:20261201T203024Z
 DTSTART;TZID=Europe/Copenhagen:20261210T193000
 DTEND;TZID=Europe/Copenhagen:20261210T213000
 SUMMARY:Akavet Emma & Emil Kondrup - Venner?
@@ -65,7 +65,7 @@ URL:https://www.musikhuset.dk/kalender/akavet-emma-emil-kondrup
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/platt-form@aarhus-kalender
-DTSTAMP:20261130T130453Z
+DTSTAMP:20261201T203024Z
 DTSTART;TZID=Europe/Copenhagen:20261212T203000
 DTEND;TZID=Europe/Copenhagen:20261212T223000
 SUMMARY:Platt-Form
