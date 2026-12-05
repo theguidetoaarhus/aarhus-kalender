@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mh-/kalender/grand-slam@aarhus-kalender
-DTSTAMP:20261204T040235Z
+DTSTAMP:20261205T113954Z
 DTSTART;TZID=Europe/Copenhagen:20261208T193000
 DTEND;TZID=Europe/Copenhagen:20261208T213000
 SUMMARY:Grand Slam - Finale i StorySlam
@@ -35,7 +35,7 @@ URL:https://www.musikhuset.dk/kalender/grand-slam
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/lis-rytter@aarhus-kalender
-DTSTAMP:20261204T040235Z
+DTSTAMP:20261205T113954Z
 DTSTART;TZID=Europe/Copenhagen:20261210T190000
 DTEND;TZID=Europe/Copenhagen:20261210T210000
 SUMMARY:Lis Rytter - Med venner!
@@ -45,7 +45,7 @@ URL:https://www.musikhuset.dk/kalender/lis-rytter
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/akavet-emma-emil-kondrup@aarhus-kalender
-DTSTAMP:20261204T040235Z
+DTSTAMP:20261205T113954Z
 DTSTART;TZID=Europe/Copenhagen:20261210T193000
 DTEND;TZID=Europe/Copenhagen:20261210T213000
 SUMMARY:Akavet Emma & Emil Kondrup - Venner?
@@ -55,12 +55,22 @@ URL:https://www.musikhuset.dk/kalender/akavet-emma-emil-kondrup
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/platt-form@aarhus-kalender
-DTSTAMP:20261204T040235Z
+DTSTAMP:20261205T113954Z
 DTSTART;TZID=Europe/Copenhagen:20261212T203000
 DTEND;TZID=Europe/Copenhagen:20261212T223000
 SUMMARY:Platt-Form
 LOCATION:Musikhuset Aarhus
 CATEGORIES:Comedy & Show\,Musikhuset Aarhus
 URL:https://www.musikhuset.dk/kalender/platt-form
+END:VEVENT
+BEGIN:VEVENT
+UID:mh-/kalender/livet-ifolge-emil-thomas@aarhus-kalender
+DTSTAMP:20261205T113954Z
+DTSTART;TZID=Europe/Copenhagen:20261217T200000
+DTEND;TZID=Europe/Copenhagen:20261217T220000
+SUMMARY:Livet ifølge Emil & Thomas
+LOCATION:Musikhuset Aarhus
+CATEGORIES:Comedy & Show\,Musikhuset Aarhus
+URL:https://www.musikhuset.dk/kalender/livet-ifolge-emil-thomas
 END:VEVENT
 END:VCALENDAR
