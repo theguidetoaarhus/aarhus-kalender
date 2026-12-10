@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mh-/kalender/lis-rytter@aarhus-kalender
-DTSTAMP:20261209T160322Z
+DTSTAMP:20261210T174645Z
 DTSTART;TZID=Europe/Copenhagen:20261210T190000
 DTEND;TZID=Europe/Copenhagen:20261210T210000
 SUMMARY:Lis Rytter - Med venner!
@@ -35,7 +35,7 @@ URL:https://www.musikhuset.dk/kalender/lis-rytter
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/akavet-emma-emil-kondrup@aarhus-kalender
-DTSTAMP:20261209T160322Z
+DTSTAMP:20261210T174645Z
 DTSTART;TZID=Europe/Copenhagen:20261210T193000
 DTEND;TZID=Europe/Copenhagen:20261210T213000
 SUMMARY:Akavet Emma & Emil Kondrup - Venner?
@@ -45,7 +45,7 @@ URL:https://www.musikhuset.dk/kalender/akavet-emma-emil-kondrup
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/platt-form@aarhus-kalender
-DTSTAMP:20261209T160322Z
+DTSTAMP:20261210T174645Z
 DTSTART;TZID=Europe/Copenhagen:20261212T203000
 DTEND;TZID=Europe/Copenhagen:20261212T223000
 SUMMARY:Platt-Form
@@ -55,7 +55,7 @@ URL:https://www.musikhuset.dk/kalender/platt-form
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/livet-ifolge-emil-thomas@aarhus-kalender
-DTSTAMP:20261209T160322Z
+DTSTAMP:20261210T174645Z
 DTSTART;TZID=Europe/Copenhagen:20261217T200000
 DTEND;TZID=Europe/Copenhagen:20261217T220000
 SUMMARY:Livet ifølge Emil & Thomas
@@ -65,12 +65,22 @@ URL:https://www.musikhuset.dk/kalender/livet-ifolge-emil-thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/grin-til-gavn@aarhus-kalender
-DTSTAMP:20261209T160322Z
+DTSTAMP:20261210T174645Z
 DTSTART;TZID=Europe/Copenhagen:20261227T150000
 DTEND;TZID=Europe/Copenhagen:20261227T170000
 SUMMARY:Grin til Gavn - Red Barnet comedyshow
 LOCATION:Musikhuset Aarhus
 CATEGORIES:Comedy & Show\,Musikhuset Aarhus
 URL:https://www.musikhuset.dk/kalender/grin-til-gavn
+END:VEVENT
+BEGIN:VEVENT
+UID:mh-/kalender/rasmus-wallbridge@aarhus-kalender
+DTSTAMP:20261210T174645Z
+DTSTART;TZID=Europe/Copenhagen:20270108T183000
+DTEND;TZID=Europe/Copenhagen:20270108T203000
+SUMMARY:Rasmus Wallbridge - Små Sensationer
+LOCATION:Musikhuset Aarhus
+CATEGORIES:Comedy & Show\,Musikhuset Aarhus
+URL:https://www.musikhuset.dk/kalender/rasmus-wallbridge
 END:VEVENT
 END:VCALENDAR
