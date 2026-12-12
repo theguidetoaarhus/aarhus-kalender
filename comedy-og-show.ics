@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mh-/kalender/platt-form@aarhus-kalender
-DTSTAMP:20261211T190758Z
+DTSTAMP:20261212T174543Z
 DTSTART;TZID=Europe/Copenhagen:20261212T203000
 DTEND;TZID=Europe/Copenhagen:20261212T223000
 SUMMARY:Platt-Form
@@ -35,7 +35,7 @@ URL:https://www.musikhuset.dk/kalender/platt-form
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/livet-ifolge-emil-thomas@aarhus-kalender
-DTSTAMP:20261211T190758Z
+DTSTAMP:20261212T174543Z
 DTSTART;TZID=Europe/Copenhagen:20261217T200000
 DTEND;TZID=Europe/Copenhagen:20261217T220000
 SUMMARY:Livet ifølge Emil & Thomas
@@ -45,7 +45,7 @@ URL:https://www.musikhuset.dk/kalender/livet-ifolge-emil-thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/grin-til-gavn@aarhus-kalender
-DTSTAMP:20261211T190758Z
+DTSTAMP:20261212T174543Z
 DTSTART;TZID=Europe/Copenhagen:20261227T150000
 DTEND;TZID=Europe/Copenhagen:20261227T170000
 SUMMARY:Grin til Gavn - Red Barnet comedyshow
@@ -55,7 +55,7 @@ URL:https://www.musikhuset.dk/kalender/grin-til-gavn
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/rasmus-wallbridge@aarhus-kalender
-DTSTAMP:20261211T190758Z
+DTSTAMP:20261212T174543Z
 DTSTART;TZID=Europe/Copenhagen:20270108T183000
 DTEND;TZID=Europe/Copenhagen:20270108T203000
 SUMMARY:Rasmus Wallbridge - Små Sensationer
