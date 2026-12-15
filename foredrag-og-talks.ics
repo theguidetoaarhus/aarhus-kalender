@@ -24,19 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mh-/kalender/maria-osterby-elleby@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261214T190000
-DTEND;TZID=Europe/Copenhagen:20261214T210000
-SUMMARY:Maria Østerby Elleby - På heksejagt i historien
-LOCATION:Musikhuset Aarhus
-CATEGORIES:Foredrag & Talks\,Musikhuset Aarhus
-URL:https://www.musikhuset.dk/kalender/maria-osterby-elleby
-END:VEVENT
-BEGIN:VEVENT
 UID:gb-find-roen-og-dit-kreative-flow-suminagashi-workshop-2@aarhus-kalende
  r
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Find roen og dit kreative flow: Suminagashi Workshop
@@ -46,84 +36,8 @@ URL:https://godsbanen.dk/kalender/find-roen-og-dit-kreative-flow-suminagash
  i-workshop-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:aakb-lystrup-bibliotek-arrangementer-litteratur-faelleslaesning-pa-lyst
- rup-bibliotek-2026-12-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T100000
-DTEND;TZID=Europe/Copenhagen:20261215T113000
-SUMMARY:Fælleslæsning på Lystrup Bibliotek
-LOCATION:Lystrup Bibliotek
-CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/litteratur/faellesl
- aesning-pa-lystrup-bibliotek/2026-12-15
-END:VEVENT
-BEGIN:VEVENT
-UID:dokk1-2879478@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T130000
-DTEND;TZID=Europe/Copenhagen:20261215T150000
-SUMMARY:Spis-dyrk-skab-Lab
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/spisdyrkskablab-16
-END:VEVENT
-BEGIN:VEVENT
-UID:dokk1-2879547@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T130000
-DTEND;TZID=Europe/Copenhagen:20261215T150000
-SUMMARY:Åben Spire - tirsdag
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/aaben-spire-tirsdag-7
-END:VEVENT
-BEGIN:VEVENT
-UID:aakb-solbjerg-bibliotek-arrangementer-viden-og-demokrati-solbjerg-og-om
- egns-lokalhistoriske-arkiv-35@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T150000
-DTEND;TZID=Europe/Copenhagen:20261215T170000
-SUMMARY:Solbjerg og Omegns Lokalhistoriske Arkiv
-LOCATION:Solbjerg Bibliotek
-CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/viden-og-demokrati
- /solbjerg-og-omegns-lokalhistoriske-arkiv-35
-END:VEVENT
-BEGIN:VEVENT
-UID:aakb-gellerup-bibliotek-arrangementer-litteratur-tekst-til-tiden-2026-1
- 2-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T160000
-DTEND;TZID=Europe/Copenhagen:20261215T180000
-SUMMARY:Tekst til tiden
-LOCATION:Gellerup Bibliotek
-CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/litteratur/tekst-t
- il-tiden/2026-12-15
-END:VEVENT
-BEGIN:VEVENT
-UID:dokk1-2879495@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T161500
-DTEND;TZID=Europe/Copenhagen:20261215T181500
-SUMMARY:Studenterrådets Retshjælp
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-99
-END:VEVENT
-BEGIN:VEVENT
-UID:dokk1-2879317@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261215T163000
-DTEND;TZID=Europe/Copenhagen:20261215T180000
-SUMMARY:Fully booked! English Book Clubs at Dokk1
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-19
-END:VEVENT
-BEGIN:VEVENT
-UID:hk-20261215-65854934@aarhus-kalender
-DTSTAMP:20261214T182820Z
+UID:hk-20261215-32967334@aarhus-kalender
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261215T190000
 DTEND;TZID=Europe/Copenhagen:20261215T210000
 SUMMARY:Foredrag med Svend Brinkmann ‘Meningen med det hele’ hos Herman
@@ -136,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-vejlby-risskov-
  lokalhistoriske-arkiv-2026-12-16@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261216T090000
 DTEND;TZID=Europe/Copenhagen:20261216T120000
 SUMMARY:Vejlby-Risskov Lokalhistoriske Arkiv
@@ -147,7 +61,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2875552@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261216T100000
 DTEND;TZID=Europe/Copenhagen:20261216T120000
 SUMMARY:AppsCafé
@@ -157,7 +71,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879544@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261216T140000
 DTEND;TZID=Europe/Copenhagen:20261216T160000
 SUMMARY:Ventemaskinen
@@ -168,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2026-12-16@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261216T140000
 DTEND;TZID=Europe/Copenhagen:20261216T163000
 SUMMARY:Lektiecafé
@@ -180,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-litteratur-litteraturvandring-jul
  eudgaven@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261216T150000
 DTEND;TZID=Europe/Copenhagen:20261216T160000
 SUMMARY:Litteraturvandring: Juleudgaven
@@ -191,7 +105,7 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/litteratur/littera
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2878984@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261216T170000
 DTEND;TZID=Europe/Copenhagen:20261216T200000
 SUMMARY:The environments of refugee camps in Europe: between control and em
@@ -203,7 +117,7 @@ URL:https://dokk1.dk/det-sker/environments-refugee-camps-europe-between-con
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879548@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T100000
 DTEND;TZID=Europe/Copenhagen:20261217T113000
 SUMMARY:Åben Spire - torsdag
@@ -213,7 +127,7 @@ URL:https://dokk1.dk/det-sker/aaben-spire-torsdag-9
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2875553@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T100000
 DTEND;TZID=Europe/Copenhagen:20261217T120000
 SUMMARY:AppsCafé
@@ -224,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2026
  -12-17@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T100000
 DTEND;TZID=Europe/Copenhagen:20261217T110000
 SUMMARY:Åbys IT-café
@@ -236,7 +150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-litteratur-faelleslaesning-2026-1
  2-17@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T133000
 DTEND;TZID=Europe/Copenhagen:20261217T143000
 SUMMARY:Fælleslæsning
@@ -248,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-viby-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe-pa-
  viby-bibliotek-2026-12-17@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T140000
 DTEND;TZID=Europe/Copenhagen:20261217T153000
 SUMMARY:Digital Café på Viby Bibliotek
@@ -260,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-trige-kombi-bibliotek-arrangementer-viden-og-demokrati-trige-olste
  d-lokalhistoriske-arkiv-2026-12-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T150000
 DTEND;TZID=Europe/Copenhagen:20261217T163000
 SUMMARY:Trige-Ølsted Lokalhistoriske Arkiv
@@ -271,7 +185,7 @@ URL:https://www.aakb.dk/trige-kombi-bibliotek/arrangementer/viden-og-demokr
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879421@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T160000
 DTEND;TZID=Europe/Copenhagen:20261217T180000
 SUMMARY:Matematikcafe
@@ -281,7 +195,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-51
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879556@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T160000
 DTEND;TZID=Europe/Copenhagen:20261217T180000
 SUMMARY:Åndelig oprustning - mød Svend Brinkmann\, Thomas Aastrup Rømer 
@@ -293,7 +207,7 @@ URL:https://dokk1.dk/det-sker/aandelig-oprustning-moed-svend-brinkmann-thom
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879502@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261217T161500
 DTEND;TZID=Europe/Copenhagen:20261217T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -304,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2026-12-21@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261221T100000
 DTEND;TZID=Europe/Copenhagen:20261221T120000
 SUMMARY:Digital Café
@@ -316,7 +230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-hjaelp-og-vejledning-gellerups-it
  -mandage-2026-12-21@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261221T110000
 DTEND;TZID=Europe/Copenhagen:20261221T130000
 SUMMARY:Gellerups IT-mandage
@@ -326,21 +240,9 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/hjaelp-og-vejledni
  ng/gellerups-it-mandage/2026-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2026-
- 12-21@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261221T140000
-DTEND;TZID=Europe/Copenhagen:20261221T160000
-SUMMARY:Sprogcafé
-LOCATION:Risskov Bibliotek
-CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
- sprogcafe/2026-12-21
-END:VEVENT
-BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2026-12-21@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261221T150000
 DTEND;TZID=Europe/Copenhagen:20261221T170000
 SUMMARY:Lokalhistoriske Samling
@@ -351,7 +253,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879340@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261223T110000
 DTEND;TZID=Europe/Copenhagen:20261223T120000
 SUMMARY:Højtlæsning fra Dickens' "Et Juleeventyr" (mest for voksne)
@@ -363,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-hjaelp-og-vejledning-gellerups-it
  -mandage-2026-12-28@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20261228T110000
 DTEND;TZID=Europe/Copenhagen:20261228T130000
 SUMMARY:Gellerups IT-mandage
@@ -373,21 +275,9 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/hjaelp-og-vejledni
  ng/gellerups-it-mandage/2026-12-28
 END:VEVENT
 BEGIN:VEVENT
-UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2026-
- 12-28@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20261228T140000
-DTEND;TZID=Europe/Copenhagen:20261228T160000
-SUMMARY:Sprogcafé
-LOCATION:Risskov Bibliotek
-CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
- sprogcafe/2026-12-28
-END:VEVENT
-BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-01-04@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270104T100000
 DTEND;TZID=Europe/Copenhagen:20270104T120000
 SUMMARY:Digital Café
@@ -399,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-baeredygtighed-og-natur-udklaedn
  ingstoj-byt-og-del-1@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270104T120000
 DTEND;TZID=Europe/Copenhagen:20270208T180000
 SUMMARY:Udklædningstøj - byt og del
@@ -411,7 +301,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  01-04@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270104T140000
 DTEND;TZID=Europe/Copenhagen:20270104T160000
 SUMMARY:Sprogcafé
@@ -423,7 +313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-01-04@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270104T150000
 DTEND;TZID=Europe/Copenhagen:20270104T170000
 SUMMARY:Lokalhistoriske Samling
@@ -435,7 +325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-litteratur-litteratursnakken-202
  7-01-04@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270104T160000
 DTEND;TZID=Europe/Copenhagen:20270104T173000
 SUMMARY:Litteratursnakken
@@ -446,7 +336,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/litteratur/litter
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879662@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270104T170000
 DTEND;TZID=Europe/Copenhagen:20270104T180000
 SUMMARY:Bogklubben Kort Er Godt
@@ -456,7 +346,7 @@ URL:https://dokk1.dk/det-sker/bogklubben-kort-er-godt-9
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879523@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270105T180000
 DTEND;TZID=Europe/Copenhagen:20270105T200000
 SUMMARY:The Fantasy Fellowship: Chapter 2
@@ -466,7 +356,7 @@ URL:https://dokk1.dk/det-sker/fantasy-fellowship-chapter-2-22
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879613@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270106T100000
 DTEND;TZID=Europe/Copenhagen:20270106T120000
 SUMMARY:AppsCafé
@@ -477,7 +367,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-01-06@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270106T140000
 DTEND;TZID=Europe/Copenhagen:20270106T163000
 SUMMARY:Lektiecafé
@@ -488,7 +378,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879614@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270107T100000
 DTEND;TZID=Europe/Copenhagen:20270107T120000
 SUMMARY:AppsCafé
@@ -499,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -01-07@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270107T100000
 DTEND;TZID=Europe/Copenhagen:20270107T110000
 SUMMARY:Åbys IT-café
@@ -511,7 +401,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-viden-og-demokrati-faelles-om-tri
  vsel-foraeldre-til-born-og-unge-i@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270107T190000
 DTEND;TZID=Europe/Copenhagen:20270107T210000
 SUMMARY:Fælles om trivsel
@@ -523,7 +413,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-01-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270111T100000
 DTEND;TZID=Europe/Copenhagen:20270111T120000
 SUMMARY:Digital Café
@@ -535,7 +425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  01-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270111T140000
 DTEND;TZID=Europe/Copenhagen:20270111T160000
 SUMMARY:Sprogcafé
@@ -547,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-01-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270111T150000
 DTEND;TZID=Europe/Copenhagen:20270111T170000
 SUMMARY:Lokalhistoriske Samling
@@ -558,7 +448,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879319@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270111T163000
 DTEND;TZID=Europe/Copenhagen:20270111T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -568,7 +458,7 @@ URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-21
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879396@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270111T190000
 DTEND;TZID=Europe/Copenhagen:20270111T210000
 SUMMARY:Lavt stofskifte – få viden\, værktøjer og håb
@@ -580,7 +470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-ny-dato-gronne-gr
  eb-kalhydrater-med-anette-sams@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270111T190000
 DTEND;TZID=Europe/Copenhagen:20270111T210000
 SUMMARY:Udsolgt: Grønne greb: Kålhydrater med Anette Sams
@@ -591,7 +481,7 @@ URL:https://www.aakb.dk/hasle-bibliotek/arrangementer/viden-og-demokrati/ny
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879483@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270112T130000
 DTEND;TZID=Europe/Copenhagen:20270112T160000
 SUMMARY:Spørgehjørne for slægtsforskere
@@ -601,7 +491,7 @@ URL:https://dokk1.dk/det-sker/spoergehjoerne-slaegtsforskere-19
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879491@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270112T161500
 DTEND;TZID=Europe/Copenhagen:20270112T171500
 SUMMARY:Studenterrådets Retshjælp
@@ -611,7 +501,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-95
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879452@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270112T163000
 DTEND;TZID=Europe/Copenhagen:20270112T190000
 SUMMARY:Repair Cafe
@@ -622,7 +512,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-drs-romanklub-aby-udsolgt-1
  @aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270112T163000
 DTEND;TZID=Europe/Copenhagen:20270112T174500
 SUMMARY:DRs Romanklub - Åby - Udsolgt
@@ -633,7 +523,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/drs-romanklu
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879615@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270113T100000
 DTEND;TZID=Europe/Copenhagen:20270113T120000
 SUMMARY:AppsCafé
@@ -643,7 +533,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879514@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270113T140000
 DTEND;TZID=Europe/Copenhagen:20270113T160000
 SUMMARY:Studiestøtte til studerende
@@ -654,7 +544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-01-13@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270113T140000
 DTEND;TZID=Europe/Copenhagen:20270113T163000
 SUMMARY:Lektiecafé
@@ -665,7 +555,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-b71ef6fe-7230-4745-9c0e-a23e622073a3@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270113T190000
 DTEND;TZID=Europe/Copenhagen:20270113T200000
 SUMMARY:Gratis rejseforedrag: Mexico i mayaernes fodspor
@@ -675,8 +565,20 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/gratis-rejseforedrag-mexi
  co-i-mayaernes-fodspor
 END:VEVENT
 BEGIN:VEVENT
+UID:aakb-harlev-bibliotek-arrangementer-litteratur-laes-og-snak-aben-laesek
+ reds-2027-01-13@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270113T190000
+DTEND;TZID=Europe/Copenhagen:20270113T210000
+SUMMARY:Læs og snak - Åben læsekreds
+LOCATION:Harlev Bibliotek
+CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
+URL:https://www.aakb.dk/harlev-bibliotek/arrangementer/litteratur/laes-og-s
+ nak-aben-laesekreds/2027-01-13
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879616@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T100000
 DTEND;TZID=Europe/Copenhagen:20270114T120000
 SUMMARY:AppsCafé
@@ -687,7 +589,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -01-14@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T100000
 DTEND;TZID=Europe/Copenhagen:20270114T110000
 SUMMARY:Åbys IT-café
@@ -698,7 +600,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879425@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T160000
 DTEND;TZID=Europe/Copenhagen:20270114T180000
 SUMMARY:Matematikcafe
@@ -708,7 +610,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-55
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879501@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T161500
 DTEND;TZID=Europe/Copenhagen:20270114T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -718,7 +620,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-105
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879538@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T163000
 DTEND;TZID=Europe/Copenhagen:20270114T174500
 SUMMARY:UDSOLGT - DR Romanklub på Dokk1
@@ -729,7 +631,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-litteratur-english-poetry-club-20
  27-01-14@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T163000
 DTEND;TZID=Europe/Copenhagen:20270114T174500
 SUMMARY:English Poetry Club
@@ -741,7 +643,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-trige-kombi-bibliotek-arrangementer-litteratur-foredrag-med-forfat
  ter-shahin-aakjaer-kan-man@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270114T190000
 DTEND;TZID=Europe/Copenhagen:20270114T200000
 SUMMARY:Foredrag med forfatter Shahin Aakjær: kan man bortføre sin egen s
@@ -754,7 +656,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-01-18@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270118T100000
 DTEND;TZID=Europe/Copenhagen:20270118T120000
 SUMMARY:Digital Café
@@ -766,7 +668,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  01-18@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270118T140000
 DTEND;TZID=Europe/Copenhagen:20270118T160000
 SUMMARY:Sprogcafé
@@ -778,7 +680,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-01-18@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270118T150000
 DTEND;TZID=Europe/Copenhagen:20270118T170000
 SUMMARY:Lokalhistoriske Samling
@@ -789,7 +691,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879434@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270118T170000
 DTEND;TZID=Europe/Copenhagen:20270118T183000
 SUMMARY:Pigeliv
@@ -799,7 +701,7 @@ URL:https://dokk1.dk/det-sker/pigeliv-2
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/clement-kjersgaard@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270118T190000
 DTEND;TZID=Europe/Copenhagen:20270118T210000
 SUMMARY:Clement Kjersgaard - Hvad venter os i 2027?
@@ -810,7 +712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-arets-boger-pa-risskov-
  bibliotek-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270118T190000
 DTEND;TZID=Europe/Copenhagen:20270118T203000
 SUMMARY:Årets bøger på Risskov Bibliotek
@@ -822,7 +724,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-litteratur-arets-boger-pa-folkethu
  set-lystrup-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270119T100000
 DTEND;TZID=Europe/Copenhagen:20270119T113000
 SUMMARY:Årets bøger på Folkehuset Lystrup
@@ -832,8 +734,20 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/litteratur/arets-bo
  ger-pa-folkethuset-lystrup-0
 END:VEVENT
 BEGIN:VEVENT
+UID:aakb-viby-bibliotek-arrangementer-viden-og-demokrati-kvindecafe-endomet
+ riose@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270119T160000
+DTEND;TZID=Europe/Copenhagen:20270119T180000
+SUMMARY:Kvindecafé: Endometriose
+LOCATION:Viby Bibliotek
+CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
+URL:https://www.aakb.dk/viby-bibliotek/arrangementer/viden-og-demokrati/kvi
+ ndecafe-endometriose
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879493@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270119T161500
 DTEND;TZID=Europe/Copenhagen:20270119T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -844,7 +758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-viby-bibliotek-arrangementer-litteratur-poesiens-kraefter-1-bjorn-
  rasmussen-ingrid-nymo-og-jens@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270119T163000
 DTEND;TZID=Europe/Copenhagen:20270119T180000
 SUMMARY:Poesiens kræfter #1: Bjørn Rasmussen\, Ingrid Nymo og Jens Kæmpe
@@ -856,7 +770,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-litteratur-arets-boger-pa-hasle-bibl
  iotek-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270119T190000
 DTEND;TZID=Europe/Copenhagen:20270119T203000
 SUMMARY:Årets bøger på Hasle Bibliotek
@@ -867,7 +781,7 @@ URL:https://www.aakb.dk/hasle-bibliotek/arrangementer/litteratur/arets-boge
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879617@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270120T100000
 DTEND;TZID=Europe/Copenhagen:20270120T120000
 SUMMARY:AppsCafé
@@ -877,7 +791,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879338@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270120T163000
 DTEND;TZID=Europe/Copenhagen:20270120T173000
 SUMMARY:Hverdagsmysterier: Hvem skærer flæskestegen ud\, og hvad koster d
@@ -890,7 +804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-viby-bibliotek-arrangementer-litteratur-arets-boger-pa-viby-biblio
  tek-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270120T163000
 DTEND;TZID=Europe/Copenhagen:20270120T180000
 SUMMARY:Årets bøger på Viby Bibliotek
@@ -900,8 +814,18 @@ URL:https://www.aakb.dk/viby-bibliotek/arrangementer/litteratur/arets-boger
  -pa-viby-bibliotek-0
 END:VEVENT
 BEGIN:VEVENT
+UID:mh-/kalender/lars-thiesgaard@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270120T190000
+DTEND;TZID=Europe/Copenhagen:20270120T210000
+SUMMARY:Lars Thiesgaard - Manden med de 1000 stemmer 3
+LOCATION:Musikhuset Aarhus
+CATEGORIES:Foredrag & Talks\,Musikhuset Aarhus
+URL:https://www.musikhuset.dk/kalender/lars-thiesgaard
+END:VEVENT
+BEGIN:VEVENT
 UID:moesgaard-6b43443f-e393-4789-92d6-d5e1ca575ab4@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270120T190000
 DTEND;TZID=Europe/Copenhagen:20270120T201500
 SUMMARY:Hverdagshistorier fra Grønland\, Island og Færøerne
@@ -912,7 +836,7 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/hverdagshistorier-fra-gro
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-stoebe-i-soelv@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Smykkekursus: Lær at støbe i sølv
@@ -922,7 +846,7 @@ URL:https://godsbanen.dk/kalender/stoebe-i-soelv/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879618@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T100000
 DTEND;TZID=Europe/Copenhagen:20270121T120000
 SUMMARY:AppsCafé
@@ -933,7 +857,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -01-21@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T100000
 DTEND;TZID=Europe/Copenhagen:20270121T110000
 SUMMARY:Åbys IT-café
@@ -943,8 +867,20 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
  ys-it-cafe/2027-01-21
 END:VEVENT
 BEGIN:VEVENT
+UID:aakb-lystrup-bibliotek-arrangementer-litteratur-klassiker-laeseklubben@
+ aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270121T103000
+DTEND;TZID=Europe/Copenhagen:20270121T113000
+SUMMARY:Klassiker læseklubben
+LOCATION:Lystrup Bibliotek
+CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
+URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/litteratur/klassike
+ r-laeseklubben
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879424@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T160000
 DTEND;TZID=Europe/Copenhagen:20270121T180000
 SUMMARY:Matematikcafe
@@ -954,7 +890,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-54
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879487@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T161500
 DTEND;TZID=Europe/Copenhagen:20270121T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -964,7 +900,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-91
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879665@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T163000
 DTEND;TZID=Europe/Copenhagen:20270121T180000
 SUMMARY:Årets bøger på Dokk1
@@ -974,7 +910,7 @@ URL:https://dokk1.dk/det-sker/aarets-boeger-paa-dokk1-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879516@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T190000
 DTEND;TZID=Europe/Copenhagen:20270121T210000
 SUMMARY:Supernerven – forbindelsen mellem din hjerne og tarm
@@ -986,7 +922,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-beder-malling-bibliotek-arrangementer-baeredygtighed-og-natur-vand
  ring-ud-i-universet-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270121T190000
 DTEND;TZID=Europe/Copenhagen:20270121T210000
 SUMMARY:Vandring under stjernerne
@@ -997,7 +933,7 @@ URL:https://www.aakb.dk/beder-malling-bibliotek/arrangementer/baeredygtighe
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879315@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270123T110000
 DTEND;TZID=Europe/Copenhagen:20270123T153000
 SUMMARY:Fortællingens dag på Dokk1
@@ -1007,7 +943,7 @@ URL:https://dokk1.dk/det-sker/fortaellingens-dag-paa-dokk1-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879432@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270123T140000
 DTEND;TZID=Europe/Copenhagen:20270123T151500
 SUMMARY:Oplev Vigga Bro – en magisk fortæller
@@ -1017,7 +953,7 @@ URL:https://dokk1.dk/det-sker/oplev-vigga-bro-en-magisk-fortaeller-0
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-foredrag-the-beatles-bandet-der-erobrede-verden@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Foredrag: The Beatles – bandet\, der erobrede verden
@@ -1029,7 +965,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-arets-boger-pa-aby-bibliote
  k@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270125T100000
 DTEND;TZID=Europe/Copenhagen:20270125T113000
 SUMMARY:Årets bøger på Åby Bibliotek
@@ -1041,7 +977,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-01-25@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270125T100000
 DTEND;TZID=Europe/Copenhagen:20270125T120000
 SUMMARY:Digital Café
@@ -1053,7 +989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  01-25@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270125T140000
 DTEND;TZID=Europe/Copenhagen:20270125T160000
 SUMMARY:Sprogcafé
@@ -1065,7 +1001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-01-25@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270125T150000
 DTEND;TZID=Europe/Copenhagen:20270125T170000
 SUMMARY:Lokalhistoriske Samling
@@ -1077,7 +1013,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-forfattermode-kim-leine
  @aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270125T190000
 DTEND;TZID=Europe/Copenhagen:20270125T203000
 SUMMARY:Forfattermøde Kim Leine
@@ -1089,7 +1025,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-01-26@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270126T130000
 DTEND;TZID=Europe/Copenhagen:20270126T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -1100,7 +1036,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-f
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879489@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270126T161500
 DTEND;TZID=Europe/Copenhagen:20270126T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1109,18 +1045,8 @@ CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
 URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-93
 END:VEVENT
 BEGIN:VEVENT
-UID:dokk1-2879439@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20270126T163000
-DTEND;TZID=Europe/Copenhagen:20270126T190000
-SUMMARY:Repair Cafe
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/repair-cafe-41
-END:VEVENT
-BEGIN:VEVENT
 UID:dokk1-2879323@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270126T163000
 DTEND;TZID=Europe/Copenhagen:20270126T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -1129,8 +1055,18 @@ CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
 URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-25
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879439@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270126T163000
+DTEND;TZID=Europe/Copenhagen:20270126T190000
+SUMMARY:Repair Cafe
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/repair-cafe-41
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879619@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270127T100000
 DTEND;TZID=Europe/Copenhagen:20270127T120000
 SUMMARY:AppsCafé
@@ -1141,7 +1077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-viden-og-demokrati-nabolagsmode-d
  emokratisk-vaertskab-2027-01-27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270127T110000
 DTEND;TZID=Europe/Copenhagen:20270127T123000
 SUMMARY:Nabolagsmøde: Demokratisk værtskab
@@ -1153,7 +1089,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-01-27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270127T140000
 DTEND;TZID=Europe/Copenhagen:20270127T163000
 SUMMARY:Lektiecafé
@@ -1164,7 +1100,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-ring@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Smykkekursus: Lav din egen ring
@@ -1174,7 +1110,7 @@ URL:https://godsbanen.dk/kalender/ring/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879620@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270128T100000
 DTEND;TZID=Europe/Copenhagen:20270128T120000
 SUMMARY:AppsCafé
@@ -1185,7 +1121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -01-28@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270128T100000
 DTEND;TZID=Europe/Copenhagen:20270128T110000
 SUMMARY:Åbys IT-café
@@ -1196,7 +1132,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879427@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270128T160000
 DTEND;TZID=Europe/Copenhagen:20270128T180000
 SUMMARY:Matematikcafe
@@ -1206,7 +1142,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-57
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879497@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270128T161500
 DTEND;TZID=Europe/Copenhagen:20270128T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1216,7 +1152,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-101
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879462@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270128T190000
 DTEND;TZID=Europe/Copenhagen:20270128T210000
 SUMMARY:S1:E1 Gases\, Greenhouse gases in the Nordics
@@ -1226,7 +1162,7 @@ URL:https://dokk1.dk/det-sker/s1e1-gases-greenhouse-gases-nordics-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879543@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270129T190000
 DTEND;TZID=Europe/Copenhagen:20270129T210000
 SUMMARY:Ude for uden
@@ -1236,7 +1172,7 @@ URL:https://dokk1.dk/det-sker/ude-uden-0
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-lav-din-egen-skammel-i-trae-3@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Lav din egen skammel i træ
@@ -1247,7 +1183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gb-find-roen-og-dit-kreative-flow-suminagashi-workshop-3@aarhus-kalende
  r
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Find roen og dit kreative flow: Suminagashi Workshop
@@ -1257,9 +1193,19 @@ URL:https://godsbanen.dk/kalender/find-roen-og-dit-kreative-flow-suminagash
  i-workshop-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879675@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270130T130000
+DTEND;TZID=Europe/Copenhagen:20270130T143000
+SUMMARY:Dokk1 læser livet højt
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/dokk1-laeser-livet-hoejt-10
+END:VEVENT
+BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-02-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270201T100000
 DTEND;TZID=Europe/Copenhagen:20270201T120000
 SUMMARY:Digital Café
@@ -1271,7 +1217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  02-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270201T140000
 DTEND;TZID=Europe/Copenhagen:20270201T160000
 SUMMARY:Sprogcafé
@@ -1283,7 +1229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-02-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270201T150000
 DTEND;TZID=Europe/Copenhagen:20270201T170000
 SUMMARY:Lokalhistoriske Samling
@@ -1295,7 +1241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-litteratur-litteratursnakken-202
  7-02-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270201T160000
 DTEND;TZID=Europe/Copenhagen:20270201T173000
 SUMMARY:Litteratursnakken
@@ -1307,7 +1253,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-hjaelp-og-vejledning-mit-barn-tal
  er-flere-sprog-og-har-svaert-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270201T163000
 DTEND;TZID=Europe/Copenhagen:20270201T180000
 SUMMARY:Mit barn taler flere sprog og har svært ved læsning
@@ -1318,7 +1264,7 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/hjaelp-og-vejledni
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-cyklusrevolutionen@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Cyklusrevolutionen
@@ -1328,7 +1274,7 @@ URL:https://godsbanen.dk/kalender/cyklusrevolutionen/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879499@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270202T161500
 DTEND;TZID=Europe/Copenhagen:20270202T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1338,7 +1284,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-103
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879528@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270202T180000
 DTEND;TZID=Europe/Copenhagen:20270202T200000
 SUMMARY:The Fantasy Fellowship: Chapter 2
@@ -1348,7 +1294,7 @@ URL:https://dokk1.dk/det-sker/fantasy-fellowship-chapter-2-27
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879621@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270203T100000
 DTEND;TZID=Europe/Copenhagen:20270203T120000
 SUMMARY:AppsCafé
@@ -1359,7 +1305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-02-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270203T140000
 DTEND;TZID=Europe/Copenhagen:20270203T163000
 SUMMARY:Lektiecafé
@@ -1370,7 +1316,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879575@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270203T150000
 DTEND;TZID=Europe/Copenhagen:20270203T161500
 SUMMARY:Rundvisning på Dokk1
@@ -1381,7 +1327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-portraettet-workshop-i-samlingen-ved-illustrator-line-ref
  strup-0302-27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270203T160000
 DTEND;TZID=Europe/Copenhagen:20270203T180000
 SUMMARY:Portrættet - Workshop i samlingen ved illustrator Line Refstrup
@@ -1392,7 +1338,7 @@ URL:https://www.aros.dk/kalender/portraettet-workshop-i-samlingen-ved-illus
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-515e372a-c653-4f4b-ac1d-55502d6b5a27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270203T190000
 DTEND;TZID=Europe/Copenhagen:20270203T201500
 SUMMARY:Foredrag: Mayaernes verden - myter\, magt og mysterier
@@ -1404,7 +1350,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-viby-bibliotek-arrangementer-litteratur-poesi-i-salen-1-bjorn-rasm
  ussen-ingrid-nymo-og-jens-kaempe@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270203T190000
 DTEND;TZID=Europe/Copenhagen:20270203T210000
 SUMMARY:Poesi i salen #1: Bjørn Rasmussen\, Ingrid Nymo og Jens Kæmpe
@@ -1415,7 +1361,7 @@ URL:https://www.aakb.dk/viby-bibliotek/arrangementer/litteratur/poesi-i-sal
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-laer-at-stoebe-i-soelv@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Smykkekursus: Lær at støbe i sølv
@@ -1425,7 +1371,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-laer-at-stoebe-i-soelv/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879622@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270204T100000
 DTEND;TZID=Europe/Copenhagen:20270204T120000
 SUMMARY:AppsCafé
@@ -1436,7 +1382,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -02-04@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270204T100000
 DTEND;TZID=Europe/Copenhagen:20270204T110000
 SUMMARY:Åbys IT-café
@@ -1447,7 +1393,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879426@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270204T160000
 DTEND;TZID=Europe/Copenhagen:20270204T180000
 SUMMARY:Matematikcafe
@@ -1457,7 +1403,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-56
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879496@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270204T161500
 DTEND;TZID=Europe/Copenhagen:20270204T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1467,7 +1413,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-100
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879221@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270204T190000
 DTEND;TZID=Europe/Copenhagen:20270204T210000
 SUMMARY:Bag overskrifterne - mine møder i Mellemøsten
@@ -1479,7 +1425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-plantesygeplejesk
  en-lev-laengere-lev-bedre@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270204T190000
 DTEND;TZID=Europe/Copenhagen:20270204T210000
 SUMMARY:Plantesygeplejesken: Lev Længere\, Lev Bedre
@@ -1491,7 +1437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-02-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270208T100000
 DTEND;TZID=Europe/Copenhagen:20270208T120000
 SUMMARY:Digital Café
@@ -1503,7 +1449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-faglitteraer-laeseklub-i-ab
  y-2027-02-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270208T103000
 DTEND;TZID=Europe/Copenhagen:20270208T113000
 SUMMARY:Faglitterær læseklub i Åby
@@ -1515,7 +1461,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  02-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270208T140000
 DTEND;TZID=Europe/Copenhagen:20270208T160000
 SUMMARY:Sprogcafé
@@ -1527,7 +1473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-02-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270208T150000
 DTEND;TZID=Europe/Copenhagen:20270208T170000
 SUMMARY:Lokalhistoriske Samling
@@ -1538,7 +1484,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879223@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270208T170000
 DTEND;TZID=Europe/Copenhagen:20270208T180000
 SUMMARY:Bogklubben Kort Er Godt
@@ -1547,18 +1493,8 @@ CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
 URL:https://dokk1.dk/det-sker/bogklubben-kort-er-godt-8
 END:VEVENT
 BEGIN:VEVENT
-UID:dokk1-2879394@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20270208T190000
-DTEND;TZID=Europe/Copenhagen:20270208T210000
-SUMMARY:Kroppen taler — lær at lytte
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/kroppen-taler-laer-lytte-1
-END:VEVENT
-BEGIN:VEVENT
 UID:dokk1-2879522@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270208T190000
 DTEND;TZID=Europe/Copenhagen:20270208T210000
 SUMMARY:Talk: Mysteriet Jørgen - Genopstandelsen
@@ -1567,8 +1503,18 @@ CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
 URL:https://dokk1.dk/det-sker/talk-mysteriet-joergen-genopstandelsen-0
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879394@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270208T190000
+DTEND;TZID=Europe/Copenhagen:20270208T210000
+SUMMARY:Kroppen taler — lær at lytte
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/kroppen-taler-laer-lytte-1
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879484@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270209T130000
 DTEND;TZID=Europe/Copenhagen:20270209T160000
 SUMMARY:Spørgehjørne for slægtsforskere
@@ -1579,7 +1525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-02-09@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270209T130000
 DTEND;TZID=Europe/Copenhagen:20270209T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -1590,7 +1536,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-f
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879505@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270209T161500
 DTEND;TZID=Europe/Copenhagen:20270209T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1600,7 +1546,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-109
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879443@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270209T163000
 DTEND;TZID=Europe/Copenhagen:20270209T190000
 SUMMARY:Repair Cafe
@@ -1611,7 +1557,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-dr-romanklub-aby-udsolgt-1@
  aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270209T163000
 DTEND;TZID=Europe/Copenhagen:20270209T174500
 SUMMARY:DR Romanklub - Åby - Udsolgt
@@ -1622,7 +1568,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/dr-romanklub
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879623@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270210T100000
 DTEND;TZID=Europe/Copenhagen:20270210T120000
 SUMMARY:AppsCafé
@@ -1632,7 +1578,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879511@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270210T140000
 DTEND;TZID=Europe/Copenhagen:20270210T160000
 SUMMARY:Studiestøtte til studerende
@@ -1643,7 +1589,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-02-10@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270210T140000
 DTEND;TZID=Europe/Copenhagen:20270210T163000
 SUMMARY:Lektiecafé
@@ -1655,7 +1601,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-viby-bibliotek-arrangementer-hjaelp-og-vejledning-mit-barn-kaemper
  -med-laesning-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270210T163000
 DTEND;TZID=Europe/Copenhagen:20270210T180000
 SUMMARY:Mit barn kæmper med læsning
@@ -1666,7 +1612,7 @@ URL:https://www.aakb.dk/viby-bibliotek/arrangementer/hjaelp-og-vejledning/m
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-c42f9333-d196-4e99-bcf5-d03f0557f482@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270210T190000
 DTEND;TZID=Europe/Copenhagen:20270210T201500
 SUMMARY:Riget under junglen
@@ -1675,8 +1621,20 @@ CATEGORIES:Foredrag & Talks\,Moesgaard Museum
 URL:https://moesgaardmuseum.dk/besoeg-os/kalender/riget-under-junglen
 END:VEVENT
 BEGIN:VEVENT
+UID:aakb-harlev-bibliotek-arrangementer-litteratur-laes-og-snak-aben-laesek
+ reds-2027-02-10@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270210T190000
+DTEND;TZID=Europe/Copenhagen:20270210T210000
+SUMMARY:Læs og snak - Åben læsekreds
+LOCATION:Harlev Bibliotek
+CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
+URL:https://www.aakb.dk/harlev-bibliotek/arrangementer/litteratur/laes-og-s
+ nak-aben-laesekreds/2027-02-10
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879624@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T100000
 DTEND;TZID=Europe/Copenhagen:20270211T120000
 SUMMARY:AppsCafé
@@ -1687,7 +1645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -02-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T100000
 DTEND;TZID=Europe/Copenhagen:20270211T110000
 SUMMARY:Åbys IT-café
@@ -1698,7 +1656,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879418@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T160000
 DTEND;TZID=Europe/Copenhagen:20270211T180000
 SUMMARY:Matematikcafe
@@ -1708,7 +1666,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-48
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879506@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T161500
 DTEND;TZID=Europe/Copenhagen:20270211T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1718,7 +1676,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-110
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879540@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T163000
 DTEND;TZID=Europe/Copenhagen:20270211T174500
 SUMMARY:UDSOLGT - DR Romanklub på Dokk1
@@ -1729,7 +1687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-litteratur-english-poetry-club-20
  27-02-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T163000
 DTEND;TZID=Europe/Copenhagen:20270211T174500
 SUMMARY:English Poetry Club
@@ -1740,7 +1698,7 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/litteratur/english
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879403@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270211T190000
 DTEND;TZID=Europe/Copenhagen:20270211T210000
 SUMMARY:Livskraft og håb
@@ -1750,7 +1708,7 @@ URL:https://dokk1.dk/det-sker/livskraft-og-haab-1
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-med-glasering@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DREJEKURSUS med glasering
@@ -1761,7 +1719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  02-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270215T140000
 DTEND;TZID=Europe/Copenhagen:20270215T160000
 SUMMARY:Sprogcafé
@@ -1773,7 +1731,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-02-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270215T150000
 DTEND;TZID=Europe/Copenhagen:20270215T170000
 SUMMARY:Lokalhistoriske Samling
@@ -1784,7 +1742,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879320@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270215T163000
 DTEND;TZID=Europe/Copenhagen:20270215T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -1794,7 +1752,7 @@ URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-22
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879507@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270216T161500
 DTEND;TZID=Europe/Copenhagen:20270216T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1804,7 +1762,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-111
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879625@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270217T100000
 DTEND;TZID=Europe/Copenhagen:20270217T120000
 SUMMARY:AppsCafé
@@ -1814,7 +1772,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879626@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270218T100000
 DTEND;TZID=Europe/Copenhagen:20270218T120000
 SUMMARY:AppsCafé
@@ -1825,7 +1783,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -02-18@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270218T100000
 DTEND;TZID=Europe/Copenhagen:20270218T110000
 SUMMARY:Åbys IT-café
@@ -1836,7 +1794,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879498@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270218T161500
 DTEND;TZID=Europe/Copenhagen:20270218T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1846,7 +1804,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-102
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DREJEKURSUS – hurtig intro
@@ -1856,7 +1814,7 @@ URL:https://godsbanen.dk/kalender/drejekursus-hurtig-intro/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-shaper@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Shaper håndholdt CNC-fræsning
@@ -1867,7 +1825,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-02-22@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270222T100000
 DTEND;TZID=Europe/Copenhagen:20270222T120000
 SUMMARY:Digital Café
@@ -1879,7 +1837,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  02-22@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270222T140000
 DTEND;TZID=Europe/Copenhagen:20270222T160000
 SUMMARY:Sprogcafé
@@ -1891,7 +1849,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-02-22@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270222T150000
 DTEND;TZID=Europe/Copenhagen:20270222T170000
 SUMMARY:Lokalhistoriske Samling
@@ -1903,7 +1861,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-02-23@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270223T130000
 DTEND;TZID=Europe/Copenhagen:20270223T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -1914,7 +1872,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-f
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879504@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270223T161500
 DTEND;TZID=Europe/Copenhagen:20270223T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -1923,18 +1881,8 @@ CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
 URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-108
 END:VEVENT
 BEGIN:VEVENT
-UID:dokk1-2879453@aarhus-kalender
-DTSTAMP:20261214T182820Z
-DTSTART;TZID=Europe/Copenhagen:20270223T163000
-DTEND;TZID=Europe/Copenhagen:20270223T190000
-SUMMARY:Repair Cafe
-LOCATION:Dokk1
-CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/repair-cafe-55
-END:VEVENT
-BEGIN:VEVENT
 UID:dokk1-2879324@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270223T163000
 DTEND;TZID=Europe/Copenhagen:20270223T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -1943,8 +1891,18 @@ CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
 URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-26
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879453@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270223T163000
+DTEND;TZID=Europe/Copenhagen:20270223T190000
+SUMMARY:Repair Cafe
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/repair-cafe-55
+END:VEVENT
+BEGIN:VEVENT
 UID:dokk1-2879627@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270224T100000
 DTEND;TZID=Europe/Copenhagen:20270224T120000
 SUMMARY:AppsCafé
@@ -1955,7 +1913,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-02-24@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270224T140000
 DTEND;TZID=Europe/Copenhagen:20270224T163000
 SUMMARY:Lektiecafé
@@ -1967,7 +1925,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-trige-kombi-bibliotek-arrangementer-hjaelp-og-vejledning-cafe-chro
  mebook-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270224T150000
 DTEND;TZID=Europe/Copenhagen:20270224T170000
 SUMMARY:Café Chromebook
@@ -1979,7 +1937,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-viden-og-demokrati-nabolagsmode-d
  emokratisk-vaertskab-2027-02-24@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270224T163000
 DTEND;TZID=Europe/Copenhagen:20270224T180000
 SUMMARY:Nabolagsmøde: Demokratisk værtskab
@@ -1990,7 +1948,7 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/viden-og-demokrati
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-lav-din-egen-ring@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Smykkekursus: Lav din egen ring
@@ -2000,7 +1958,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-lav-din-egen-ring/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879628@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270225T100000
 DTEND;TZID=Europe/Copenhagen:20270225T120000
 SUMMARY:AppsCafé
@@ -2011,7 +1969,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -02-25@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270225T100000
 DTEND;TZID=Europe/Copenhagen:20270225T110000
 SUMMARY:Åbys IT-café
@@ -2022,7 +1980,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879419@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270225T160000
 DTEND;TZID=Europe/Copenhagen:20270225T180000
 SUMMARY:Matematikcafe
@@ -2032,7 +1990,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-49
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879488@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270225T161500
 DTEND;TZID=Europe/Copenhagen:20270225T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2042,7 +2000,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-92
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879663@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270225T190000
 DTEND;TZID=Europe/Copenhagen:20270225T210000
 SUMMARY:Ro i hovedet
@@ -2052,7 +2010,7 @@ URL:https://dokk1.dk/det-sker/ro-i-hovedet-0
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-lav-din-egen-skammel-i-trae@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Lav din egen skammel i træ
@@ -2062,7 +2020,7 @@ URL:https://godsbanen.dk/kalender/lav-din-egen-skammel-i-trae/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro-2@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DREJEKURSUS – hurtig intro
@@ -2071,8 +2029,18 @@ CATEGORIES:Foredrag & Talks\,Godsbanen
 URL:https://godsbanen.dk/kalender/drejekursus-hurtig-intro-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879674@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270227T130000
+DTEND;TZID=Europe/Copenhagen:20270227T143000
+SUMMARY:Dokk1 læser livet højt
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/dokk1-laeser-livet-hoejt-9
+END:VEVENT
+BEGIN:VEVENT
 UID:gb-johanne-mygind-cheminovas-giftige-arv@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Johanne Mygind: Cheminovas giftige arv
@@ -2083,7 +2051,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-03-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270301T100000
 DTEND;TZID=Europe/Copenhagen:20270301T120000
 SUMMARY:Digital Café
@@ -2095,7 +2063,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  03-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270301T140000
 DTEND;TZID=Europe/Copenhagen:20270301T160000
 SUMMARY:Sprogcafé
@@ -2107,7 +2075,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-03-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270301T150000
 DTEND;TZID=Europe/Copenhagen:20270301T170000
 SUMMARY:Lokalhistoriske Samling
@@ -2119,7 +2087,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-litteratur-litteratursnakken-202
  7-03-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270301T160000
 DTEND;TZID=Europe/Copenhagen:20270301T173000
 SUMMARY:Litteratursnakken
@@ -2130,7 +2098,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/litteratur/litter
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879225@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270301T170000
 DTEND;TZID=Europe/Copenhagen:20270301T180000
 SUMMARY:Bogklubben Kort Er Godt
@@ -2140,7 +2108,7 @@ URL:https://dokk1.dk/det-sker/bogklubben-kort-er-godt-10
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879492@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270302T161500
 DTEND;TZID=Europe/Copenhagen:20270302T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2150,7 +2118,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-96
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879527@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270302T180000
 DTEND;TZID=Europe/Copenhagen:20270302T200000
 SUMMARY:The Fantasy Fellowship: Chapter 2
@@ -2160,7 +2128,7 @@ URL:https://dokk1.dk/det-sker/fantasy-fellowship-chapter-2-26
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879339@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270302T190000
 DTEND;TZID=Europe/Copenhagen:20270302T210000
 SUMMARY:Hvordan forsvarer vi os mod hybridkrig?
@@ -2170,7 +2138,7 @@ URL:https://dokk1.dk/det-sker/hvordan-forsvarer-vi-os-mod-hybridkrig-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879629@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270303T100000
 DTEND;TZID=Europe/Copenhagen:20270303T120000
 SUMMARY:AppsCafé
@@ -2181,7 +2149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-03-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270303T140000
 DTEND;TZID=Europe/Copenhagen:20270303T163000
 SUMMARY:Lektiecafé
@@ -2192,7 +2160,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879576@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270303T150000
 DTEND;TZID=Europe/Copenhagen:20270303T161500
 SUMMARY:Rundvisning på Dokk1
@@ -2202,7 +2170,7 @@ URL:https://dokk1.dk/det-sker/rundvisning-paa-dokk1-11
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879217@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270303T190000
 DTEND;TZID=Europe/Copenhagen:20270303T201500
 SUMMARY:18. november\, 18. november\, 18. november…
@@ -2212,7 +2180,7 @@ URL:https://dokk1.dk/det-sker/18-november-18-november-18-november-1
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879630@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270304T100000
 DTEND;TZID=Europe/Copenhagen:20270304T120000
 SUMMARY:AppsCafé
@@ -2223,7 +2191,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -03-04@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270304T100000
 DTEND;TZID=Europe/Copenhagen:20270304T110000
 SUMMARY:Åbys IT-café
@@ -2234,7 +2202,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879422@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270304T160000
 DTEND;TZID=Europe/Copenhagen:20270304T180000
 SUMMARY:Matematikcafe
@@ -2244,7 +2212,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-52
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879508@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270304T161500
 DTEND;TZID=Europe/Copenhagen:20270304T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2255,7 +2223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-bogcafe-pa-risskov-bibl
  iotek@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270305T100000
 DTEND;TZID=Europe/Copenhagen:20270305T110000
 SUMMARY:Bogcafe på Risskov Bibliotek
@@ -2266,7 +2234,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/bogcafe-
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879263@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270305T193000
 DTEND;TZID=Europe/Copenhagen:20270305T210000
 SUMMARY:EU - hvad nu?
@@ -2277,7 +2245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-litteraturvandring-frihed@a
  arhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270306T100000
 DTEND;TZID=Europe/Copenhagen:20270306T110000
 SUMMARY:Litteraturvandring: Frihed
@@ -2289,7 +2257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-litteratur-bogcafe-pa-lystrup-bibl
  iotek@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T100000
 DTEND;TZID=Europe/Copenhagen:20270308T110000
 SUMMARY:Bogcafe på Lystrup Bibliotek
@@ -2301,7 +2269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-faglitteraer-laeseklub-i-ab
  y-2027-03-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T103000
 DTEND;TZID=Europe/Copenhagen:20270308T113000
 SUMMARY:Faglitterær læseklub i Åby
@@ -2313,7 +2281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  03-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T140000
 DTEND;TZID=Europe/Copenhagen:20270308T160000
 SUMMARY:Sprogcafé
@@ -2325,7 +2293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-trige-kombi-bibliotek-arrangementer-litteratur-bogcafe-pa-trige-bi
  bliotek@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T140000
 DTEND;TZID=Europe/Copenhagen:20270308T150000
 SUMMARY:Bogcafe på Trige Bibliotek
@@ -2337,7 +2305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-03-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T150000
 DTEND;TZID=Europe/Copenhagen:20270308T170000
 SUMMARY:Lokalhistoriske Samling
@@ -2349,7 +2317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-skodstrup-kombi-bibliotek-arrangementer-litteratur-bogcafe-pa-skod
  strup-bibliotek@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T163000
 DTEND;TZID=Europe/Copenhagen:20270308T173000
 SUMMARY:Bogcafe på Skødstrup Bibliotek
@@ -2361,7 +2329,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-frihed-og-ufrihed-i-mel
  lemtiden@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270308T190000
 DTEND;TZID=Europe/Copenhagen:20270308T203000
 SUMMARY:Frihed og ufrihed i Mellemtiden
@@ -2372,7 +2340,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/frihed-o
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879481@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T130000
 DTEND;TZID=Europe/Copenhagen:20270309T160000
 SUMMARY:Spørgehjørne for slægtsforskere
@@ -2383,7 +2351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-03-09@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T130000
 DTEND;TZID=Europe/Copenhagen:20270309T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -2394,7 +2362,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-f
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879494@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T161500
 DTEND;TZID=Europe/Copenhagen:20270309T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2404,7 +2372,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-98
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879437@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T163000
 DTEND;TZID=Europe/Copenhagen:20270309T190000
 SUMMARY:Repair Cafe
@@ -2415,7 +2383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-dr-romanklub-aby-0@aarhus-k
  alender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T163000
 DTEND;TZID=Europe/Copenhagen:20270309T174500
 SUMMARY:DR Romanklub - Åby - Udsolgt
@@ -2425,8 +2393,8 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/dr-romanklub
  -aby-0
 END:VEVENT
 BEGIN:VEVENT
-UID:dokk1-2879395@aarhus-kalender
-DTSTAMP:20261214T182820Z
+UID:dokk1-2879669@aarhus-kalender
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T190000
 DTEND;TZID=Europe/Copenhagen:20270309T201500
 SUMMARY:Kvindeskæbner\, Rusland og ytringsfrihed — Oplev Sofi Oksanen
@@ -2438,7 +2406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-exoplaneter@aarhu
  s-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T190000
 DTEND;TZID=Europe/Copenhagen:20270309T210000
 SUMMARY:Exoplaneter
@@ -2450,7 +2418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-exoplaneter-pla
  neter-som-kredser-om-andre@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270309T190000
 DTEND;TZID=Europe/Copenhagen:20270309T210000
 SUMMARY:Exoplaneter - planeter som kredser om andre stjerner end Solen
@@ -2461,7 +2429,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-own-ring@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Jewelry: Make your own ring – silver
@@ -2471,7 +2439,7 @@ URL:https://godsbanen.dk/kalender/own-ring/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879631@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270310T100000
 DTEND;TZID=Europe/Copenhagen:20270310T120000
 SUMMARY:AppsCafé
@@ -2481,7 +2449,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879513@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270310T140000
 DTEND;TZID=Europe/Copenhagen:20270310T160000
 SUMMARY:Studiestøtte til studerende
@@ -2492,7 +2460,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-03-10@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270310T140000
 DTEND;TZID=Europe/Copenhagen:20270310T163000
 SUMMARY:Lektiecafé
@@ -2503,7 +2471,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-452551c7-f7a8-4cfb-a01a-c5ed889cf983@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270310T190000
 DTEND;TZID=Europe/Copenhagen:20270310T201500
 SUMMARY:Frans Blom og det urolige blod
@@ -2515,7 +2483,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-litteratur-foredrag-w-g-sebald@aa
  rhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270310T190000
 DTEND;TZID=Europe/Copenhagen:20270310T210000
 SUMMARY:Foredrag: W. G. Sebald
@@ -2526,7 +2494,7 @@ URL:https://www.aakb.dk/hojbjerg-bibliotek/arrangementer/litteratur/foredra
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-laer-at-stoebe-i-soelv-2@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Smykkekursus: Lær at støbe i sølv
@@ -2536,7 +2504,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-laer-at-stoebe-i-soelv-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879632@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T100000
 DTEND;TZID=Europe/Copenhagen:20270311T120000
 SUMMARY:AppsCafé
@@ -2547,7 +2515,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -03-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T100000
 DTEND;TZID=Europe/Copenhagen:20270311T110000
 SUMMARY:Åbys IT-café
@@ -2559,7 +2527,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hjortshoj-kombi-bibliotek-arrangementer-litteratur-bogcafe-i-virup
  huset@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T100000
 DTEND;TZID=Europe/Copenhagen:20270311T110000
 SUMMARY:Bogcafe i Viruphuset
@@ -2570,7 +2538,7 @@ URL:https://www.aakb.dk/hjortshoj-kombi-bibliotek/arrangementer/litteratur/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879423@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T160000
 DTEND;TZID=Europe/Copenhagen:20270311T180000
 SUMMARY:Matematikcafe
@@ -2580,7 +2548,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-53
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879503@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T161500
 DTEND;TZID=Europe/Copenhagen:20270311T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2590,7 +2558,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-107
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879541@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T163000
 DTEND;TZID=Europe/Copenhagen:20270311T174500
 SUMMARY:UDSOLGT - DR Romanklub på Dokk1
@@ -2601,7 +2569,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-litteratur-english-poetry-club-20
  27-03-11@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T163000
 DTEND;TZID=Europe/Copenhagen:20270311T174500
 SUMMARY:English Poetry Club
@@ -2613,7 +2581,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-frihedens-pris-livet-i-koll
  ektivet@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T190000
 DTEND;TZID=Europe/Copenhagen:20270311T203000
 SUMMARY:Frihedens pris – livet i kollektivet
@@ -2625,7 +2593,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-hjaelp-og-vejledning-dit-digitale-
  efterliv@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270311T190000
 DTEND;TZID=Europe/Copenhagen:20270311T210000
 SUMMARY:Dit digitale efterliv
@@ -2635,9 +2603,111 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/hjaelp-og-vejlednin
  g/dit-digitale-efterliv
 END:VEVENT
 BEGIN:VEVENT
+UID:gb-harry-potter-30-aar-med-magi-fantasi-og-modstand@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Harry Potter: 30 år med magi\, fantasi og modstand
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/harry-potter-30-aar-med-magi-fantasi-og-m
+ odstand/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-ukraine-en-vinterrejse-erika-fatland-og-matilde-kimer-i-samtale@aarh
+ us-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ukraine. En vinterrejse – Erika Fatland og Matilde Kimer i samtal
+ e
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/ukraine-en-vinterrejse-erika-fatland-og-m
+ atilde-kimer-i-samtale/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-i-skyggen-af-taleban-en-rejse-til-det-afsides-afghanistan@aarhus-kal
+ ender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:I skyggen af Taleban: En rejse til det afsides Afghanistan
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/i-skyggen-af-taleban-en-rejse-til-det-afs
+ ides-afghanistan/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-klassikere-og-kolde-oel-jack-kerouacs-on-the-road@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Klassikere og kolde øl: Jack Kerouacs ‘On the Road’
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/klassikere-og-kolde-oel-jack-kerouacs-on-
+ the-road/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-hovedjaegerne@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Hovedjægerne
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/hovedjaegerne/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-klassikere-kolde-oel-virginia-woolfs-til-fyret@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Klassikere & kolde øl: Virginia Woolfs ‘Til fyret’
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/klassikere-kolde-oel-virginia-woolfs-til-
+ fyret/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-klassikere-kolde-oel-franz-kafkas-forvandlingen@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Klassikere & kolde øl: Franz Kafkas ‘Forvandlingen’
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/klassikere-kolde-oel-franz-kafkas-forvand
+ lingen/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-poetry-slam@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Poetry slam
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/poetry-slam/
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-de-berusende-80ere-i-koebenhavn-med-einer-mar-gudmondsson-og-soeren-
+ ulrik-thomsen@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:De berusende 80’ere i København med Einer Már Gudmonðsson og S
+ øren Ulrik Thomsen
+LOCATION:Godsbanen
+CATEGORIES:Foredrag & Talks\,Godsbanen
+URL:https://godsbanen.dk/kalender/de-berusende-80ere-i-koebenhavn-med-einer
+ -mar-gudmondsson-og-soeren-ulrik-thomsen/
+END:VEVENT
+BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-retten-til-frih
  ed-historien-om@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270313T130000
 DTEND;TZID=Europe/Copenhagen:20270313T150000
 SUMMARY:Retten til frihed – historien om frihedsrettighederne
@@ -2649,7 +2719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-03-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270315T100000
 DTEND;TZID=Europe/Copenhagen:20270315T120000
 SUMMARY:Digital Café
@@ -2661,7 +2731,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  03-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270315T140000
 DTEND;TZID=Europe/Copenhagen:20270315T160000
 SUMMARY:Sprogcafé
@@ -2673,7 +2743,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-03-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270315T150000
 DTEND;TZID=Europe/Copenhagen:20270315T170000
 SUMMARY:Lokalhistoriske Samling
@@ -2684,7 +2754,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879325@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270315T163000
 DTEND;TZID=Europe/Copenhagen:20270315T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -2695,7 +2765,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-foredrag-pigeli
  v@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270315T190000
 DTEND;TZID=Europe/Copenhagen:20270315T203000
 SUMMARY:Foredrag: Pigeliv
@@ -2706,7 +2776,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879490@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270316T161500
 DTEND;TZID=Europe/Copenhagen:20270316T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2716,7 +2786,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-94
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879329@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270316T163000
 DTEND;TZID=Europe/Copenhagen:20270316T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -2727,7 +2797,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-farlig-viden@aarh
  us-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270316T190000
 DTEND;TZID=Europe/Copenhagen:20270316T210000
 SUMMARY:Farlig viden
@@ -2739,7 +2809,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-farlig-viden-hv
  ad-sker-der-nar-den-magt-som@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270316T190000
 DTEND;TZID=Europe/Copenhagen:20270316T210000
 SUMMARY:Farlig viden  – hvad sker der når den magt som videnskaben giver
@@ -2751,7 +2821,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879633@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270317T100000
 DTEND;TZID=Europe/Copenhagen:20270317T120000
 SUMMARY:AppsCafé
@@ -2761,7 +2831,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-19ea6afc-3252-4745-9498-a6e3a372727e@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270317T190000
 DTEND;TZID=Europe/Copenhagen:20270317T203000
 SUMMARY:Foredrag: Gudernes drik – kakao\, myter og mayaer
@@ -2771,8 +2841,20 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/foredrag-gudernes-drik-ka
  kao-myter-og-mayaer
 END:VEVENT
 BEGIN:VEVENT
+UID:aakb-harlev-bibliotek-arrangementer-litteratur-laes-og-snak-aben-laesek
+ reds-2027-03-17@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270317T190000
+DTEND;TZID=Europe/Copenhagen:20270317T210000
+SUMMARY:Læs og snak - Åben læsekreds
+LOCATION:Harlev Bibliotek
+CATEGORIES:Foredrag & Talks\,Aarhus Kommunes Biblioteker\,Gratis
+URL:https://www.aakb.dk/harlev-bibliotek/arrangementer/litteratur/laes-og-s
+ nak-aben-laesekreds/2027-03-17
+END:VEVENT
+BEGIN:VEVENT
 UID:gb-smykkekursus-lav-din-egen-ring-2@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Smykkekursus: Lav din egen ring
@@ -2782,7 +2864,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-lav-din-egen-ring-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879634@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270318T100000
 DTEND;TZID=Europe/Copenhagen:20270318T120000
 SUMMARY:AppsCafé
@@ -2793,7 +2875,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -03-18@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270318T100000
 DTEND;TZID=Europe/Copenhagen:20270318T110000
 SUMMARY:Åbys IT-café
@@ -2804,7 +2886,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879428@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270318T160000
 DTEND;TZID=Europe/Copenhagen:20270318T180000
 SUMMARY:Matematikcafe
@@ -2814,7 +2896,7 @@ URL:https://dokk1.dk/det-sker/matematikcafe-58
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879509@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270318T161500
 DTEND;TZID=Europe/Copenhagen:20270318T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2824,7 +2906,7 @@ URL:https://dokk1.dk/det-sker/studenterraadets-retshjaelp-113
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879264@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270318T190000
 DTEND;TZID=Europe/Copenhagen:20270318T203000
 SUMMARY:En aften i Benjamin Koppels litterære univers
@@ -2835,7 +2917,7 @@ URL:https://dokk1.dk/det-sker/en-aften-i-benjamin-koppels-litteraere-univer
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-lav-din-egen-skammel-i-trae-2@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
 SUMMARY:Lav din egen skammel i træ
@@ -2845,7 +2927,7 @@ URL:https://godsbanen.dk/kalender/lav-din-egen-skammel-i-trae-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro-3@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DREJEKURSUS – hurtig intro
@@ -2856,7 +2938,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  03-22@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270322T140000
 DTEND;TZID=Europe/Copenhagen:20270322T160000
 SUMMARY:Sprogcafé
@@ -2867,7 +2949,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879545@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270322T160000
 DTEND;TZID=Europe/Copenhagen:20270322T173000
 SUMMARY:Verden er af lava
@@ -2877,7 +2959,7 @@ URL:https://dokk1.dk/det-sker/verden-er-af-lava-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879500@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270323T161500
 DTEND;TZID=Europe/Copenhagen:20270323T181500
 SUMMARY:Studenterrådets Retshjælp
@@ -2888,7 +2970,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-viden-og-demokrati-nabolagsmode-d
  emokratisk-vaertskab-2027-03-24@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270324T110000
 DTEND;TZID=Europe/Copenhagen:20270324T123000
 SUMMARY:Nabolagsmøde: Demokratisk værtskab
@@ -2900,7 +2982,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-03-24@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270324T140000
 DTEND;TZID=Europe/Copenhagen:20270324T163000
 SUMMARY:Lektiecafé
@@ -2912,7 +2994,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -03-25@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270325T100000
 DTEND;TZID=Europe/Copenhagen:20270325T110000
 SUMMARY:Åbys IT-café
@@ -2924,7 +3006,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  03-29@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270329T140000
 DTEND;TZID=Europe/Copenhagen:20270329T160000
 SUMMARY:Sprogcafé
@@ -2935,7 +3017,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879393@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270330T190000
 DTEND;TZID=Europe/Copenhagen:20270330T210000
 SUMMARY:Kend dig selv - og bliv en bedre partner
@@ -2946,7 +3028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-rejsen-til-tidern
  es-morgen@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270330T190000
 DTEND;TZID=Europe/Copenhagen:20270330T210000
 SUMMARY:Rejsen til tidernes morgen
@@ -2958,7 +3040,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-rejsen-til-tide
  rnes-morgen-en-rejse-gennem@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270330T190000
 DTEND;TZID=Europe/Copenhagen:20270330T210000
 SUMMARY:Rejsen til tidernes morgen  – en rejse gennem Grønlands kultur- 
@@ -2970,7 +3052,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879635@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270331T100000
 DTEND;TZID=Europe/Copenhagen:20270331T120000
 SUMMARY:AppsCafé
@@ -2980,7 +3062,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879435@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270331T160000
 DTEND;TZID=Europe/Copenhagen:20270331T173000
 SUMMARY:Pigen der var god til mange ting
@@ -2990,7 +3072,7 @@ URL:https://dokk1.dk/det-sker/pigen-der-var-god-til-mange-ting-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879337@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270331T190000
 DTEND;TZID=Europe/Copenhagen:20270331T210000
 SUMMARY:Hvad kan vi lære af neurodivergente børn og unge?
@@ -3001,7 +3083,7 @@ URL:https://dokk1.dk/det-sker/hvad-kan-vi-laere-af-neurodivergente-boern-og
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879636@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270401T100000
 DTEND;TZID=Europe/Copenhagen:20270401T120000
 SUMMARY:AppsCafé
@@ -3012,7 +3094,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -04-01@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270401T100000
 DTEND;TZID=Europe/Copenhagen:20270401T110000
 SUMMARY:Åbys IT-café
@@ -3023,7 +3105,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-rammetryk@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Rammetryk
@@ -3033,7 +3115,7 @@ URL:https://godsbanen.dk/kalender/rammetryk/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-prince-den-lilla-virtuos@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Prince – Den lilla virtuos
@@ -3044,7 +3126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-04-05@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270405T100000
 DTEND;TZID=Europe/Copenhagen:20270405T120000
 SUMMARY:Digital Café
@@ -3056,7 +3138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  04-05@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270405T140000
 DTEND;TZID=Europe/Copenhagen:20270405T160000
 SUMMARY:Sprogcafé
@@ -3068,7 +3150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-04-05@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270405T150000
 DTEND;TZID=Europe/Copenhagen:20270405T170000
 SUMMARY:Lokalhistoriske Samling
@@ -3080,7 +3162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-litteratur-litteratursnakken-202
  7-04-05@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270405T160000
 DTEND;TZID=Europe/Copenhagen:20270405T173000
 SUMMARY:Litteratursnakken
@@ -3091,7 +3173,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/litteratur/litter
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879222@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270405T170000
 DTEND;TZID=Europe/Copenhagen:20270405T180000
 SUMMARY:Bogklubben Kort Er Godt
@@ -3101,7 +3183,7 @@ URL:https://dokk1.dk/det-sker/bogklubben-kort-er-godt-7
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-formiddagskunst-paula-rego@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270406T110000
 DTEND;TZID=Europe/Copenhagen:20270406T120000
 SUMMARY:Formiddagskunst - Paula Rego
@@ -3112,7 +3194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-04-06@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270406T130000
 DTEND;TZID=Europe/Copenhagen:20270406T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -3123,7 +3205,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-f
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879448@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270406T163000
 DTEND;TZID=Europe/Copenhagen:20270406T190000
 SUMMARY:Repair Cafe
@@ -3133,7 +3215,7 @@ URL:https://dokk1.dk/det-sker/repair-cafe-50
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879530@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270406T180000
 DTEND;TZID=Europe/Copenhagen:20270406T200000
 SUMMARY:The Fantasy Fellowship: Chapter 2
@@ -3143,7 +3225,7 @@ URL:https://dokk1.dk/det-sker/fantasy-fellowship-chapter-2-29
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879234@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270406T190000
 DTEND;TZID=Europe/Copenhagen:20270406T210000
 SUMMARY:Den skinnende by
@@ -3153,7 +3235,7 @@ URL:https://dokk1.dk/det-sker/den-skinnende-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879637@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T100000
 DTEND;TZID=Europe/Copenhagen:20270407T120000
 SUMMARY:AppsCafé
@@ -3164,7 +3246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-04-07@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T140000
 DTEND;TZID=Europe/Copenhagen:20270407T163000
 SUMMARY:Lektiecafé
@@ -3175,7 +3257,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879577@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T150000
 DTEND;TZID=Europe/Copenhagen:20270407T161500
 SUMMARY:Rundvisning på Dokk1
@@ -3186,7 +3268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-naturen-workshop-i-samlingen-ved-illustrator-line-refstru
  p-0704-27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T160000
 DTEND;TZID=Europe/Copenhagen:20270407T180000
 SUMMARY:Naturen - Workshop i samlingen ved illustrator Line Refstrup
@@ -3197,7 +3279,7 @@ URL:https://www.aros.dk/kalender/naturen-workshop-i-samlingen-ved-illustrat
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879232@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T170000
 DTEND;TZID=Europe/Copenhagen:20270407T190000
 SUMMARY:Danmarks første kvindelige kriminalbetjent
@@ -3207,7 +3289,7 @@ URL:https://dokk1.dk/det-sker/danmarks-foerste-kvindelige-kriminalbetjent-0
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-accff395-ebcd-4264-9218-9b6bdb382611@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T190000
 DTEND;TZID=Europe/Copenhagen:20270407T201500
 SUMMARY:Hieroglyffernes gåder – jagten på det forsvundne sprog
@@ -3218,7 +3300,7 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/hieroglyffernes-gaader-ja
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879569@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270407T190000
 DTEND;TZID=Europe/Copenhagen:20270407T210000
 SUMMARY:Som alle andre\, som nogle andre\, som ingen andre
@@ -3229,7 +3311,7 @@ URL:https://dokk1.dk/det-sker/som-alle-andre-som-nogle-andre-som-ingen-andr
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-voksmodeller-og-sandstoeb-2@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Smykkekursus: Voksmodeller og sandstøb
@@ -3239,7 +3321,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-voksmodeller-og-sandstoeb-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879638@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270408T100000
 DTEND;TZID=Europe/Copenhagen:20270408T120000
 SUMMARY:AppsCafé
@@ -3250,7 +3332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -04-08@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270408T100000
 DTEND;TZID=Europe/Copenhagen:20270408T110000
 SUMMARY:Åbys IT-café
@@ -3262,7 +3344,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-bavnehoj-bibliotek-arrangementer-hjaelp-og-vejledning-cafe-chromeb
  ook-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270408T150000
 DTEND;TZID=Europe/Copenhagen:20270408T170000
 SUMMARY:Café Chromebook
@@ -3273,7 +3355,7 @@ URL:https://www.aakb.dk/bavnehoj-bibliotek/arrangementer/hjaelp-og-vejledni
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879539@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270408T163000
 DTEND;TZID=Europe/Copenhagen:20270408T174500
 SUMMARY:UDSOLGT - DR Romanklub på Dokk1
@@ -3284,7 +3366,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-baeredygtighed-og-natur-hvordan-ly
  kkedes-man-med-et-flot-udbytte-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270408T163000
 DTEND;TZID=Europe/Copenhagen:20270408T180000
 SUMMARY:Hvordan lykkedes man med et flot udbytte i sin køkkenhave?
@@ -3295,7 +3377,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/baeredygtighed-og-n
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879561@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270408T190000
 DTEND;TZID=Europe/Copenhagen:20270408T210000
 SUMMARY:Hold lægen fra døren
@@ -3305,7 +3387,7 @@ URL:https://dokk1.dk/det-sker/hold-laegen-fra-doeren
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-shaper-haandholdt-cnc-fraesning@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Shaper håndholdt CNC-fræsning
@@ -3315,7 +3397,7 @@ URL:https://godsbanen.dk/kalender/shaper-haandholdt-cnc-fraesning/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-pottery-wheel-course-quick-introduction@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Pottery Wheel Course: Quick Introduction
@@ -3324,9 +3406,19 @@ CATEGORIES:Foredrag & Talks\,Godsbanen
 URL:https://godsbanen.dk/kalender/pottery-wheel-course-quick-introduction/
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879676@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270410T130000
+DTEND;TZID=Europe/Copenhagen:20270410T143000
+SUMMARY:Dokk1 læser livet højt
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/dokk1-laeser-livet-hoejt-11
+END:VEVENT
+BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-faglitteraer-laeseklub-i-ab
  y-2027-04-12@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270412T103000
 DTEND;TZID=Europe/Copenhagen:20270412T113000
 SUMMARY:Faglitterær læseklub i Åby
@@ -3338,7 +3430,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  04-12@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270412T140000
 DTEND;TZID=Europe/Copenhagen:20270412T160000
 SUMMARY:Sprogcafé
@@ -3350,7 +3442,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-04-12@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270412T150000
 DTEND;TZID=Europe/Copenhagen:20270412T170000
 SUMMARY:Lokalhistoriske Samling
@@ -3361,7 +3453,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879326@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270412T163000
 DTEND;TZID=Europe/Copenhagen:20270412T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -3371,7 +3463,7 @@ URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-28
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879482@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270413T130000
 DTEND;TZID=Europe/Copenhagen:20270413T160000
 SUMMARY:Spørgehjørne for slægtsforskere
@@ -3382,7 +3474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-04-13@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270413T130000
 DTEND;TZID=Europe/Copenhagen:20270413T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -3393,7 +3485,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-f
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879330@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270413T163000
 DTEND;TZID=Europe/Copenhagen:20270413T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -3404,7 +3496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-dr-romanklub-aby-udsolgt-2@
  aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270413T163000
 DTEND;TZID=Europe/Copenhagen:20270413T174500
 SUMMARY:DR Romanklub - Åby - Udsolgt
@@ -3416,7 +3508,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-vacciner@aarhus-k
  alender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270413T190000
 DTEND;TZID=Europe/Copenhagen:20270413T200000
 SUMMARY:Vacciner
@@ -3428,7 +3520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-vacciner-om-vac
  cinernes-historie-den-nyeste@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270413T190000
 DTEND;TZID=Europe/Copenhagen:20270413T210000
 SUMMARY:Vacciner  – om vaccinernes historie\, den nyeste forskning og hva
@@ -3440,7 +3532,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879639@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270414T100000
 DTEND;TZID=Europe/Copenhagen:20270414T120000
 SUMMARY:AppsCafé
@@ -3450,7 +3542,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879510@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270414T140000
 DTEND;TZID=Europe/Copenhagen:20270414T160000
 SUMMARY:Studiestøtte til studerende
@@ -3460,7 +3552,7 @@ URL:https://dokk1.dk/det-sker/studiestoette-til-studerende-14
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-0405c3f6-16a9-49d5-a6d1-3e8e1cff227b@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270414T190000
 DTEND;TZID=Europe/Copenhagen:20270414T201500
 SUMMARY:Koncert: Lyden af mayalandet - koncert med Damián Martínez
@@ -3472,7 +3564,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-harlev-bibliotek-arrangementer-litteratur-forfatterforedrag-store-
  ambitiose-hjerte@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270414T190000
 DTEND;TZID=Europe/Copenhagen:20270414T203000
 SUMMARY:Forfatterforedrag: Store ambitiøse hjerte
@@ -3483,7 +3575,7 @@ URL:https://www.aakb.dk/harlev-bibliotek/arrangementer/litteratur/forfatter
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879640@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270415T100000
 DTEND;TZID=Europe/Copenhagen:20270415T120000
 SUMMARY:AppsCafé
@@ -3494,7 +3586,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -04-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270415T100000
 DTEND;TZID=Europe/Copenhagen:20270415T110000
 SUMMARY:Åbys IT-café
@@ -3506,7 +3598,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-gellerup-bibliotek-arrangementer-litteratur-english-poetry-club-20
  27-04-15@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270415T163000
 DTEND;TZID=Europe/Copenhagen:20270415T174500
 SUMMARY:English Poetry Club
@@ -3517,7 +3609,7 @@ URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/litteratur/english
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879570@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270415T190000
 DTEND;TZID=Europe/Copenhagen:20270415T210000
 SUMMARY:Ikke uden kamp
@@ -3527,7 +3619,7 @@ URL:https://dokk1.dk/det-sker/ikke-uden-kamp
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-med-glasering-2@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:DREJEKURSUS med glasering
@@ -3538,7 +3630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  04-19@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270419T140000
 DTEND;TZID=Europe/Copenhagen:20270419T160000
 SUMMARY:Sprogcafé
@@ -3550,7 +3642,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-04-19@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270419T150000
 DTEND;TZID=Europe/Copenhagen:20270419T170000
 SUMMARY:Lokalhistoriske Samling
@@ -3561,7 +3653,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879571@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270419T190000
 DTEND;TZID=Europe/Copenhagen:20270419T210000
 SUMMARY:Skal vi virkelig nå det hele?
@@ -3571,7 +3663,7 @@ URL:https://dokk1.dk/det-sker/skal-vi-virkelig-naa-det-hele
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879440@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270420T163000
 DTEND;TZID=Europe/Copenhagen:20270420T190000
 SUMMARY:Repair Cafe
@@ -3581,7 +3673,7 @@ URL:https://dokk1.dk/det-sker/repair-cafe-42
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879641@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270421T100000
 DTEND;TZID=Europe/Copenhagen:20270421T120000
 SUMMARY:AppsCafé
@@ -3592,7 +3684,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-04-21@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270421T140000
 DTEND;TZID=Europe/Copenhagen:20270421T163000
 SUMMARY:Lektiecafé
@@ -3603,7 +3695,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-f6d51fb3-7406-49c4-a6e2-cd553db4ef4e@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270421T190000
 DTEND;TZID=Europe/Copenhagen:20270421T201500
 SUMMARY:Ib Michael og de største maya-myter
@@ -3614,7 +3706,7 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/ib-michael-og-de-stoerste
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879573@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270421T190000
 DTEND;TZID=Europe/Copenhagen:20270421T210000
 SUMMARY:Er du klar til den sidste procent?
@@ -3624,7 +3716,7 @@ URL:https://dokk1.dk/det-sker/er-du-klar-til-den-sidste-procent
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-lav-din-egen-ring-3@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Smykkekursus: Lav din egen ring
@@ -3634,7 +3726,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-lav-din-egen-ring-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879642@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270422T100000
 DTEND;TZID=Europe/Copenhagen:20270422T120000
 SUMMARY:AppsCafé
@@ -3645,7 +3737,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -04-22@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270422T100000
 DTEND;TZID=Europe/Copenhagen:20270422T110000
 SUMMARY:Åbys IT-café
@@ -3656,7 +3748,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879574@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270423T190000
 DTEND;TZID=Europe/Copenhagen:20270423T210000
 SUMMARY:Er du klar til den sidste procent?
@@ -3666,7 +3758,7 @@ URL:https://dokk1.dk/det-sker/er-du-klar-til-den-sidste-procent-0
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro-4@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:DREJEKURSUS – hurtig intro
@@ -3676,7 +3768,7 @@ URL:https://godsbanen.dk/kalender/drejekursus-hurtig-intro-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879216@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270424T130000
 DTEND;TZID=Europe/Copenhagen:20270424T141500
 SUMMARY:"Skal du ikke snart have en kæreste?"
@@ -3687,7 +3779,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  04-26@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270426T140000
 DTEND;TZID=Europe/Copenhagen:20270426T160000
 SUMMARY:Sprogcafé
@@ -3699,7 +3791,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-04-26@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270426T150000
 DTEND;TZID=Europe/Copenhagen:20270426T170000
 SUMMARY:Lokalhistoriske Samling
@@ -3711,7 +3803,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-litteratur-guidet-faelleslaesning-
  pa-risskov-bibliotek-2027-04-27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270427T130000
 DTEND;TZID=Europe/Copenhagen:20270427T143000
 SUMMARY:Guidet Fælleslæsning på Risskov Bibliotek
@@ -3723,7 +3815,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-first-laugh-then-
  think@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270427T190000
 DTEND;TZID=Europe/Copenhagen:20270427T210000
 SUMMARY:'First laugh\, then think'
@@ -3735,7 +3827,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-first-laugh-the
  n-think-meet-some-researchers-who@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270427T190000
 DTEND;TZID=Europe/Copenhagen:20270427T210000
 SUMMARY:'First laugh\, then think'  – meet some of the researchers who ha
@@ -3747,7 +3839,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879643@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270428T100000
 DTEND;TZID=Europe/Copenhagen:20270428T120000
 SUMMARY:AppsCafé
@@ -3757,7 +3849,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-laer-at-stoebe-i-soelv-3@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Smykkekursus: Lær at støbe i sølv
@@ -3767,7 +3859,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-laer-at-stoebe-i-soelv-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879644@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270429T100000
 DTEND;TZID=Europe/Copenhagen:20270429T120000
 SUMMARY:AppsCafé
@@ -3778,7 +3870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -04-29@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270429T100000
 DTEND;TZID=Europe/Copenhagen:20270429T110000
 SUMMARY:Åbys IT-café
@@ -3789,7 +3881,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879537@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270429T190000
 DTEND;TZID=Europe/Copenhagen:20270429T210000
 SUMMARY:Tøj og alder
@@ -3800,7 +3892,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-05-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270503T100000
 DTEND;TZID=Europe/Copenhagen:20270503T120000
 SUMMARY:Digital Café
@@ -3812,7 +3904,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  05-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270503T140000
 DTEND;TZID=Europe/Copenhagen:20270503T160000
 SUMMARY:Sprogcafé
@@ -3824,7 +3916,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-05-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270503T150000
 DTEND;TZID=Europe/Copenhagen:20270503T170000
 SUMMARY:Lokalhistoriske Samling
@@ -3836,7 +3928,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-litteratur-litteratursnakken-202
  7-05-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270503T160000
 DTEND;TZID=Europe/Copenhagen:20270503T173000
 SUMMARY:Litteratursnakken
@@ -3847,7 +3939,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/litteratur/litter
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879226@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270503T170000
 DTEND;TZID=Europe/Copenhagen:20270503T180000
 SUMMARY:Bogklubben Kort Er Godt
@@ -3857,7 +3949,7 @@ URL:https://dokk1.dk/det-sker/bogklubben-kort-er-godt-11
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879441@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270504T163000
 DTEND;TZID=Europe/Copenhagen:20270504T190000
 SUMMARY:Repair Cafe
@@ -3867,7 +3959,7 @@ URL:https://dokk1.dk/det-sker/repair-cafe-43
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879525@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270504T180000
 DTEND;TZID=Europe/Copenhagen:20270504T200000
 SUMMARY:The Fantasy Fellowship: Chapter 2
@@ -3878,7 +3970,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hasle-bibliotek-arrangementer-viden-og-demokrati-danmarks-genetisk
  e-forhistorie@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270504T190000
 DTEND;TZID=Europe/Copenhagen:20270504T210000
 SUMMARY:Søvn
@@ -3890,7 +3982,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sovn-hvad-laver
  -hjernen-nar-vi-sover@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270504T190000
 DTEND;TZID=Europe/Copenhagen:20270504T210000
 SUMMARY:Søvn  – hvad laver hjernen når vi sover
@@ -3901,7 +3993,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879645@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270505T100000
 DTEND;TZID=Europe/Copenhagen:20270505T120000
 SUMMARY:AppsCafé
@@ -3912,7 +4004,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-05-05@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270505T140000
 DTEND;TZID=Europe/Copenhagen:20270505T163000
 SUMMARY:Lektiecafé
@@ -3923,7 +4015,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879578@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270505T150000
 DTEND;TZID=Europe/Copenhagen:20270505T161500
 SUMMARY:Rundvisning på Dokk1
@@ -3934,7 +4026,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -05-06@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270506T100000
 DTEND;TZID=Europe/Copenhagen:20270506T110000
 SUMMARY:Åbys IT-café
@@ -3945,7 +4037,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro-5@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:DREJEKURSUS – hurtig intro
@@ -3954,9 +4046,19 @@ CATEGORIES:Foredrag & Talks\,Godsbanen
 URL:https://godsbanen.dk/kalender/drejekursus-hurtig-intro-5/
 END:VEVENT
 BEGIN:VEVENT
+UID:dokk1-2879677@aarhus-kalender
+DTSTAMP:20261215T224326Z
+DTSTART;TZID=Europe/Copenhagen:20270508T130000
+DTEND;TZID=Europe/Copenhagen:20270508T143000
+SUMMARY:Dokk1 læser livet højt
+LOCATION:Dokk1
+CATEGORIES:Foredrag & Talks\,Dokk1\,Gratis
+URL:https://dokk1.dk/det-sker/dokk1-laeser-livet-hoejt-12
+END:VEVENT
+BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-viden-og-demokrati-sprogcafe-2027-
  05-10@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270510T140000
 DTEND;TZID=Europe/Copenhagen:20270510T160000
 SUMMARY:Sprogcafé
@@ -3967,7 +4069,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879327@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270510T163000
 DTEND;TZID=Europe/Copenhagen:20270510T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -3977,7 +4079,7 @@ URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-29
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879220@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270510T190000
 DTEND;TZID=Europe/Copenhagen:20270510T203000
 SUMMARY:Arkitektens blik: Gellerup set indefra
@@ -3988,7 +4090,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-hjaelp-dit-ordbli
  nde-barnebarn-med-it-0@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270511T103000
 DTEND;TZID=Europe/Copenhagen:20270511T123000
 SUMMARY:Hjælp dit ordblinde barnebarn med it
@@ -3999,7 +4101,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/hj
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879479@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270511T130000
 DTEND;TZID=Europe/Copenhagen:20270511T160000
 SUMMARY:Spørgehjørne for slægtsforskere
@@ -4010,7 +4112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-litteratur-drs-romanklub-aby-udsolgt-3
  @aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270511T163000
 DTEND;TZID=Europe/Copenhagen:20270511T174500
 SUMMARY:DRs Romanklub - Åby - Udsolgt
@@ -4021,7 +4123,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/drs-romanklu
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879646@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270512T100000
 DTEND;TZID=Europe/Copenhagen:20270512T120000
 SUMMARY:AppsCafé
@@ -4031,7 +4133,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879515@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270512T140000
 DTEND;TZID=Europe/Copenhagen:20270512T160000
 SUMMARY:Studiestøtte til studerende
@@ -4041,7 +4143,7 @@ URL:https://dokk1.dk/det-sker/studiestoette-til-studerende-19
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-6ff0e04e-5332-4ab1-a623-7851299e4704@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270512T183000
 DTEND;TZID=Europe/Copenhagen:20270512T203000
 SUMMARY:Keramik og cava: skab dit eget maya-kunstværk
@@ -4052,7 +4154,7 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/keramik-og-cava-skab-dit-
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879647@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270513T100000
 DTEND;TZID=Europe/Copenhagen:20270513T120000
 SUMMARY:AppsCafé
@@ -4063,7 +4165,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -05-13@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270513T100000
 DTEND;TZID=Europe/Copenhagen:20270513T110000
 SUMMARY:Åbys IT-café
@@ -4074,7 +4176,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879542@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270513T163000
 DTEND;TZID=Europe/Copenhagen:20270513T174500
 SUMMARY:UDSOLGT - DR Romanklub på Dokk1
@@ -4084,7 +4186,7 @@ URL:https://dokk1.dk/det-sker/udsolgt-dr-romanklub-paa-dokk1-9
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro-7@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:DREJEKURSUS – hurtig intro
@@ -4094,7 +4196,7 @@ URL:https://godsbanen.dk/kalender/drejekursus-hurtig-intro-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-formiddagskunst-lap-see-lam-1805207@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270518T110000
 DTEND;TZID=Europe/Copenhagen:20270518T120000
 SUMMARY:Formiddagskunst: Lap-See Lam
@@ -4104,7 +4206,7 @@ URL:https://www.aros.dk/kalender/formiddagskunst-lap-see-lam-1805207/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879445@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270518T163000
 DTEND;TZID=Europe/Copenhagen:20270518T190000
 SUMMARY:Repair Cafe
@@ -4114,7 +4216,7 @@ URL:https://dokk1.dk/det-sker/repair-cafe-47
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879321@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270518T163000
 DTEND;TZID=Europe/Copenhagen:20270518T180000
 SUMMARY:Fully booked! English Book Clubs at Dokk1
@@ -4124,7 +4226,7 @@ URL:https://dokk1.dk/det-sker/fully-booked-english-book-clubs-dokk1-23
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879648@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270519T100000
 DTEND;TZID=Europe/Copenhagen:20270519T120000
 SUMMARY:AppsCafé
@@ -4135,7 +4237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-05-19@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270519T140000
 DTEND;TZID=Europe/Copenhagen:20270519T163000
 SUMMARY:Lektiecafé
@@ -4146,7 +4248,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-smykkekursus-lav-din-egen-ring-4@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Smykkekursus: Lav din egen ring
@@ -4156,7 +4258,7 @@ URL:https://godsbanen.dk/kalender/smykkekursus-lav-din-egen-ring-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879649@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270520T100000
 DTEND;TZID=Europe/Copenhagen:20270520T120000
 SUMMARY:AppsCafé
@@ -4167,7 +4269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -05-20@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270520T100000
 DTEND;TZID=Europe/Copenhagen:20270520T110000
 SUMMARY:Åbys IT-café
@@ -4178,7 +4280,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-med-glasering-3@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:DREJEKURSUS med glasering
@@ -4188,7 +4290,7 @@ URL:https://godsbanen.dk/kalender/drejekursus-med-glasering-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-marmorering@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Marmorering af papir og tekstil
@@ -4199,7 +4301,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-05-24@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270524T150000
 DTEND;TZID=Europe/Copenhagen:20270524T170000
 SUMMARY:Lokalhistoriske Samling
@@ -4210,7 +4312,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879650@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270526T100000
 DTEND;TZID=Europe/Copenhagen:20270526T120000
 SUMMARY:AppsCafé
@@ -4220,7 +4322,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-d6b380a8-3b06-4096-ae69-f46b5d96b081@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270526T190000
 DTEND;TZID=Europe/Copenhagen:20270526T201500
 SUMMARY:Mayaherskere og vikingekonger
@@ -4231,7 +4333,7 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/mayaherskere-og-vikingeko
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879651@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270527T100000
 DTEND;TZID=Europe/Copenhagen:20270527T120000
 SUMMARY:AppsCafé
@@ -4242,7 +4344,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -05-27@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270527T100000
 DTEND;TZID=Europe/Copenhagen:20270527T110000
 SUMMARY:Åbys IT-café
@@ -4253,7 +4355,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-med-glasering-4@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:DREJEKURSUS med glasering
@@ -4264,7 +4366,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-05-31@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270531T150000
 DTEND;TZID=Europe/Copenhagen:20270531T170000
 SUMMARY:Lokalhistoriske Samling
@@ -4275,7 +4377,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/viden-og-demokrati/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879442@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270601T163000
 DTEND;TZID=Europe/Copenhagen:20270601T190000
 SUMMARY:Repair Cafe
@@ -4285,7 +4387,7 @@ URL:https://dokk1.dk/det-sker/repair-cafe-44
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879531@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270601T180000
 DTEND;TZID=Europe/Copenhagen:20270601T200000
 SUMMARY:The Fantasy Fellowship: Chapter 2
@@ -4295,7 +4397,7 @@ URL:https://dokk1.dk/det-sker/fantasy-fellowship-chapter-2-30
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-jewelry-make-your-own-ring-silver@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Jewelry: Make your own ring – silver
@@ -4305,7 +4407,7 @@ URL:https://godsbanen.dk/kalender/jewelry-make-your-own-ring-silver/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879652@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270602T100000
 DTEND;TZID=Europe/Copenhagen:20270602T120000
 SUMMARY:AppsCafé
@@ -4316,7 +4418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-06-02@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270602T140000
 DTEND;TZID=Europe/Copenhagen:20270602T163000
 SUMMARY:Lektiecafé
@@ -4327,7 +4429,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879579@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270602T150000
 DTEND;TZID=Europe/Copenhagen:20270602T161500
 SUMMARY:Rundvisning på Dokk1
@@ -4337,7 +4439,7 @@ URL:https://dokk1.dk/det-sker/rundvisning-paa-dokk1-14
 END:VEVENT
 BEGIN:VEVENT
 UID:moesgaard-2aa0c655-3168-43a7-a8b0-580783a8147c@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270602T190000
 DTEND;TZID=Europe/Copenhagen:20270602T201500
 SUMMARY:Frida Kahlo og det glemte Mexico
@@ -4348,7 +4450,7 @@ URL:https://moesgaardmuseum.dk/besoeg-os/kalender/frida-kahlo-og-det-glemte
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879653@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270603T100000
 DTEND;TZID=Europe/Copenhagen:20270603T120000
 SUMMARY:AppsCafé
@@ -4359,7 +4461,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -06-03@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270603T100000
 DTEND;TZID=Europe/Copenhagen:20270603T110000
 SUMMARY:Åbys IT-café
@@ -4371,7 +4473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-digital-cafe
  -2027-06-07@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270607T100000
 DTEND;TZID=Europe/Copenhagen:20270607T120000
 SUMMARY:Digital Café
@@ -4383,7 +4485,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-viden-og-demokrati-lokalhistoriske
  -samling-2027-06-07@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270607T150000
 DTEND;TZID=Europe/Copenhagen:20270607T170000
 SUMMARY:Lokalhistoriske Samling
@@ -4395,7 +4497,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-litteratur-litteratursnakken-202
  7-06-07@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270607T160000
 DTEND;TZID=Europe/Copenhagen:20270607T173000
 SUMMARY:Litteratursnakken
@@ -4406,7 +4508,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/litteratur/litter
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879227@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270607T170000
 DTEND;TZID=Europe/Copenhagen:20270607T180000
 SUMMARY:Bogklubben Kort Er Godt
@@ -4416,7 +4518,7 @@ URL:https://dokk1.dk/det-sker/bogklubben-kort-er-godt-12
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879480@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270608T130000
 DTEND;TZID=Europe/Copenhagen:20270608T160000
 SUMMARY:Spørgehjørne for slægtsforskere
@@ -4426,7 +4528,7 @@ URL:https://dokk1.dk/det-sker/spoergehjoerne-slaegtsforskere-16
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879654@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270609T100000
 DTEND;TZID=Europe/Copenhagen:20270609T120000
 SUMMARY:AppsCafé
@@ -4436,7 +4538,7 @@ URL:https://dokk1.dk/det-sker/appscafe-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879512@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270609T140000
 DTEND;TZID=Europe/Copenhagen:20270609T160000
 SUMMARY:Studiestøtte til studerende
@@ -4447,7 +4549,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-tranbjerg-bibliotek-arrangementer-hjaelp-og-vejledning-lektiecafe-
  2027-06-09@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270609T140000
 DTEND;TZID=Europe/Copenhagen:20270609T163000
 SUMMARY:Lektiecafé
@@ -4458,7 +4560,7 @@ URL:https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledn
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879655@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270610T100000
 DTEND;TZID=Europe/Copenhagen:20270610T120000
 SUMMARY:AppsCafé
@@ -4469,7 +4571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-hjaelp-og-vejledning-abys-it-cafe-2027
  -06-10@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;TZID=Europe/Copenhagen:20270610T100000
 DTEND;TZID=Europe/Copenhagen:20270610T110000
 SUMMARY:Åbys IT-café
@@ -4480,7 +4582,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/ab
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-drejekursus-hurtig-intro-8@aarhus-kalender
-DTSTAMP:20261214T182820Z
+DTSTAMP:20261215T224326Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:DREJEKURSUS – hurtig intro
