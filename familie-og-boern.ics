@@ -24,54 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dokk1-2879266@aarhus-kalender
-DTSTAMP:20261217T092310Z
-DTSTART;TZID=Europe/Copenhagen:20261217T120000
-DTEND;TZID=Europe/Copenhagen:20261217T143000
-SUMMARY:Fars legestue
-LOCATION:Dokk1
-CATEGORIES:Familie & Børn\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/fars-legestue-80
-END:VEVENT
-BEGIN:VEVENT
-UID:dokk1-2879245@aarhus-kalender
-DTSTAMP:20261217T092310Z
-DTSTART;TZID=Europe/Copenhagen:20261217T160000
-DTEND;TZID=Europe/Copenhagen:20261217T173000
-SUMMARY:Digital Leg for Børn og Familier
-LOCATION:Dokk1
-CATEGORIES:Familie & Børn\,Dokk1\,Gratis
-URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-59
-END:VEVENT
-BEGIN:VEVENT
-UID:aakb-lystrup-bibliotek-arrangementer-born-hojtlaesning-med-bogspiloppen
- -11@aarhus-kalender
-DTSTAMP:20261217T092310Z
-DTSTART;TZID=Europe/Copenhagen:20261217T160000
-DTEND;TZID=Europe/Copenhagen:20261217T170000
-SUMMARY:Højtlæsning med Bogspiloppen
-LOCATION:Lystrup Bibliotek
-CATEGORIES:Familie & Børn\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/hojtlaesning-m
- ed-bogspiloppen-11
-END:VEVENT
-BEGIN:VEVENT
-UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-37@aa
- rhus-kalender
-DTSTAMP:20261217T092310Z
-DTSTART;TZID=Europe/Copenhagen:20261217T160000
-DTEND;TZID=Europe/Copenhagen:20261217T173000
-SUMMARY:Lektiecafé for børn og unge
-LOCATION:Lystrup Bibliotek
-CATEGORIES:Familie & Børn\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-bor
- n-og-unge-37
-END:VEVENT
-BEGIN:VEVENT
 UID:mh-/kalender/home-alone-in-concert@aarhus-kalender
-DTSTAMP:20261217T092310Z
-DTSTART;TZID=Europe/Copenhagen:20261217T190000
-DTEND;TZID=Europe/Copenhagen:20261217T210000
+DTSTAMP:20261218T091446Z
+DTSTART;TZID=Europe/Copenhagen:20261218T190000
+DTEND;TZID=Europe/Copenhagen:20261218T210000
 SUMMARY:Home Alone in Concert - Aarhus Symfoniorkester
 LOCATION:Musikhuset Aarhus
 CATEGORIES:Familie & Børn\,Musikhuset Aarhus
@@ -79,7 +35,7 @@ URL:https://www.musikhuset.dk/kalender/home-alone-in-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-19122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261219T090000
 DTEND;TZID=Europe/Copenhagen:20261219T160000
 SUMMARY:Ferie i farver for børn
@@ -89,7 +45,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-19122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/borstes-juleshow@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261219T100000
 DTEND;TZID=Europe/Copenhagen:20261219T120000
 SUMMARY:Børstes store julefest
@@ -100,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-born-ved-kreabordet-en-julehund-1
  @aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261219T100000
 DTEND;TZID=Europe/Copenhagen:20261219T130000
 SUMMARY:Ved kreabordet: En julehund
@@ -112,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-born-julemusen-borneteater-0@aarhu
  s-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261219T100000
 DTEND;TZID=Europe/Copenhagen:20261219T104000
 SUMMARY:Julemusen - børneteater
@@ -123,7 +79,7 @@ URL:https://www.aakb.dk/risskov-bibliotek/arrangementer/born/julemusen-born
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetimen-favoritter-fra-samlingen-1912@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261219T103000
 DTEND;TZID=Europe/Copenhagen:20261219T111500
 SUMMARY:Børnetimen - Favoritter fra samlingen
@@ -133,7 +89,7 @@ URL:https://www.aros.dk/kalender/boernetimen-favoritter-fra-samlingen-1912/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-20122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261220T090000
 DTEND;TZID=Europe/Copenhagen:20261220T160000
 SUMMARY:Ferie i farver for børn
@@ -143,7 +99,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-20122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-julehistorie-i-as-seen-below-201226@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261220T103000
 DTEND;TZID=Europe/Copenhagen:20261220T110000
 SUMMARY:Julehistorie i As Seen Below
@@ -153,7 +109,7 @@ URL:https://www.aros.dk/kalender/julehistorie-i-as-seen-below-201226/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-21122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261221T090000
 DTEND;TZID=Europe/Copenhagen:20261221T160000
 SUMMARY:Ferie i farver for børn
@@ -163,7 +119,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-21122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/pap-up-vaerksted@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261221T110000
 DTEND;TZID=Europe/Copenhagen:20261221T130000
 SUMMARY:Pap-Up værksted
@@ -173,7 +129,7 @@ URL:https://www.musikhuset.dk/kalender/pap-up-vaerksted
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-22122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261222T090000
 DTEND;TZID=Europe/Copenhagen:20261222T160000
 SUMMARY:Ferie i farver for børn
@@ -183,7 +139,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-22122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-23122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261223T090000
 DTEND;TZID=Europe/Copenhagen:20261223T160000
 SUMMARY:Ferie i farver for børn
@@ -193,7 +149,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-23122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-26122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261226T090000
 DTEND;TZID=Europe/Copenhagen:20261226T160000
 SUMMARY:Ferie i farver for børn
@@ -203,7 +159,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-26122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-27122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261227T090000
 DTEND;TZID=Europe/Copenhagen:20261227T160000
 SUMMARY:Ferie i farver for børn
@@ -213,7 +169,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-27122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-28122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261228T090000
 DTEND;TZID=Europe/Copenhagen:20261228T160000
 SUMMARY:Ferie i farver for børn
@@ -223,7 +179,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-28122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-29122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261229T090000
 DTEND;TZID=Europe/Copenhagen:20261229T160000
 SUMMARY:Ferie i farver for børn
@@ -233,7 +189,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-29122026/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-30122026@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20261230T090000
 DTEND;TZID=Europe/Copenhagen:20261230T160000
 SUMMARY:Ferie i farver for børn
@@ -244,7 +200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-de-tavse-borns-stemmer-0@aarh
  us-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270124
 SUMMARY:De tavse børns stemmer
@@ -255,7 +211,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/de-tavse-borns
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-02012027@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270102T090000
 DTEND;TZID=Europe/Copenhagen:20270102T160000
 SUMMARY:Ferie i farver for børn
@@ -265,7 +221,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-02012027/
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-ferie-i-farver-for-boern-03012027@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270103T090000
 DTEND;TZID=Europe/Copenhagen:20270103T160000
 SUMMARY:Ferie i farver for børn
@@ -275,7 +231,7 @@ URL:https://www.aros.dk/kalender/ferie-i-farver-for-boern-03012027/
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879391@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270105T160000
 DTEND;TZID=Europe/Copenhagen:20270105T173000
 SUMMARY:KREAværksted: Mit nye år
@@ -285,7 +241,7 @@ URL:https://dokk1.dk/det-sker/kreavaerksted-mit-nye-aar-1
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879392@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270106T160000
 DTEND;TZID=Europe/Copenhagen:20270106T173000
 SUMMARY:KREAværksted: Mit nye år
@@ -295,7 +251,7 @@ URL:https://dokk1.dk/det-sker/kreavaerksted-mit-nye-aar-2
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879299@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270107T120000
 DTEND;TZID=Europe/Copenhagen:20270107T143000
 SUMMARY:Fars legestue
@@ -305,7 +261,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-113
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879256@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270107T160000
 DTEND;TZID=Europe/Copenhagen:20270107T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -316,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-39@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270107T160000
 DTEND;TZID=Europe/Copenhagen:20270107T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -328,7 +284,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-natur-i-kunst-9-jan-2027@aarhu
  s-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270109T103000
 DTEND;TZID=Europe/Copenhagen:20270109T111500
 SUMMARY:Børnetime: Natur i kunst
@@ -340,7 +296,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-bornebogklubben-7@aarhus-kal
  ender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270112T153000
 DTEND;TZID=Europe/Copenhagen:20270112T164500
 SUMMARY:Børnebogklubben
@@ -351,7 +307,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/bornebogklubb
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/ringen@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270112T163000
 DTEND;TZID=Europe/Copenhagen:20270112T183000
 SUMMARY:Ringen - Familieopera
@@ -361,7 +317,7 @@ URL:https://www.musikhuset.dk/kalender/ringen
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879287@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270114T120000
 DTEND;TZID=Europe/Copenhagen:20270114T143000
 SUMMARY:Fars legestue
@@ -371,7 +327,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-101
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879246@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270114T160000
 DTEND;TZID=Europe/Copenhagen:20270114T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -382,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-41@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270114T160000
 DTEND;TZID=Europe/Copenhagen:20270114T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -393,7 +349,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-bor
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879265@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270121T120000
 DTEND;TZID=Europe/Copenhagen:20270121T143000
 SUMMARY:Fars legestue
@@ -403,7 +359,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-79
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879259@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270121T160000
 DTEND;TZID=Europe/Copenhagen:20270121T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -414,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-43@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270121T160000
 DTEND;TZID=Europe/Copenhagen:20270121T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -425,7 +381,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-bor
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879239@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270122T103000
 DTEND;TZID=Europe/Copenhagen:20270122T111500
 SUMMARY:Dig & din baby - Leg og peg
@@ -435,7 +391,7 @@ URL:https://dokk1.dk/det-sker/dig-din-baby-leg-og-peg-23
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/familieteater@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270123T120000
 DTEND;TZID=Europe/Copenhagen:20270123T140000
 SUMMARY:Familieteater
@@ -445,7 +401,7 @@ URL:https://www.musikhuset.dk/kalender/familieteater
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879286@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270128T120000
 DTEND;TZID=Europe/Copenhagen:20270128T143000
 SUMMARY:Fars legestue
@@ -455,7 +411,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-100
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879260@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270128T160000
 DTEND;TZID=Europe/Copenhagen:20270128T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -466,7 +422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-45@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270128T160000
 DTEND;TZID=Europe/Copenhagen:20270128T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -477,7 +433,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-bor
 END:VEVENT
 BEGIN:VEVENT
 UID:va-2c901262-161c-4439-a333-177cfc7cc5c7-0@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Kazoo - Børnemusikfestival i Musikhuset Aarhus
@@ -489,7 +445,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-kreabordet-collage-kort@aarh
  us-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270201T150000
 DTEND;TZID=Europe/Copenhagen:20270201T170000
 SUMMARY:Kreabordet: Collage-kort
@@ -501,7 +457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-bornebogklubben-9@aarhus-kal
  ender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270202T153000
 DTEND;TZID=Europe/Copenhagen:20270202T164500
 SUMMARY:Børnebogklubben
@@ -513,7 +469,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-bavnehoj-bibliotek-arrangementer-born-eventyr-skrinet@aarhus-kalen
  der
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270203T093000
 DTEND;TZID=Europe/Copenhagen:20270203T101500
 SUMMARY:EVENTYR-skrinet
@@ -524,7 +480,7 @@ URL:https://www.aakb.dk/bavnehoj-bibliotek/arrangementer/born/eventyr-skrin
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879279@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270204T120000
 DTEND;TZID=Europe/Copenhagen:20270204T143000
 SUMMARY:Fars legestue
@@ -534,7 +490,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-93
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879248@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270204T160000
 DTEND;TZID=Europe/Copenhagen:20270204T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -545,7 +501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-47@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270204T160000
 DTEND;TZID=Europe/Copenhagen:20270204T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -556,7 +512,7 @@ URL:https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-bor
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879236@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270205T103000
 DTEND;TZID=Europe/Copenhagen:20270205T111500
 SUMMARY:Dig & din baby - Leg og peg
@@ -566,7 +522,7 @@ URL:https://dokk1.dk/det-sker/dig-din-baby-leg-og-peg-20
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879289@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270211T120000
 DTEND;TZID=Europe/Copenhagen:20270211T143000
 SUMMARY:Fars legestue
@@ -576,7 +532,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-103
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879247@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270211T160000
 DTEND;TZID=Europe/Copenhagen:20270211T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -587,7 +543,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-49@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270211T160000
 DTEND;TZID=Europe/Copenhagen:20270211T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -599,7 +555,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-13-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270213T103000
 DTEND;TZID=Europe/Copenhagen:20270213T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -611,7 +567,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-risskov-bibliotek-arrangementer-born-laer-lave-et-manga-panel-0@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270213T123000
 DTEND;TZID=Europe/Copenhagen:20270213T140000
 SUMMARY:Lær at lave et manga-panel
@@ -623,7 +579,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-14-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270214T103000
 DTEND;TZID=Europe/Copenhagen:20270214T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -635,7 +591,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-15-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270215T103000
 DTEND;TZID=Europe/Copenhagen:20270215T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -647,7 +603,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-16-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270216T103000
 DTEND;TZID=Europe/Copenhagen:20270216T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -659,7 +615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-17-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270217T103000
 DTEND;TZID=Europe/Copenhagen:20270217T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -671,7 +627,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-18-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270218T103000
 DTEND;TZID=Europe/Copenhagen:20270218T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -683,19 +639,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-hojbjerg-bibliotek-arrangementer-born-en-rejse-gennem-solsystemet-
  med-rumhunden-ozzy@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270219T100000
 DTEND;TZID=Europe/Copenhagen:20270219T110000
 SUMMARY:En rejse gennem Solsystemet - med RumHunden Ozzy
 LOCATION:Højbjerg Bibliotek
-CATEGORIES:Familie & Børn\,Aarhus Kommunes Biblioteker\,Gratis
+CATEGORIES:Familie & Børn\,Aarhus Kommunes Biblioteker
 URL:https://www.aakb.dk/hojbjerg-bibliotek/arrangementer/born/en-rejse-genn
  em-solsystemet-med-rumhunden-ozzy
 END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-19-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270219T103000
 DTEND;TZID=Europe/Copenhagen:20270219T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -707,7 +663,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-beder-malling-bibliotek-arrangementer-born-en-rejse-gennem-solsyst
  emet-med-rumhunden-ozzy-1@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270219T130000
 DTEND;TZID=Europe/Copenhagen:20270219T144500
 SUMMARY:En rejse gennem Solsystemet - med RumHunden Ozzy
@@ -719,7 +675,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-20-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270220T103000
 DTEND;TZID=Europe/Copenhagen:20270220T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -731,7 +687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-farver-i-kunst-21-feb-2027@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270221T103000
 DTEND;TZID=Europe/Copenhagen:20270221T111500
 SUMMARY:Børnetime på vinterferie: Farver i kunst
@@ -742,7 +698,7 @@ URL:https://www.aros.dk/kalender/boernetime-kunst-for-boern-farver-i-kunst-
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879288@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270225T120000
 DTEND;TZID=Europe/Copenhagen:20270225T143000
 SUMMARY:Fars legestue
@@ -752,7 +708,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-102
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879253@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270225T160000
 DTEND;TZID=Europe/Copenhagen:20270225T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -763,7 +719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-lystrup-bibliotek-arrangementer-born-lektiecafe-born-og-unge-51@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270225T160000
 DTEND;TZID=Europe/Copenhagen:20270225T173000
 SUMMARY:Lektiecafé for børn og unge
@@ -775,7 +731,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-viby-bibliotek-arrangementer-born-leg-musik-og-bevaegelse@aarhus-k
  alender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270227T100000
 DTEND;TZID=Europe/Copenhagen:20270227T113000
 SUMMARY:Leg\, musik og bevægelse
@@ -787,7 +743,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-kreabordet-venskabsarmband@a
  arhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270301T150000
 DTEND;TZID=Europe/Copenhagen:20270301T170000
 SUMMARY:Kreabordet: Venskabsarmbånd
@@ -799,7 +755,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-bornebogklubben-11@aarhus-ka
  lender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270302T153000
 DTEND;TZID=Europe/Copenhagen:20270302T164500
 SUMMARY:Børnebogklubben
@@ -810,7 +766,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/bornebogklubb
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879267@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270304T120000
 DTEND;TZID=Europe/Copenhagen:20270304T143000
 SUMMARY:Fars legestue
@@ -820,7 +776,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-81
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879241@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270304T160000
 DTEND;TZID=Europe/Copenhagen:20270304T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -830,7 +786,7 @@ URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-55
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879300@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270311T120000
 DTEND;TZID=Europe/Copenhagen:20270311T143000
 SUMMARY:Fars legestue
@@ -840,7 +796,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-114
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879240@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270311T160000
 DTEND;TZID=Europe/Copenhagen:20270311T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -851,7 +807,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-maerkelige-former-i-kunst-13-m
  arts-2027@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270313T103000
 DTEND;TZID=Europe/Copenhagen:20270313T111500
 SUMMARY:Børnetime: Mærkelige former i kunst
@@ -862,7 +818,7 @@ URL:https://www.aros.dk/kalender/boernetime-kunst-for-boern-maerkelige-form
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879290@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270318T120000
 DTEND;TZID=Europe/Copenhagen:20270318T143000
 SUMMARY:Fars legestue
@@ -872,7 +828,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-104
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879242@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270318T160000
 DTEND;TZID=Europe/Copenhagen:20270318T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -882,7 +838,7 @@ URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-56
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879292@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270401T120000
 DTEND;TZID=Europe/Copenhagen:20270401T143000
 SUMMARY:Fars legestue
@@ -892,7 +848,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-106
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879243@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270401T160000
 DTEND;TZID=Europe/Copenhagen:20270401T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -903,7 +859,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-kreabordet-blode-monstre@aar
  hus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270405T150000
 DTEND;TZID=Europe/Copenhagen:20270405T170000
 SUMMARY:Kreabordet: Møgmis i filt
@@ -915,7 +871,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-bornebogklubben-13@aarhus-ka
  lender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270406T153000
 DTEND;TZID=Europe/Copenhagen:20270406T164500
 SUMMARY:Børnebogklubben
@@ -926,7 +882,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/bornebogklubb
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879280@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270408T120000
 DTEND;TZID=Europe/Copenhagen:20270408T143000
 SUMMARY:Fars legestue
@@ -936,7 +892,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-94
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879244@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270408T160000
 DTEND;TZID=Europe/Copenhagen:20270408T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -947,7 +903,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-ansigter-i-kunst-10-april-2027
  @aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270410T103000
 DTEND;TZID=Europe/Copenhagen:20270410T111500
 SUMMARY:Børnetime: Ansigter i kunst
@@ -958,7 +914,7 @@ URL:https://www.aros.dk/kalender/boernetime-kunst-for-boern-ansigter-i-kuns
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879281@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270415T120000
 DTEND;TZID=Europe/Copenhagen:20270415T143000
 SUMMARY:Fars legestue
@@ -968,7 +924,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-95
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879249@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270415T160000
 DTEND;TZID=Europe/Copenhagen:20270415T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -978,7 +934,7 @@ URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-63
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879235@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270416T103000
 DTEND;TZID=Europe/Copenhagen:20270416T111500
 SUMMARY:Dig & din baby - Leg og peg
@@ -988,7 +944,7 @@ URL:https://dokk1.dk/det-sker/dig-din-baby-leg-og-peg-19
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879301@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270422T120000
 DTEND;TZID=Europe/Copenhagen:20270422T143000
 SUMMARY:Fars legestue
@@ -998,7 +954,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-115
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879257@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270422T160000
 DTEND;TZID=Europe/Copenhagen:20270422T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1008,7 +964,7 @@ URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-71
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879302@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270429T120000
 DTEND;TZID=Europe/Copenhagen:20270429T143000
 SUMMARY:Fars legestue
@@ -1018,7 +974,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-116
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879258@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270429T160000
 DTEND;TZID=Europe/Copenhagen:20270429T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1029,7 +985,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-kreabordet-mal-pa-sten@aarhu
  s-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270503T150000
 DTEND;TZID=Europe/Copenhagen:20270503T170000
 SUMMARY:Kreabordet: Mimbo Jimbo på sten
@@ -1041,7 +997,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-bornebogklubben-15@aarhus-ka
  lender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270504T153000
 DTEND;TZID=Europe/Copenhagen:20270504T164500
 SUMMARY:Børnebogklubben
@@ -1052,7 +1008,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/bornebogklubb
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879293@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270513T120000
 DTEND;TZID=Europe/Copenhagen:20270513T143000
 SUMMARY:Fars legestue
@@ -1062,7 +1018,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-107
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879250@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270513T160000
 DTEND;TZID=Europe/Copenhagen:20270513T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1072,7 +1028,7 @@ URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-64
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879282@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270520T120000
 DTEND;TZID=Europe/Copenhagen:20270520T143000
 SUMMARY:Fars legestue
@@ -1082,7 +1038,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-96
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879254@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270520T160000
 DTEND;TZID=Europe/Copenhagen:20270520T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1093,7 +1049,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aros-kalender-boernetime-kunst-for-boern-sanser-og-kunst-22-maj-2027@aa
  rhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270522T103000
 DTEND;TZID=Europe/Copenhagen:20270522T111500
 SUMMARY:Børnetime: Sanser og kunst
@@ -1104,7 +1060,7 @@ URL:https://www.aros.dk/kalender/boernetime-kunst-for-boern-sanser-og-kunst
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879303@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270527T120000
 DTEND;TZID=Europe/Copenhagen:20270527T143000
 SUMMARY:Fars legestue
@@ -1114,7 +1070,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-117
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879261@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270527T160000
 DTEND;TZID=Europe/Copenhagen:20270527T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1125,7 +1081,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-bornebogklubben-17@aarhus-ka
  lender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270601T153000
 DTEND;TZID=Europe/Copenhagen:20270601T164500
 SUMMARY:Børnebogklubben
@@ -1136,7 +1092,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/bornebogklubb
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879304@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270603T120000
 DTEND;TZID=Europe/Copenhagen:20270603T143000
 SUMMARY:Fars legestue
@@ -1146,7 +1102,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-118
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879251@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270603T160000
 DTEND;TZID=Europe/Copenhagen:20270603T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1157,7 +1113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-born-kreabordet-perlepladeis@aarh
  us-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270607T150000
 DTEND;TZID=Europe/Copenhagen:20270607T170000
 SUMMARY:Kreabordet: Perlepladeis
@@ -1168,7 +1124,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/kreabordet-pe
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879273@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270610T120000
 DTEND;TZID=Europe/Copenhagen:20270610T143000
 SUMMARY:Fars legestue
@@ -1178,7 +1134,7 @@ URL:https://dokk1.dk/det-sker/fars-legestue-87
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879255@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270610T160000
 DTEND;TZID=Europe/Copenhagen:20270610T173000
 SUMMARY:Digital Leg for Børn og Familier
@@ -1188,7 +1144,7 @@ URL:https://dokk1.dk/det-sker/digital-leg-boern-og-familier-69
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879430@aarhus-kalender
-DTSTAMP:20261217T092310Z
+DTSTAMP:20261218T091446Z
 DTSTART;TZID=Europe/Copenhagen:20270612T103000
 DTEND;TZID=Europe/Copenhagen:20270612T113000
 SUMMARY:Mød instrumentet – Fløjte
