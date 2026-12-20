@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mh-/kalender/grin-til-gavn@aarhus-kalender
-DTSTAMP:20261219T090333Z
+DTSTAMP:20261220T091016Z
 DTSTART;TZID=Europe/Copenhagen:20261227T150000
 DTEND;TZID=Europe/Copenhagen:20261227T170000
 SUMMARY:Grin til Gavn - Red Barnet comedyshow
@@ -35,7 +35,7 @@ URL:https://www.musikhuset.dk/kalender/grin-til-gavn
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/rasmus-wallbridge@aarhus-kalender
-DTSTAMP:20261219T090333Z
+DTSTAMP:20261220T091016Z
 DTSTART;TZID=Europe/Copenhagen:20270108T183000
 DTEND;TZID=Europe/Copenhagen:20270108T203000
 SUMMARY:Rasmus Wallbridge - Små Sensationer
@@ -45,7 +45,7 @@ URL:https://www.musikhuset.dk/kalender/rasmus-wallbridge
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/carsten-eskelund@aarhus-kalender
-DTSTAMP:20261219T090333Z
+DTSTAMP:20261220T091016Z
 DTSTART;TZID=Europe/Copenhagen:20270115T190000
 DTEND;TZID=Europe/Copenhagen:20270115T210000
 SUMMARY:Carsten Eskelund - Mod Menneske!
@@ -55,7 +55,7 @@ URL:https://www.musikhuset.dk/kalender/carsten-eskelund
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/magt@aarhus-kalender
-DTSTAMP:20261219T090333Z
+DTSTAMP:20261220T091016Z
 DTSTART;TZID=Europe/Copenhagen:20270120T193000
 DTEND;TZID=Europe/Copenhagen:20270120T213000
 SUMMARY:MAGT - MAGT FOR ENHVER PRIS
@@ -65,7 +65,7 @@ URL:https://www.musikhuset.dk/kalender/magt
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/trines-mor@aarhus-kalender
-DTSTAMP:20261219T090333Z
+DTSTAMP:20261220T091016Z
 DTSTART;TZID=Europe/Copenhagen:20270122T180000
 DTEND;TZID=Europe/Copenhagen:20270122T200000
 SUMMARY:Trines mor - Bodil Jørgensen og Lisbeth Wulff
@@ -75,7 +75,7 @@ URL:https://www.musikhuset.dk/kalender/trines-mor
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/torben-chris@aarhus-kalender
-DTSTAMP:20261219T090333Z
+DTSTAMP:20261220T091016Z
 DTSTART;TZID=Europe/Copenhagen:20270123T190000
 DTEND;TZID=Europe/Copenhagen:20270123T210000
 SUMMARY:Torben Chris - LatterLIG
