@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:vv-events-homecoming-bogfinkevej-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:Homecoming 2026
@@ -35,7 +35,7 @@ URL:https://www.volumevillage.dk/events/homecoming-bogfinkevej-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/infernal-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Infernal
@@ -45,7 +45,7 @@ URL:https://train.dk/kalender/infernal-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/magtens-korridorer-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Magtens Korridorer
@@ -55,7 +55,7 @@ URL:https://train.dk/kalender/magtens-korridorer-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/dr-big-bands-nytarskoncert@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270106T193000
 DTEND;TZID=Europe/Copenhagen:20270106T213000
 SUMMARY:DR Big Bands nytårskoncert - Med Cécile McLorin Salvant og Miho H
@@ -66,7 +66,7 @@ URL:https://www.musikhuset.dk/kalender/dr-big-bands-nytarskoncert
 END:VEVENT
 BEGIN:VEVENT
 UID:va-c9e2c2a9-9e42-4281-bb0e-921e413754fb-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Nytårskoncert 2027 i Musikhuset Aarhus
@@ -77,7 +77,7 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/nytaarskoncer
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/nytarsgalla@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270107T190000
 DTEND;TZID=Europe/Copenhagen:20270107T210000
 SUMMARY:Nytårsgalla - Aarhus Symfoniorkester
@@ -87,7 +87,7 @@ URL:https://www.musikhuset.dk/kalender/nytarsgalla
 END:VEVENT
 BEGIN:VEVENT
 UID:va-1f091300-b472-48de-b271-00ce218b1abe-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Candlelight-koncerter i Aarhus
@@ -98,7 +98,7 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/candlelight-k
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/unmuted-showcase-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Unmuted Showcase
@@ -108,7 +108,7 @@ URL:https://train.dk/kalender/unmuted-showcase-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/iceage-2/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270108T200000
 DTEND;TZID=Europe/Copenhagen:20270108T220000
 SUMMARY:Iceage + Support Haloplus+
@@ -118,7 +118,7 @@ URL:https://voxhall.dk/koncerter/iceage-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/peter-sommer@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270108T210000
 DTEND;TZID=Europe/Copenhagen:20270108T230000
 SUMMARY:Peter Sommer
@@ -128,7 +128,7 @@ URL:https://www.musikhuset.dk/kalender/peter-sommer
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/davidbowie80-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:David Bowie 80 – En hyldestkoncert
@@ -138,7 +138,7 @@ URL:https://train.dk/kalender/davidbowie80-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/wesmo-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Wesmo
@@ -148,7 +148,7 @@ URL:https://train.dk/kalender/wesmo-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/davidbowie80-2027-2@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:David Bowie 80 – En hyldestkoncert
@@ -158,7 +158,7 @@ URL:https://train.dk/kalender/davidbowie80-2027-2
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/tonicas-nytarskoncert@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270110T150000
 DTEND;TZID=Europe/Copenhagen:20270110T170000
 SUMMARY:Tonicas nytårskoncert - med Andrea Pellegrini
@@ -168,7 +168,7 @@ URL:https://www.musikhuset.dk/kalender/tonicas-nytarskoncert
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/thencomessilence-agentsidegrinder-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Then Comes Silence × Agent Side Grinder
@@ -178,7 +178,7 @@ URL:https://train.dk/kalender/thencomessilence-agentsidegrinder-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/fabrak_27/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270115T200000
 DTEND;TZID=Europe/Copenhagen:20270115T220000
 SUMMARY:FABRÄK
@@ -188,7 +188,7 @@ URL:https://voxhall.dk/koncerter/fabrak_27/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/rigmor-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Rigmor
@@ -198,7 +198,7 @@ URL:https://train.dk/kalender/rigmor-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879689@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270116T120000
 DTEND;TZID=Europe/Copenhagen:20270116T125000
 SUMMARY:Livet Er En Drøm - meditationskoncert (den kl. 12)
@@ -209,7 +209,7 @@ URL:https://dokk1.dk/det-sker/livet-er-en-droem-meditationskoncert-den-kl-1
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879690@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270116T140000
 DTEND;TZID=Europe/Copenhagen:20270116T145000
 SUMMARY:Livet Er En Drøm - meditationskoncert (den kl. 14)
@@ -220,7 +220,7 @@ URL:https://dokk1.dk/det-sker/livet-er-en-droem-meditationskoncert-den-kl-1
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/niels-lan-doky@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270116T200000
 DTEND;TZID=Europe/Copenhagen:20270116T220000
 SUMMARY:Niels Lan Doky
@@ -230,7 +230,7 @@ URL:https://www.musikhuset.dk/kalender/niels-lan-doky
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/syng-syng-syng@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270118T190000
 DTEND;TZID=Europe/Copenhagen:20270118T210000
 SUMMARY:Syng! Syng! Syng! - Fællessang og pop-skrål
@@ -240,7 +240,7 @@ URL:https://www.musikhuset.dk/kalender/syng-syng-syng
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/mattias-kolstrup-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Mattias Kolstrup
@@ -250,7 +250,7 @@ URL:https://train.dk/kalender/mattias-kolstrup-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/de-fire-arstider@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270121T190000
 DTEND;TZID=Europe/Copenhagen:20270121T210000
 SUMMARY:De fire årstider - Aarhus Symfoniorkester
@@ -260,7 +260,7 @@ URL:https://www.musikhuset.dk/kalender/de-fire-arstider
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/knud-romer-mikael-k@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270121T193000
 DTEND;TZID=Europe/Copenhagen:20270121T213000
 SUMMARY:Knud Romer & Mikael K
@@ -270,7 +270,7 @@ URL:https://www.musikhuset.dk/kalender/knud-romer-mikael-k
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/lifefest-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Lifesick × Purified In Blood × Real Impact × Violence × SKIRT.
@@ -280,7 +280,7 @@ URL:https://train.dk/kalender/lifefest-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/laura-vejlby-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Laura Vejlby
@@ -290,7 +290,7 @@ URL:https://train.dk/kalender/laura-vejlby-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/tigeroak@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270122T193000
 DTEND;TZID=Europe/Copenhagen:20270122T213000
 SUMMARY:Tigeroak
@@ -300,7 +300,7 @@ URL:https://www.musikhuset.dk/kalender/tigeroak
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/roben-knud/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270122T200000
 DTEND;TZID=Europe/Copenhagen:20270122T220000
 SUMMARY:Roben & Knud
@@ -310,7 +310,7 @@ URL:https://voxhall.dk/koncerter/roben-knud/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/oilly-wallace-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Oilly Wallace
@@ -320,7 +320,7 @@ URL:https://train.dk/kalender/oilly-wallace-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/juno-standart-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Juno × Standart
@@ -330,7 +330,7 @@ URL:https://train.dk/kalender/juno-standart-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/marmen-quartet-og-mathias-kjoller@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270123T130000
 DTEND;TZID=Europe/Copenhagen:20270123T150000
 SUMMARY:Marmen Quartet og Mathias Kjøller
@@ -340,7 +340,7 @@ URL:https://www.musikhuset.dk/kalender/marmen-quartet-og-mathias-kjoller
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/bo-evers@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270123T200000
 DTEND;TZID=Europe/Copenhagen:20270123T220000
 SUMMARY:Bo Evers
@@ -350,7 +350,7 @@ URL:https://www.musikhuset.dk/kalender/bo-evers
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/hvalfugl-2/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270123T200000
 DTEND;TZID=Europe/Copenhagen:20270123T220000
 SUMMARY:Hvalfugl
@@ -359,8 +359,18 @@ CATEGORIES:Musik & Koncerter\,VoxHall
 URL:https://voxhall.dk/koncerter/hvalfugl-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:bh-trykkerbanden-20270124-100000@aarhus-kalender
+DTSTAMP:20261225T095814Z
+DTSTART;TZID=Europe/Copenhagen:20270124T100000
+DTEND;TZID=Europe/Copenhagen:20270124T160000
+SUMMARY:Trykkerbanden
+LOCATION:Beboernes Hus
+CATEGORIES:Musik & Koncerter\,Beboernes Hus
+URL:https://beboerneshus.dk/kalender/
+END:VEVENT
+BEGIN:VEVENT
 UID:mh-/kalender/kammerkoncert-flojte-og-strygekvartet@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270124T150000
 DTEND;TZID=Europe/Copenhagen:20270124T170000
 SUMMARY:Kammerkoncert: Fløjte- og strygekvartet
@@ -371,7 +381,7 @@ URL:https://www.musikhuset.dk/kalender/kammerkoncert-flojte-og-strygekvarte
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/tina-dickow@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270124T160000
 DTEND;TZID=Europe/Copenhagen:20270124T180000
 SUMMARY:Tina Dickow
@@ -381,7 +391,7 @@ URL:https://www.musikhuset.dk/kalender/tina-dickow
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/morgensang-i-musikhuset@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270128T090000
 DTEND;TZID=Europe/Copenhagen:20270128T110000
 SUMMARY:Morgensang i Musikhuset
@@ -391,7 +401,7 @@ URL:https://www.musikhuset.dk/kalender/morgensang-i-musikhuset
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/jean-efflam-bavouzet@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270128T190000
 DTEND;TZID=Europe/Copenhagen:20270128T210000
 SUMMARY:Jean-Efflam Bavouzet - Debussys præludier og Claire de Lune
@@ -401,7 +411,7 @@ URL:https://www.musikhuset.dk/kalender/jean-efflam-bavouzet
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/calby@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270128T200000
 DTEND;TZID=Europe/Copenhagen:20270128T220000
 SUMMARY:Calby - med band
@@ -411,7 +421,7 @@ URL:https://www.musikhuset.dk/kalender/calby
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/alien-force-animalyze-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alien Force × Animalyze
@@ -421,7 +431,7 @@ URL:https://train.dk/kalender/alien-force-animalyze-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-dragnwinter@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Drag'N'Winter
@@ -431,7 +441,7 @@ URL:https://www.volumevillage.dk/events/dragnwinter
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/sibelius-2@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270129T190000
 DTEND;TZID=Europe/Copenhagen:20270129T210000
 SUMMARY:Sibelius 2 - Aarhus Symfoniorkester
@@ -441,7 +451,7 @@ URL:https://www.musikhuset.dk/kalender/sibelius-2
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/thor-farlov-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Thor Farlov
@@ -451,7 +461,7 @@ URL:https://train.dk/kalender/thor-farlov-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/patrick-walshe-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Patrick Walshe
@@ -461,7 +471,7 @@ URL:https://train.dk/kalender/patrick-walshe-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-horned-almighty-release-dread-witch-svaekling@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Horned Almighty release + Dread Witch & Svækling
@@ -472,7 +482,7 @@ URL:https://godsbanen.dk/kalender/horned-almighty-release-dread-witch-svaek
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/undergang-malformed/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270130T200000
 DTEND;TZID=Europe/Copenhagen:20270130T220000
 SUMMARY:Undergang & Malformed + Support Foetorem
@@ -483,7 +493,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gb-tal-gratis-kvalitets-workshop-om-mental-trivsel-i-musikbranchen@aarh
  us-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:TAL: Gratis kvalitets-workshop om mental trivsel i musikbranchen
@@ -494,7 +504,7 @@ URL:https://godsbanen.dk/kalender/tal-gratis-kvalitets-workshop-om-mental-t
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-aut-60-year-anniversary-celebration@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:AUT: 60 Year Anniversary Celebration
@@ -504,7 +514,7 @@ URL:https://godsbanen.dk/kalender/aut-60-year-anniversary-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/schaefer-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Schæfer
@@ -514,7 +524,7 @@ URL:https://train.dk/kalender/schaefer-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/fyraftenskoncert-musik-mod-strommen@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270203T170000
 DTEND;TZID=Europe/Copenhagen:20270203T190000
 SUMMARY:Fyraftenskoncert: Musik mod strømmen - Aarhus Symfoniorkester
@@ -524,7 +534,7 @@ URL:https://www.musikhuset.dk/kalender/fyraftenskoncert-musik-mod-strommen
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/beth-orton/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270203T200000
 DTEND;TZID=Europe/Copenhagen:20270203T220000
 SUMMARY:Beth Orton
@@ -534,7 +544,7 @@ URL:https://voxhall.dk/koncerter/beth-orton/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/david-ramirez-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:David Ramirez
@@ -544,7 +554,7 @@ URL:https://train.dk/kalender/david-ramirez-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/hugorm-2027-4@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Hugorm
@@ -554,7 +564,7 @@ URL:https://train.dk/kalender/hugorm-2027-4
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-cisser-maehl-anna-maehl-nicole-hogstrand@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Cisser Mæhl + Anna Mæhl & Nicole Hogstrand
@@ -564,7 +574,7 @@ URL:https://godsbanen.dk/kalender/cisser-maehl-anna-maehl-nicole-hogstrand/
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/sjostakovitj-9@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270204T190000
 DTEND;TZID=Europe/Copenhagen:20270204T210000
 SUMMARY:Sjostakovitj 9 - Aarhus Symfoniorkester
@@ -574,7 +584,7 @@ URL:https://www.musikhuset.dk/kalender/sjostakovitj-9
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/percussion-plus-aabningskoncert@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270204T193000
 DTEND;TZID=Europe/Copenhagen:20270204T213000
 SUMMARY:Percussion PLUS - Åbningskoncert - Det Jyske Musikkonservatorium
@@ -584,7 +594,7 @@ URL:https://www.musikhuset.dk/kalender/percussion-plus-aabningskoncert
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/the-mary-wallopers/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270204T200000
 DTEND;TZID=Europe/Copenhagen:20270204T220000
 SUMMARY:The Mary Wallopers + Support Brògeal
@@ -594,7 +604,7 @@ URL:https://voxhall.dk/koncerter/the-mary-wallopers/
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/svart-ridaa/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270204T200000
 DTEND;TZID=Europe/Copenhagen:20270204T220000
 SUMMARY:Svart Ridå
@@ -604,7 +614,7 @@ URL:https://voxhall.dk/koncerter/svart-ridaa/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/carlina-de-place-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carlina de Place
@@ -614,7 +624,7 @@ URL:https://train.dk/kalender/carlina-de-place-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/hugorm-2027-5@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hugorm
@@ -625,7 +635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gb-slagger-lund-cityassistenterne-special-guest-roxy-jules@aarhus-kalen
  der
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Slagger Lund & Cityassistenterne [Special Guest: Roxy Jules]
@@ -637,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/bodyslam-wrestling-koldfront/@aarhus-ka
  lender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270205T200000
 DTEND;TZID=Europe/Copenhagen:20270205T220000
 SUMMARY:BODYSLAM Wrestling – Koldfront
@@ -648,7 +658,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/jakob-bro-mark-turner-thomas-morgan-jak
  ob-hoeyer/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270205T200000
 DTEND;TZID=Europe/Copenhagen:20270205T220000
 SUMMARY:Jakob Bro / Mark Turner / Thomas Morgan / Jakob Høyer
@@ -659,7 +669,7 @@ URL:https://voxhall.dk/koncerter/jakob-bro-mark-turner-thomas-morgan-jakob-
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/hugorm-2027-6@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Hugorm
@@ -669,7 +679,7 @@ URL:https://train.dk/kalender/hugorm-2027-6
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/marcus-wav-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Marcus.wav
@@ -679,7 +689,7 @@ URL:https://train.dk/kalender/marcus-wav-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/360-symfonisk-oplevelse@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270206T190000
 DTEND;TZID=Europe/Copenhagen:20270206T210000
 SUMMARY:360° Symfonisk Oplevelse - Aarhus Kammerorkester
@@ -689,7 +699,7 @@ URL:https://www.musikhuset.dk/kalender/360-symfonisk-oplevelse
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-/kalender/wiener-johann-strauss-koncert-galla@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270206T193000
 DTEND;TZID=Europe/Copenhagen:20270206T213000
 SUMMARY:Wiener Johann Strauss Koncert-Galla
@@ -699,7 +709,7 @@ URL:https://www.musikhuset.dk/kalender/wiener-johann-strauss-koncert-galla
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/lowly-2/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270206T200000
 DTEND;TZID=Europe/Copenhagen:20270206T220000
 SUMMARY:Lowly
@@ -708,8 +718,18 @@ CATEGORIES:Musik & Koncerter\,VoxHall
 URL:https://voxhall.dk/koncerter/lowly-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:bh-trykkerbanden-20270207-100000@aarhus-kalender
+DTSTAMP:20261225T095814Z
+DTSTART;TZID=Europe/Copenhagen:20270207T100000
+DTEND;TZID=Europe/Copenhagen:20270207T160000
+SUMMARY:Trykkerbanden
+LOCATION:Beboernes Hus
+CATEGORIES:Musik & Koncerter\,Beboernes Hus
+URL:https://beboerneshus.dk/kalender/
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-/kalender/warhaus-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Warhaus
@@ -719,7 +739,7 @@ URL:https://train.dk/kalender/warhaus-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/smugler-oejesten-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Smugler × Øjesten
@@ -729,7 +749,7 @@ URL:https://train.dk/kalender/smugler-oejesten-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/maline-godt-gaaet-frej-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Maline × Godt Gået Frej
@@ -739,7 +759,7 @@ URL:https://train.dk/kalender/maline-godt-gaaet-frej-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/panzerchrist-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Panzerchrist
@@ -749,7 +769,7 @@ URL:https://train.dk/kalender/panzerchrist-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/eee-gee-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Eee Gee
@@ -759,7 +779,7 @@ URL:https://train.dk/kalender/eee-gee-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-viktoria-soendergaard-secrets@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Viktoria Søndergaard Secrets
@@ -769,7 +789,7 @@ URL:https://godsbanen.dk/kalender/viktoria-soendergaard-secrets/
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/slomosa/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270212T200000
 DTEND;TZID=Europe/Copenhagen:20270212T220000
 SUMMARY:Slomosa
@@ -779,7 +799,7 @@ URL:https://voxhall.dk/koncerter/slomosa/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/eee-gee-2027-2@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Eee Gee
@@ -789,7 +809,7 @@ URL:https://train.dk/kalender/eee-gee-2027-2
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-rumpistol-ensemble-piano-trilogy-revisited@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:RUMPISTOL ENSEMBLE / Piano Trilogy Revisited
@@ -801,7 +821,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/hatesphere-support-universal-enemy/@aar
  hus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270213T200000
 DTEND;TZID=Europe/Copenhagen:20270213T220000
 SUMMARY:Hatesphere + Support Universal Enemy
@@ -811,7 +831,7 @@ URL:https://voxhall.dk/koncerter/hatesphere-support-universal-enemy/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/dawn-of-demise-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Dawn of Demise
@@ -822,7 +842,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/giant-sand-the-desoto-caucus/@aarhus-ka
  lender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270218T200000
 DTEND;TZID=Europe/Copenhagen:20270218T220000
 SUMMARY:Giant Sand & The Desoto Caucus
@@ -832,7 +852,7 @@ URL:https://voxhall.dk/koncerter/giant-sand-the-desoto-caucus/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/kalaset-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Kalaset
@@ -842,7 +862,7 @@ URL:https://train.dk/kalender/kalaset-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/tonser/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270219T200000
 DTEND;TZID=Europe/Copenhagen:20270219T220000
 SUMMARY:Tonser
@@ -852,7 +872,7 @@ URL:https://voxhall.dk/koncerter/tonser/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/ude-af-kontrol-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ude Af Kontrol
@@ -862,7 +882,7 @@ URL:https://train.dk/kalender/ude-af-kontrol-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/jonny-hefty-joeden-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Jonny Hefty & Jøden
@@ -872,7 +892,7 @@ URL:https://train.dk/kalender/jonny-hefty-joeden-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/clemens-jokeren/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270220T200000
 DTEND;TZID=Europe/Copenhagen:20270220T220000
 SUMMARY:Clemens & Jokeren
@@ -883,7 +903,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-lyd-og-musik-abent-podcastvaerkst
  ed@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270223T153000
 DTEND;TZID=Europe/Copenhagen:20270223T170000
 SUMMARY:Åbent podcastværksted
@@ -894,7 +914,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/lyd-og-musik/abent
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/dusch-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:DUSCH
@@ -904,7 +924,7 @@ URL:https://train.dk/kalender/dusch-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/the-hello-darlins-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:The Hello Darlins
@@ -914,7 +934,7 @@ URL:https://train.dk/kalender/the-hello-darlins-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/ibens-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:ibens
@@ -924,7 +944,7 @@ URL:https://train.dk/kalender/ibens-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/sebastian-wolff-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Sebastian Wolff
@@ -934,7 +954,7 @@ URL:https://train.dk/kalender/sebastian-wolff-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/per-vers-dyjo-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Per Vers × Danish Youth Jazz Orchestra
@@ -944,7 +964,7 @@ URL:https://train.dk/kalender/per-vers-dyjo-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/kakkmaddafakka_26/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270225T200000
 DTEND;TZID=Europe/Copenhagen:20270225T220000
 SUMMARY:KAKKMADDAFAKKA
@@ -954,7 +974,7 @@ URL:https://voxhall.dk/koncerter/kakkmaddafakka_26/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/eivoer-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Eivør
@@ -964,7 +984,7 @@ URL:https://train.dk/kalender/eivoer-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/slush-eyes-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Slush Eyes
@@ -974,7 +994,7 @@ URL:https://train.dk/kalender/slush-eyes-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/viola-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Viola
@@ -984,7 +1004,7 @@ URL:https://train.dk/kalender/viola-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-oskar-witt@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Oskar Witt
@@ -994,7 +1014,7 @@ URL:https://www.volumevillage.dk/events/oskar-witt
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-inventory-pancho-uk-support-worried-sick@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Inventory + Pancho (UK) [SUPPORT: Worried Sick]
@@ -1005,7 +1025,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/bob-marley-celebration-tribute-concert_
  2027/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270226T200000
 DTEND;TZID=Europe/Copenhagen:20270226T220000
 SUMMARY:Bob Marley Celebration & Tribute Concert
@@ -1016,7 +1036,7 @@ URL:https://voxhall.dk/koncerter/bob-marley-celebration-tribute-concert_202
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/toldermania-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Toldermania
@@ -1026,7 +1046,7 @@ URL:https://train.dk/kalender/toldermania-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/okaynico-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:OKAYNICO
@@ -1036,7 +1056,7 @@ URL:https://train.dk/kalender/okaynico-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-blaaly@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Blåly
@@ -1046,7 +1066,7 @@ URL:https://godsbanen.dk/kalender/blaaly/
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/school-of-x-2027/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270227T200000
 DTEND;TZID=Europe/Copenhagen:20270227T220000
 SUMMARY:School Of X
@@ -1056,7 +1076,7 @@ URL:https://voxhall.dk/koncerter/school-of-x-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/party-cannon-internal-bleeding-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Party Cannon × Internal Bleeding
@@ -1066,7 +1086,7 @@ URL:https://train.dk/kalender/party-cannon-internal-bleeding-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/baphy/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270302T200000
 DTEND;TZID=Europe/Copenhagen:20270302T220000
 SUMMARY:Baphy
@@ -1076,7 +1096,7 @@ URL:https://voxhall.dk/koncerter/baphy/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/emil-de-waal-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Emil de Waal
@@ -1086,7 +1106,7 @@ URL:https://train.dk/kalender/emil-de-waal-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/loui-henderson-2027-2@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Loui Henderson
@@ -1096,7 +1116,7 @@ URL:https://train.dk/kalender/loui-henderson-2027-2
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-hesse-kassel-cl@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Hesse Kassel (CL)
@@ -1106,7 +1126,7 @@ URL:https://godsbanen.dk/kalender/hesse-kassel-cl/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/loui-henderson-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Loui Henderson
@@ -1116,7 +1136,7 @@ URL:https://train.dk/kalender/loui-henderson-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/katinka-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Katinka
@@ -1126,7 +1146,7 @@ URL:https://train.dk/kalender/katinka-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-klumben-raske-penge@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Klumben & Raske Penge
@@ -1136,7 +1156,7 @@ URL:https://www.volumevillage.dk/events/klumben-raske-penge
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/guttural-disgorge-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Guttural Disgorge
@@ -1146,7 +1166,7 @@ URL:https://train.dk/kalender/guttural-disgorge-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-klumben-raske-penge-familiekoncert@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Klumben & Raske Penge
@@ -1157,7 +1177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-aby-bibliotek-arrangementer-lyd-og-musik-faellessang-frihed@aarhus
  -kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270306T110000
 DTEND;TZID=Europe/Copenhagen:20270306T113000
 SUMMARY:Fællessang: Frihed
@@ -1168,7 +1188,7 @@ URL:https://www.aakb.dk/aby-bibliotek/arrangementer/lyd-og-musik/faellessan
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/kamelot/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270309T190000
 DTEND;TZID=Europe/Copenhagen:20270309T210000
 SUMMARY:Kamelot
@@ -1178,7 +1198,7 @@ URL:https://voxhall.dk/koncerter/kamelot/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/hexis-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Hexis
@@ -1188,7 +1208,7 @@ URL:https://train.dk/kalender/hexis-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/knaegt-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Knægt
@@ -1198,7 +1218,7 @@ URL:https://train.dk/kalender/knaegt-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/andreas-odbjerg-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Andreas Odbjerg
@@ -1208,7 +1228,7 @@ URL:https://train.dk/kalender/andreas-odbjerg-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/foens-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:FØNS
@@ -1218,7 +1238,7 @@ URL:https://train.dk/kalender/foens-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/mark-eitzel-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Mark Eitzel
@@ -1228,7 +1248,7 @@ URL:https://train.dk/kalender/mark-eitzel-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-club-coyote@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Club Coyote
@@ -1238,7 +1258,7 @@ URL:https://godsbanen.dk/kalender/club-coyote/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/bye-bye-brenda-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Bye Bye Brenda
@@ -1248,7 +1268,7 @@ URL:https://train.dk/kalender/bye-bye-brenda-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-iomfro@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Iomfro
@@ -1258,7 +1278,7 @@ URL:https://godsbanen.dk/kalender/iomfro/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-videnskoncert-gullaschbaroner-fest-og-frisind@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Videnskoncert: Gullaschbaroner\, fest og frisind
@@ -1269,7 +1289,7 @@ URL:https://godsbanen.dk/kalender/videnskoncert-gullaschbaroner-fest-og-fri
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/gaardsangerne-fra-thy-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Gårdsangerne fra Thy
@@ -1278,8 +1298,18 @@ CATEGORIES:Musik & Koncerter\,Train
 URL:https://train.dk/kalender/gaardsangerne-fra-thy-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:bh-trykkerbanden-20270314-100000@aarhus-kalender
+DTSTAMP:20261225T095814Z
+DTSTART;TZID=Europe/Copenhagen:20270314T100000
+DTEND;TZID=Europe/Copenhagen:20270314T160000
+SUMMARY:Trykkerbanden
+LOCATION:Beboernes Hus
+CATEGORIES:Musik & Koncerter\,Beboernes Hus
+URL:https://beboerneshus.dk/kalender/
+END:VEVENT
+BEGIN:VEVENT
 UID:gb-adhd-is@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:ADHD (IS)
@@ -1289,7 +1319,7 @@ URL:https://godsbanen.dk/kalender/adhd-is/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/saad-tiouly-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Saad Tiouly
@@ -1299,7 +1329,7 @@ URL:https://train.dk/kalender/saad-tiouly-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-josie-amadonna-karla@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:JOSIE AMADONNA & KARLA
@@ -1309,7 +1339,7 @@ URL:https://www.volumevillage.dk/events/josie-amadonna-karla
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-soft-analog@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Soft Analog
@@ -1319,7 +1349,7 @@ URL:https://www.volumevillage.dk/events/soft-analog
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-i-am-an-instrument@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:I Am An Instrument
@@ -1330,7 +1360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-lyd-og-musik-abent-podcastvaerkst
  ed-1@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270323T153000
 DTEND;TZID=Europe/Copenhagen:20270323T170000
 SUMMARY:Åbent podcastværksted
@@ -1341,7 +1371,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/lyd-og-musik/abent
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/situationsfornaermelse-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Situationsfornærmelse
@@ -1351,7 +1381,7 @@ URL:https://train.dk/kalender/situationsfornaermelse-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/barcode-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:BARCODE
@@ -1361,7 +1391,7 @@ URL:https://train.dk/kalender/barcode-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/brimheim-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Brimheim
@@ -1371,7 +1401,7 @@ URL:https://train.dk/kalender/brimheim-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/noah-carter-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Noah Carter
@@ -1381,7 +1411,7 @@ URL:https://train.dk/kalender/noah-carter-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/defecto-manticora-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Defecto × Manticora
@@ -1391,7 +1421,7 @@ URL:https://train.dk/kalender/defecto-manticora-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/karl-pava-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Karl Pava
@@ -1401,7 +1431,7 @@ URL:https://train.dk/kalender/karl-pava-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/oestkyst-hustlers-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Østkyst Hustlers
@@ -1411,7 +1441,7 @@ URL:https://train.dk/kalender/oestkyst-hustlers-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/144hz-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:144Hz
@@ -1421,7 +1451,7 @@ URL:https://train.dk/kalender/144hz-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/frida-saiya-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Friða Saiya
@@ -1431,7 +1461,7 @@ URL:https://train.dk/kalender/frida-saiya-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/dina-ogon-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Dina Ögon
@@ -1441,7 +1471,7 @@ URL:https://train.dk/kalender/dina-ogon-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:va-0f83af2a-de7a-42ab-bd03-fecaab651050-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Karoline Mousing og Svea S til Fed Fredag koncert
@@ -1452,7 +1482,7 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/karoline-mous
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/dephcon-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:DEPHCON: Loke Deph + Context
@@ -1462,7 +1492,7 @@ URL:https://train.dk/kalender/dephcon-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/kedde-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:KEDDE
@@ -1472,7 +1502,7 @@ URL:https://train.dk/kalender/kedde-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/bleeder-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:BLEEDER
@@ -1482,7 +1512,7 @@ URL:https://train.dk/kalender/bleeder-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-ye-vagabonds-ie@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Ye Vagabonds (IE)
@@ -1492,7 +1522,7 @@ URL:https://godsbanen.dk/kalender/ye-vagabonds-ie/
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/ye-vagabonds-2/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270409T200000
 DTEND;TZID=Europe/Copenhagen:20270409T220000
 SUMMARY:Ye Vagabonds
@@ -1502,7 +1532,7 @@ URL:https://voxhall.dk/koncerter/ye-vagabonds-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/psyched-up-janis-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Psyched Up Janis
@@ -1512,7 +1542,7 @@ URL:https://train.dk/kalender/psyched-up-janis-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-the-boy-that-got-away@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:The Boy That Got Away
@@ -1521,8 +1551,18 @@ CATEGORIES:Musik & Koncerter\,Godsbanen
 URL:https://godsbanen.dk/kalender/the-boy-that-got-away/
 END:VEVENT
 BEGIN:VEVENT
+UID:bh-trykkerbanden-20270411-100000@aarhus-kalender
+DTSTAMP:20261225T095814Z
+DTSTART;TZID=Europe/Copenhagen:20270411T100000
+DTEND;TZID=Europe/Copenhagen:20270411T160000
+SUMMARY:Trykkerbanden
+LOCATION:Beboernes Hus
+CATEGORIES:Musik & Koncerter\,Beboernes Hus
+URL:https://beboerneshus.dk/kalender/
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-/kalender/tamikrest-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Tamikrest
@@ -1532,7 +1572,7 @@ URL:https://train.dk/kalender/tamikrest-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/esben-just-all-stars-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Esben Just All Stars
@@ -1542,7 +1582,7 @@ URL:https://train.dk/kalender/esben-just-all-stars-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/rosa-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Rosa
@@ -1552,7 +1592,7 @@ URL:https://train.dk/kalender/rosa-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/soen-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Søn
@@ -1562,7 +1602,7 @@ URL:https://train.dk/kalender/soen-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/barselona-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Barselona
@@ -1572,7 +1612,7 @@ URL:https://train.dk/kalender/barselona-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/bersaerk-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Bersærk
@@ -1583,7 +1623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gb-forestillingen-drenge-minifordraget-drengebilleder-glenn-bech@aarhus
  -kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Forestillingen DRENGE + minifordraget DRENGEBILLEDER (Glenn Bech)
@@ -1594,7 +1634,7 @@ URL:https://godsbanen.dk/kalender/forestillingen-drenge-minifordraget-dreng
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/marie-key-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Marie Key
@@ -1604,7 +1644,7 @@ URL:https://train.dk/kalender/marie-key-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/laura-veirs-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Laura Veirs
@@ -1614,7 +1654,7 @@ URL:https://train.dk/kalender/laura-veirs-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-sharon-the-baron@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Sharon the Baron
@@ -1625,7 +1665,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aakb-solbjerg-bibliotek-arrangementer-lyd-og-musik-abent-podcastvaerkst
  ed-3@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270420T153000
 DTEND;TZID=Europe/Copenhagen:20270420T170000
 SUMMARY:Åbent podcastværksted
@@ -1636,7 +1676,7 @@ URL:https://www.aakb.dk/solbjerg-bibliotek/arrangementer/lyd-og-musik/abent
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/the-floor-is-made-of-lava-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:The Floor Is Made Of Lava
@@ -1646,7 +1686,7 @@ URL:https://train.dk/kalender/the-floor-is-made-of-lava-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/oesten-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Østen
@@ -1656,7 +1696,7 @@ URL:https://train.dk/kalender/oesten-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/2tiltango-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:2Tiltango
@@ -1666,7 +1706,7 @@ URL:https://train.dk/kalender/2tiltango-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/soppgirobygget/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270423T200000
 DTEND;TZID=Europe/Copenhagen:20270423T220000
 SUMMARY:Soppgirobygget
@@ -1676,7 +1716,7 @@ URL:https://voxhall.dk/koncerter/soppgirobygget/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/kellermensch-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Kellermensch
@@ -1686,7 +1726,7 @@ URL:https://train.dk/kalender/kellermensch-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-shinyhunt@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Shinyhunt
@@ -1696,7 +1736,7 @@ URL:https://www.volumevillage.dk/events/shinyhunt
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-stryg-feat-danefae-gunnva-og-admeta@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:STRYG feat. Danefae\, Gunnva og Admeta
@@ -1706,7 +1746,7 @@ URL:https://godsbanen.dk/kalender/stryg-feat-danefae-gunnva-og-admeta/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/illdisposed-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Illdisposed
@@ -1716,7 +1756,7 @@ URL:https://train.dk/kalender/illdisposed-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/albert-heath-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Albert Heath
@@ -1726,7 +1766,7 @@ URL:https://train.dk/kalender/albert-heath-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-papa-e@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Papa E
@@ -1737,7 +1777,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/bodyslam-wrestling-say-when/@aarhus-kal
  ender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270430T200000
 DTEND;TZID=Europe/Copenhagen:20270430T220000
 SUMMARY:BODYSLAM Wrestling – Say When
@@ -1748,7 +1788,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/marwan-p-e-r-k-e-r-20-aars-jubilaeumsko
  ncert/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270501T200000
 DTEND;TZID=Europe/Copenhagen:20270501T220000
 SUMMARY:MARWAN – “P.E.R.K.E.R. – 20 års jubilæumskoncert”
@@ -1759,7 +1799,7 @@ URL:https://voxhall.dk/koncerter/marwan-p-e-r-k-e-r-20-aars-jubilaeumskonce
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/harakiriforthesky-afsky-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Harakiri for the Sky × Afsky
@@ -1769,7 +1809,7 @@ URL:https://train.dk/kalender/harakiriforthesky-afsky-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/hun-solo-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:HUN SOLO
@@ -1779,7 +1819,7 @@ URL:https://train.dk/kalender/hun-solo-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:va-99d83ab8-20f5-4604-b760-fcb917696eb2-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Tessa til Fed Fredag koncert
@@ -1789,9 +1829,19 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/tessa-til-fed
  -fredag-koncert-gdk1136045
 END:VEVENT
 BEGIN:VEVENT
+UID:bh-trykkerbanden-20270509-100000@aarhus-kalender
+DTSTAMP:20261225T095814Z
+DTSTART;TZID=Europe/Copenhagen:20270509T100000
+DTEND;TZID=Europe/Copenhagen:20270509T160000
+SUMMARY:Trykkerbanden
+LOCATION:Beboernes Hus
+CATEGORIES:Musik & Koncerter\,Beboernes Hus
+URL:https://beboerneshus.dk/kalender/
+END:VEVENT
+BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/dragged-into-sunlight-mizmor-this-gift-
  is-a-curse/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270511T190000
 DTEND;TZID=Europe/Copenhagen:20270511T210000
 SUMMARY:Dragged Into Sunlight & Mizmor & This Gift Is A Curse
@@ -1802,7 +1852,7 @@ URL:https://voxhall.dk/koncerter/dragged-into-sunlight-mizmor-this-gift-is-
 END:VEVENT
 BEGIN:VEVENT
 UID:vv-events-beta-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
 SUMMARY:Beta 2027
@@ -1812,7 +1862,7 @@ URL:https://www.volumevillage.dk/events/beta-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:va-9d2f0bbd-2810-4cd1-9940-c8a405c62498-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Joey Moe til Fed Fredag koncert
@@ -1823,7 +1873,7 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/joey-moe-til-
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/ginne-marker-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Ginne Marker
@@ -1833,7 +1883,7 @@ URL:https://train.dk/kalender/ginne-marker-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/neckbreakker/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270514T200000
 DTEND;TZID=Europe/Copenhagen:20270514T220000
 SUMMARY:Neckbreakker
@@ -1843,7 +1893,7 @@ URL:https://voxhall.dk/koncerter/neckbreakker/
 END:VEVENT
 BEGIN:VEVENT
 UID:va-3a4308fb-09d1-49ea-9afc-74e156bf70d8-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Dodo & The Dodos til Fed Lørdag koncert
@@ -1854,7 +1904,7 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/dodo-the-dodo
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/kunstvaerk-2026@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Kunstværk
@@ -1864,7 +1914,7 @@ URL:https://train.dk/kalender/kunstvaerk-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/ayyuka-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:AYYUKA
@@ -1875,7 +1925,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/midori-takada-jakob-bro/@aarhus-kalende
  r
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270519T203000
 DTEND;TZID=Europe/Copenhagen:20270519T223000
 SUMMARY:Midori Takada & Jakob Bro
@@ -1885,7 +1935,7 @@ URL:https://voxhall.dk/koncerter/midori-takada-jakob-bro/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/love-shop-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Love Shop
@@ -1895,7 +1945,7 @@ URL:https://train.dk/kalender/love-shop-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/shrek-rave-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Shrek Rave
@@ -1905,7 +1955,7 @@ URL:https://train.dk/kalender/shrek-rave-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/bed-by-10-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Bed by 10
@@ -1915,7 +1965,7 @@ URL:https://train.dk/kalender/bed-by-10-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/the-pineapple-thief-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:The Pineapple Thief
@@ -1925,7 +1975,7 @@ URL:https://train.dk/kalender/the-pineapple-thief-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/claus-hempler-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Claus Hempler
@@ -1935,7 +1985,7 @@ URL:https://train.dk/kalender/claus-hempler-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-marvelous-mosell@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Marvelous Mosell
@@ -1945,7 +1995,7 @@ URL:https://godsbanen.dk/kalender/marvelous-mosell/
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/mansur-brown/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270529T200000
 DTEND;TZID=Europe/Copenhagen:20270529T220000
 SUMMARY:Mansur Brown
@@ -1955,7 +2005,7 @@ URL:https://voxhall.dk/koncerter/mansur-brown/
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/hxc-kids-3/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270530T120000
 DTEND;TZID=Europe/Copenhagen:20270530T140000
 SUMMARY:HXC Kids feat.: Skullclub\, Blodmåne & Vulvatorious
@@ -1966,7 +2016,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/stratovarius-special-guest-fabio-liones
  -dawn-of-victory/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270531T193000
 DTEND;TZID=Europe/Copenhagen:20270531T213000
 SUMMARY:STRATOVARIUS + Special Guest: Fabio Lione’s Dawn of Victory
@@ -1977,7 +2027,7 @@ URL:https://voxhall.dk/koncerter/stratovarius-special-guest-fabio-liones-da
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/naima-bock_2027/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270531T200000
 DTEND;TZID=Europe/Copenhagen:20270531T220000
 SUMMARY:Naima Bock
@@ -1987,7 +2037,7 @@ URL:https://voxhall.dk/koncerter/naima-bock_2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:va-933e1e31-54ec-4d70-955d-d7a17878bd98-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:TV-2 til Fed Fredag koncert
@@ -1998,7 +2048,7 @@ URL:https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/tv-2-til-fed-
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/the-william-blakes/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270605T200000
 DTEND;TZID=Europe/Copenhagen:20270605T220000
 SUMMARY:The William Blakes
@@ -2008,7 +2058,7 @@ URL:https://voxhall.dk/koncerter/the-william-blakes/
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/steel-pulse-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Steel Pulse
@@ -2018,7 +2068,7 @@ URL:https://train.dk/kalender/steel-pulse-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-/kalender/killswitch-engage-arch-enemy-2027@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Killswitch Engage × Arch Enemy
@@ -2028,7 +2078,7 @@ URL:https://train.dk/kalender/killswitch-engage-arch-enemy-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:vh-https://voxhall.dk/koncerter/drake-milligan/@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;TZID=Europe/Copenhagen:20270614T200000
 DTEND;TZID=Europe/Copenhagen:20270614T220000
 SUMMARY:Drake Milligan
@@ -2038,7 +2088,7 @@ URL:https://voxhall.dk/koncerter/drake-milligan/
 END:VEVENT
 BEGIN:VEVENT
 UID:va-0dc0a24e-079c-4526-94db-cf0634c79049-0@aarhus-kalender
-DTSTAMP:20261224T094944Z
+DTSTAMP:20261225T095814Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:HUGORM til Fed Fredag koncert
