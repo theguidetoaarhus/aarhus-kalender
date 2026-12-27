@@ -1,1 +1,121 @@
-[]
+[
+  {
+    "source": "Mefisto",
+    "location": "Mefisto, Volden 28, Aarhus",
+    "title": "Mefisto · Pizza til 100 kr.",
+    "details": "Alle pizzaer ved spisning i restauranten.",
+    "category": "Mad & Drikke",
+    "url": "https://www.mefisto.dk/pizza.aspx",
+    "image": "https://www.mefisto.dk/CustomerData/Files/Images/Archive/19-pizza/img_0549_8970.png",
+    "until": "2027-01-31",
+    "time": "12:00",
+    "end_time": "21:00",
+    "weekday": "søndag"
+  },
+  {
+    "source": "La Trattoria",
+    "location": "La Trattoria, Frederiks Allé 130, Aarhus",
+    "title": "La Trattoria · Frokostpizza til 55 kr.",
+    "details": "Gælder pizzaer på frokostkortet.",
+    "category": "Mad & Drikke",
+    "url": "https://latrattoria.dk/frokost-tilbud/",
+    "image": "https://latrattoria.dk/wp-content/uploads/2026/01/La-Trattoria-New-Image-1.jpg",
+    "until": "2027-01-31",
+    "time": "11:00",
+    "end_time": "17:00",
+    "weekdays": [
+      "mandag",
+      "tirsdag",
+      "onsdag",
+      "torsdag",
+      "fredag",
+      "lørdag",
+      "søndag"
+    ],
+    "exclude": [
+      "2026-12-31",
+      "2027-01-01"
+    ]
+  },
+  {
+    "source": "Atami Sushi",
+    "location": "Atami Sushi, Irma Pedersens Gade 222, Aarhus",
+    "title": "Atami Sushi · Sushi ad libitum til 189 kr.",
+    "details": "Frokost. Du skal have spist og betalt senest kl. 16.",
+    "category": "Mad & Drikke",
+    "url": "https://atami-aarhus.dk/",
+    "image": "https://atami-aarhus.dk/wp-content/uploads/2026/10/Atami-x-Spitze-Agency-9246-crop-scaled.jpg",
+    "until": "2027-01-31",
+    "time": "12:00",
+    "end_time": "16:00",
+    "weekdays": [
+      "mandag",
+      "tirsdag",
+      "onsdag",
+      "torsdag"
+    ],
+    "exclude": [
+      "2026-12-31",
+      "2027-01-01"
+    ]
+  },
+  {
+    "source": "Atami Sushi",
+    "location": "Atami Sushi, Irma Pedersens Gade 222, Aarhus",
+    "title": "Atami Sushi · Sushi ad libitum til 199 kr.",
+    "details": "Frokost. Du skal have spist og betalt senest kl. 16.",
+    "category": "Mad & Drikke",
+    "url": "https://atami-aarhus.dk/",
+    "image": "https://atami-aarhus.dk/wp-content/uploads/2026/10/Atami-x-Spitze-Agency-9246-crop-scaled.jpg",
+    "until": "2027-01-31",
+    "time": "12:00",
+    "end_time": "16:00",
+    "weekdays": [
+      "fredag",
+      "lørdag",
+      "søndag"
+    ],
+    "exclude": [
+      "2026-12-31",
+      "2027-01-01"
+    ]
+  },
+  {
+    "source": "Flammen",
+    "location": "Flammen, Toldbodgade 6, Aarhus",
+    "title": "Flammen · Børnebuffet og fri softice til 59 kr.",
+    "details": "4–11 år. Højst fire børn pr. voksen, der køber grillbuffet. Kan ikke kombineres med andre tilbud eller All Inclusive.",
+    "category": "Mad & Drikke",
+    "url": "https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/",
+    "image": "https://restaurant-flammen.dk/wp-content/uploads/2022/08/MAD_NOK_FAMILIEN-1024x768.jpg",
+    "until": "2027-01-31",
+    "time": "17:00",
+    "end_time": "20:30",
+    "weekday": "søndag"
+  },
+  {
+    "source": "Cinco",
+    "location": "Cinco, Klostertorvet 9, Aarhus",
+    "title": "Cinco · 13 serveringer til 395 kr.",
+    "details": "Amazundays er søndagens eneste menu. Pris pr. person. Sidste bordbooking kl. 21.",
+    "category": "Mad & Drikke",
+    "url": "https://restaurantcinco.dk/amazundays/",
+    "image": "https://restaurantcinco.dk/wp-content/uploads/2023/06/cinco_restaurant_1.jpg",
+    "until": "2027-01-31",
+    "time": "17:00",
+    "end_time": "21:00",
+    "weekday": "søndag"
+  },
+  {
+    "source": "Komfur",
+    "location": "Komfur, Guldsmedgade 38–40, Aarhus",
+    "title": "Komfur · Søndagssteg ad libitum til 300 kr.",
+    "details": "Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspunkt ved booking.",
+    "category": "Mad & Drikke",
+    "url": "https://restaurantkomfur.dk/soendagssteg-paa-komfur/",
+    "image": "https://restaurantkomfur.dk/wp-content/uploads/2026/10/fem-delikatesser-i-varm-restaurantstil-2048x683.png",
+    "until": "2027-01-31",
+    "all_day": true,
+    "weekday": "søndag"
+  }
+]

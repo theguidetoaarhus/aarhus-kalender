@@ -88,4 +88,1126 @@ CATEGORIES:Mad & Drikke\,Moesgaard Museum
 URL:https://moesgaardmuseum.dk/besoeg-os/kalender/loerdagsbrunch-paa-moesga
  ard-verdenshistorien-om-mayaerne
 END:VEVENT
+BEGIN:VEVENT
+UID:manual-komfur-soendagssteg-ad-libitum-til-300-kr-komfur-guldsmedgade-38
+ -40-aarhus-2026-12-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Komfur · Søndagssteg ad libitum til 300 kr.
+DESCRIPTION:Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspun
+ kt ved booking.
+LOCATION:Komfur\, Guldsmedgade 38–40\, Aarhus
+CATEGORIES:Mad & Drikke\,Komfur
+URL:https://restaurantkomfur.dk/soendagssteg-paa-komfur/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2026-12-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261227T110000
+DTEND;TZID=Europe/Copenhagen:20261227T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-mefisto-pizza-til-100-kr-mefisto-volden-28-aarhus-2026-12-27@aar
+ hus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261227T120000
+DTEND;TZID=Europe/Copenhagen:20261227T210000
+SUMMARY:Mefisto · Pizza til 100 kr.
+DESCRIPTION:Alle pizzaer ved spisning i restauranten.
+LOCATION:Mefisto\, Volden 28\, Aarhus
+CATEGORIES:Mad & Drikke\,Mefisto
+URL:https://www.mefisto.dk/pizza.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2026-12-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261227T120000
+DTEND;TZID=Europe/Copenhagen:20261227T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-flammen-boernebuffet-og-fri-softice-til-59-kr-flammen-toldbodgad
+ e-6-aarhus-2026-12-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261227T170000
+DTEND;TZID=Europe/Copenhagen:20261227T203000
+SUMMARY:Flammen · Børnebuffet og fri softice til 59 kr.
+DESCRIPTION:4–11 år. Højst fire børn pr. voksen\, der køber grillbuff
+ et. Kan ikke kombineres med andre tilbud eller All Inclusive.
+LOCATION:Flammen\, Toldbodgade 6\, Aarhus
+CATEGORIES:Mad & Drikke\,Flammen
+URL:https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-cinco-13-serveringer-til-395-kr-cinco-klostertorvet-9-aarhus-202
+ 6-12-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261227T170000
+DTEND;TZID=Europe/Copenhagen:20261227T210000
+SUMMARY:Cinco · 13 serveringer til 395 kr.
+DESCRIPTION:Amazundays er søndagens eneste menu. Pris pr. person. Sidste b
+ ordbooking kl. 21.
+LOCATION:Cinco\, Klostertorvet 9\, Aarhus
+CATEGORIES:Mad & Drikke\,Cinco
+URL:https://restaurantcinco.dk/amazundays/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2026-12-28@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261228T110000
+DTEND;TZID=Europe/Copenhagen:20261228T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2026-12-28@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261228T120000
+DTEND;TZID=Europe/Copenhagen:20261228T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2026-12-29@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261229T110000
+DTEND;TZID=Europe/Copenhagen:20261229T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2026-12-29@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261229T120000
+DTEND;TZID=Europe/Copenhagen:20261229T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2026-12-30@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261230T110000
+DTEND;TZID=Europe/Copenhagen:20261230T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2026-12-30@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20261230T120000
+DTEND;TZID=Europe/Copenhagen:20261230T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-02@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270102T110000
+DTEND;TZID=Europe/Copenhagen:20270102T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-02@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270102T120000
+DTEND;TZID=Europe/Copenhagen:20270102T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-komfur-soendagssteg-ad-libitum-til-300-kr-komfur-guldsmedgade-38
+ -40-aarhus-2027-01-03@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Komfur · Søndagssteg ad libitum til 300 kr.
+DESCRIPTION:Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspun
+ kt ved booking.
+LOCATION:Komfur\, Guldsmedgade 38–40\, Aarhus
+CATEGORIES:Mad & Drikke\,Komfur
+URL:https://restaurantkomfur.dk/soendagssteg-paa-komfur/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-03@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270103T110000
+DTEND;TZID=Europe/Copenhagen:20270103T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-mefisto-pizza-til-100-kr-mefisto-volden-28-aarhus-2027-01-03@aar
+ hus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270103T120000
+DTEND;TZID=Europe/Copenhagen:20270103T210000
+SUMMARY:Mefisto · Pizza til 100 kr.
+DESCRIPTION:Alle pizzaer ved spisning i restauranten.
+LOCATION:Mefisto\, Volden 28\, Aarhus
+CATEGORIES:Mad & Drikke\,Mefisto
+URL:https://www.mefisto.dk/pizza.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-03@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270103T120000
+DTEND;TZID=Europe/Copenhagen:20270103T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-flammen-boernebuffet-og-fri-softice-til-59-kr-flammen-toldbodgad
+ e-6-aarhus-2027-01-03@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270103T170000
+DTEND;TZID=Europe/Copenhagen:20270103T203000
+SUMMARY:Flammen · Børnebuffet og fri softice til 59 kr.
+DESCRIPTION:4–11 år. Højst fire børn pr. voksen\, der køber grillbuff
+ et. Kan ikke kombineres med andre tilbud eller All Inclusive.
+LOCATION:Flammen\, Toldbodgade 6\, Aarhus
+CATEGORIES:Mad & Drikke\,Flammen
+URL:https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-cinco-13-serveringer-til-395-kr-cinco-klostertorvet-9-aarhus-202
+ 7-01-03@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270103T170000
+DTEND;TZID=Europe/Copenhagen:20270103T210000
+SUMMARY:Cinco · 13 serveringer til 395 kr.
+DESCRIPTION:Amazundays er søndagens eneste menu. Pris pr. person. Sidste b
+ ordbooking kl. 21.
+LOCATION:Cinco\, Klostertorvet 9\, Aarhus
+CATEGORIES:Mad & Drikke\,Cinco
+URL:https://restaurantcinco.dk/amazundays/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-04@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270104T110000
+DTEND;TZID=Europe/Copenhagen:20270104T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-04@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270104T120000
+DTEND;TZID=Europe/Copenhagen:20270104T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-05@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270105T110000
+DTEND;TZID=Europe/Copenhagen:20270105T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-05@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270105T120000
+DTEND;TZID=Europe/Copenhagen:20270105T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-06@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270106T110000
+DTEND;TZID=Europe/Copenhagen:20270106T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-06@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270106T120000
+DTEND;TZID=Europe/Copenhagen:20270106T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-07@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270107T110000
+DTEND;TZID=Europe/Copenhagen:20270107T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-07@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270107T120000
+DTEND;TZID=Europe/Copenhagen:20270107T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-08@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270108T110000
+DTEND;TZID=Europe/Copenhagen:20270108T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-08@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270108T120000
+DTEND;TZID=Europe/Copenhagen:20270108T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-09@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270109T110000
+DTEND;TZID=Europe/Copenhagen:20270109T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-09@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270109T120000
+DTEND;TZID=Europe/Copenhagen:20270109T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-komfur-soendagssteg-ad-libitum-til-300-kr-komfur-guldsmedgade-38
+ -40-aarhus-2027-01-10@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Komfur · Søndagssteg ad libitum til 300 kr.
+DESCRIPTION:Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspun
+ kt ved booking.
+LOCATION:Komfur\, Guldsmedgade 38–40\, Aarhus
+CATEGORIES:Mad & Drikke\,Komfur
+URL:https://restaurantkomfur.dk/soendagssteg-paa-komfur/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-10@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270110T110000
+DTEND;TZID=Europe/Copenhagen:20270110T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-mefisto-pizza-til-100-kr-mefisto-volden-28-aarhus-2027-01-10@aar
+ hus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270110T120000
+DTEND;TZID=Europe/Copenhagen:20270110T210000
+SUMMARY:Mefisto · Pizza til 100 kr.
+DESCRIPTION:Alle pizzaer ved spisning i restauranten.
+LOCATION:Mefisto\, Volden 28\, Aarhus
+CATEGORIES:Mad & Drikke\,Mefisto
+URL:https://www.mefisto.dk/pizza.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-10@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270110T120000
+DTEND;TZID=Europe/Copenhagen:20270110T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-flammen-boernebuffet-og-fri-softice-til-59-kr-flammen-toldbodgad
+ e-6-aarhus-2027-01-10@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270110T170000
+DTEND;TZID=Europe/Copenhagen:20270110T203000
+SUMMARY:Flammen · Børnebuffet og fri softice til 59 kr.
+DESCRIPTION:4–11 år. Højst fire børn pr. voksen\, der køber grillbuff
+ et. Kan ikke kombineres med andre tilbud eller All Inclusive.
+LOCATION:Flammen\, Toldbodgade 6\, Aarhus
+CATEGORIES:Mad & Drikke\,Flammen
+URL:https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-cinco-13-serveringer-til-395-kr-cinco-klostertorvet-9-aarhus-202
+ 7-01-10@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270110T170000
+DTEND;TZID=Europe/Copenhagen:20270110T210000
+SUMMARY:Cinco · 13 serveringer til 395 kr.
+DESCRIPTION:Amazundays er søndagens eneste menu. Pris pr. person. Sidste b
+ ordbooking kl. 21.
+LOCATION:Cinco\, Klostertorvet 9\, Aarhus
+CATEGORIES:Mad & Drikke\,Cinco
+URL:https://restaurantcinco.dk/amazundays/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-11@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270111T110000
+DTEND;TZID=Europe/Copenhagen:20270111T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-11@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270111T120000
+DTEND;TZID=Europe/Copenhagen:20270111T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-12@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270112T110000
+DTEND;TZID=Europe/Copenhagen:20270112T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-12@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270112T120000
+DTEND;TZID=Europe/Copenhagen:20270112T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-13@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270113T110000
+DTEND;TZID=Europe/Copenhagen:20270113T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-13@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270113T120000
+DTEND;TZID=Europe/Copenhagen:20270113T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-14@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270114T110000
+DTEND;TZID=Europe/Copenhagen:20270114T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-14@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270114T120000
+DTEND;TZID=Europe/Copenhagen:20270114T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-15@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270115T110000
+DTEND;TZID=Europe/Copenhagen:20270115T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-15@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270115T120000
+DTEND;TZID=Europe/Copenhagen:20270115T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-16@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270116T110000
+DTEND;TZID=Europe/Copenhagen:20270116T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-16@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270116T120000
+DTEND;TZID=Europe/Copenhagen:20270116T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-komfur-soendagssteg-ad-libitum-til-300-kr-komfur-guldsmedgade-38
+ -40-aarhus-2027-01-17@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Komfur · Søndagssteg ad libitum til 300 kr.
+DESCRIPTION:Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspun
+ kt ved booking.
+LOCATION:Komfur\, Guldsmedgade 38–40\, Aarhus
+CATEGORIES:Mad & Drikke\,Komfur
+URL:https://restaurantkomfur.dk/soendagssteg-paa-komfur/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-17@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270117T110000
+DTEND;TZID=Europe/Copenhagen:20270117T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-mefisto-pizza-til-100-kr-mefisto-volden-28-aarhus-2027-01-17@aar
+ hus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270117T120000
+DTEND;TZID=Europe/Copenhagen:20270117T210000
+SUMMARY:Mefisto · Pizza til 100 kr.
+DESCRIPTION:Alle pizzaer ved spisning i restauranten.
+LOCATION:Mefisto\, Volden 28\, Aarhus
+CATEGORIES:Mad & Drikke\,Mefisto
+URL:https://www.mefisto.dk/pizza.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-17@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270117T120000
+DTEND;TZID=Europe/Copenhagen:20270117T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-flammen-boernebuffet-og-fri-softice-til-59-kr-flammen-toldbodgad
+ e-6-aarhus-2027-01-17@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270117T170000
+DTEND;TZID=Europe/Copenhagen:20270117T203000
+SUMMARY:Flammen · Børnebuffet og fri softice til 59 kr.
+DESCRIPTION:4–11 år. Højst fire børn pr. voksen\, der køber grillbuff
+ et. Kan ikke kombineres med andre tilbud eller All Inclusive.
+LOCATION:Flammen\, Toldbodgade 6\, Aarhus
+CATEGORIES:Mad & Drikke\,Flammen
+URL:https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-cinco-13-serveringer-til-395-kr-cinco-klostertorvet-9-aarhus-202
+ 7-01-17@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270117T170000
+DTEND;TZID=Europe/Copenhagen:20270117T210000
+SUMMARY:Cinco · 13 serveringer til 395 kr.
+DESCRIPTION:Amazundays er søndagens eneste menu. Pris pr. person. Sidste b
+ ordbooking kl. 21.
+LOCATION:Cinco\, Klostertorvet 9\, Aarhus
+CATEGORIES:Mad & Drikke\,Cinco
+URL:https://restaurantcinco.dk/amazundays/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-18@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270118T110000
+DTEND;TZID=Europe/Copenhagen:20270118T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-18@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270118T120000
+DTEND;TZID=Europe/Copenhagen:20270118T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-19@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270119T110000
+DTEND;TZID=Europe/Copenhagen:20270119T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-19@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270119T120000
+DTEND;TZID=Europe/Copenhagen:20270119T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-20@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270120T110000
+DTEND;TZID=Europe/Copenhagen:20270120T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-20@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270120T120000
+DTEND;TZID=Europe/Copenhagen:20270120T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-21@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270121T110000
+DTEND;TZID=Europe/Copenhagen:20270121T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-21@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270121T120000
+DTEND;TZID=Europe/Copenhagen:20270121T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-22@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270122T110000
+DTEND;TZID=Europe/Copenhagen:20270122T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-22@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270122T120000
+DTEND;TZID=Europe/Copenhagen:20270122T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-23@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270123T110000
+DTEND;TZID=Europe/Copenhagen:20270123T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-23@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270123T120000
+DTEND;TZID=Europe/Copenhagen:20270123T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-komfur-soendagssteg-ad-libitum-til-300-kr-komfur-guldsmedgade-38
+ -40-aarhus-2027-01-24@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Komfur · Søndagssteg ad libitum til 300 kr.
+DESCRIPTION:Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspun
+ kt ved booking.
+LOCATION:Komfur\, Guldsmedgade 38–40\, Aarhus
+CATEGORIES:Mad & Drikke\,Komfur
+URL:https://restaurantkomfur.dk/soendagssteg-paa-komfur/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-24@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270124T110000
+DTEND;TZID=Europe/Copenhagen:20270124T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-mefisto-pizza-til-100-kr-mefisto-volden-28-aarhus-2027-01-24@aar
+ hus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270124T120000
+DTEND;TZID=Europe/Copenhagen:20270124T210000
+SUMMARY:Mefisto · Pizza til 100 kr.
+DESCRIPTION:Alle pizzaer ved spisning i restauranten.
+LOCATION:Mefisto\, Volden 28\, Aarhus
+CATEGORIES:Mad & Drikke\,Mefisto
+URL:https://www.mefisto.dk/pizza.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-24@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270124T120000
+DTEND;TZID=Europe/Copenhagen:20270124T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-flammen-boernebuffet-og-fri-softice-til-59-kr-flammen-toldbodgad
+ e-6-aarhus-2027-01-24@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270124T170000
+DTEND;TZID=Europe/Copenhagen:20270124T203000
+SUMMARY:Flammen · Børnebuffet og fri softice til 59 kr.
+DESCRIPTION:4–11 år. Højst fire børn pr. voksen\, der køber grillbuff
+ et. Kan ikke kombineres med andre tilbud eller All Inclusive.
+LOCATION:Flammen\, Toldbodgade 6\, Aarhus
+CATEGORIES:Mad & Drikke\,Flammen
+URL:https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-cinco-13-serveringer-til-395-kr-cinco-klostertorvet-9-aarhus-202
+ 7-01-24@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270124T170000
+DTEND;TZID=Europe/Copenhagen:20270124T210000
+SUMMARY:Cinco · 13 serveringer til 395 kr.
+DESCRIPTION:Amazundays er søndagens eneste menu. Pris pr. person. Sidste b
+ ordbooking kl. 21.
+LOCATION:Cinco\, Klostertorvet 9\, Aarhus
+CATEGORIES:Mad & Drikke\,Cinco
+URL:https://restaurantcinco.dk/amazundays/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-25@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270125T110000
+DTEND;TZID=Europe/Copenhagen:20270125T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-25@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270125T120000
+DTEND;TZID=Europe/Copenhagen:20270125T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-26@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270126T110000
+DTEND;TZID=Europe/Copenhagen:20270126T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-26@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270126T120000
+DTEND;TZID=Europe/Copenhagen:20270126T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270127T110000
+DTEND;TZID=Europe/Copenhagen:20270127T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-27@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270127T120000
+DTEND;TZID=Europe/Copenhagen:20270127T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-28@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270128T110000
+DTEND;TZID=Europe/Copenhagen:20270128T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-189-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-28@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270128T120000
+DTEND;TZID=Europe/Copenhagen:20270128T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 189 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-29@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270129T110000
+DTEND;TZID=Europe/Copenhagen:20270129T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-29@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270129T120000
+DTEND;TZID=Europe/Copenhagen:20270129T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-30@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270130T110000
+DTEND;TZID=Europe/Copenhagen:20270130T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-30@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270130T120000
+DTEND;TZID=Europe/Copenhagen:20270130T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-komfur-soendagssteg-ad-libitum-til-300-kr-komfur-guldsmedgade-38
+ -40-aarhus-2027-01-31@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Komfur · Søndagssteg ad libitum til 300 kr.
+DESCRIPTION:Pris pr. person. Hele bordet skal bestille menuen. Tjek tidspun
+ kt ved booking.
+LOCATION:Komfur\, Guldsmedgade 38–40\, Aarhus
+CATEGORIES:Mad & Drikke\,Komfur
+URL:https://restaurantkomfur.dk/soendagssteg-paa-komfur/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-la-trattoria-frokostpizza-til-55-kr-la-trattoria-frederiks-all-1
+ 30-aarhus-2027-01-31@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270131T110000
+DTEND;TZID=Europe/Copenhagen:20270131T170000
+SUMMARY:La Trattoria · Frokostpizza til 55 kr.
+DESCRIPTION:Gælder pizzaer på frokostkortet.
+LOCATION:La Trattoria\, Frederiks Allé 130\, Aarhus
+CATEGORIES:Mad & Drikke\,La Trattoria
+URL:https://latrattoria.dk/frokost-tilbud/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-mefisto-pizza-til-100-kr-mefisto-volden-28-aarhus-2027-01-31@aar
+ hus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270131T120000
+DTEND;TZID=Europe/Copenhagen:20270131T210000
+SUMMARY:Mefisto · Pizza til 100 kr.
+DESCRIPTION:Alle pizzaer ved spisning i restauranten.
+LOCATION:Mefisto\, Volden 28\, Aarhus
+CATEGORIES:Mad & Drikke\,Mefisto
+URL:https://www.mefisto.dk/pizza.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-atami-sushi-sushi-ad-libitum-til-199-kr-atami-sushi-irma-pederse
+ ns-gade-222-aarhus-2027-01-31@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270131T120000
+DTEND;TZID=Europe/Copenhagen:20270131T160000
+SUMMARY:Atami Sushi · Sushi ad libitum til 199 kr.
+DESCRIPTION:Frokost. Du skal have spist og betalt senest kl. 16.
+LOCATION:Atami Sushi\, Irma Pedersens Gade 222\, Aarhus
+CATEGORIES:Mad & Drikke\,Atami Sushi
+URL:https://atami-aarhus.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-flammen-boernebuffet-og-fri-softice-til-59-kr-flammen-toldbodgad
+ e-6-aarhus-2027-01-31@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270131T170000
+DTEND;TZID=Europe/Copenhagen:20270131T203000
+SUMMARY:Flammen · Børnebuffet og fri softice til 59 kr.
+DESCRIPTION:4–11 år. Højst fire børn pr. voksen\, der køber grillbuff
+ et. Kan ikke kombineres med andre tilbud eller All Inclusive.
+LOCATION:Flammen\, Toldbodgade 6\, Aarhus
+CATEGORIES:Mad & Drikke\,Flammen
+URL:https://restaurant-flammen.dk/kampagner/boern-u-12-aar-spiser-for-59/
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-cinco-13-serveringer-til-395-kr-cinco-klostertorvet-9-aarhus-202
+ 7-01-31@aarhus-kalender
+DTSTAMP:20261227T114910Z
+DTSTART;TZID=Europe/Copenhagen:20270131T170000
+DTEND;TZID=Europe/Copenhagen:20270131T210000
+SUMMARY:Cinco · 13 serveringer til 395 kr.
+DESCRIPTION:Amazundays er søndagens eneste menu. Pris pr. person. Sidste b
+ ordbooking kl. 21.
+LOCATION:Cinco\, Klostertorvet 9\, Aarhus
+CATEGORIES:Mad & Drikke\,Cinco
+URL:https://restaurantcinco.dk/amazundays/
+END:VEVENT
 END:VCALENDAR

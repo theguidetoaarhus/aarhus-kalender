@@ -47,6 +47,7 @@ class Event:
     image: str = ""
     is_free: bool = False
     is_recurring: bool = False
+    details: str = ""
 
 
 # ---------------------------------------------------------------------------
@@ -1810,25 +1811,26 @@ def fetch_manual_events(cutoff: datetime) -> list:
                 dates = [datetime.strptime(entry["date"], "%Y-%m-%d").date()]
             except ValueError:
                 continue
-        elif "weekday" in entry:
-            weekday = MANUAL_WEEKDAYS.get((entry.get("weekday") or "").strip().lower())
-            if weekday is None:
-                continue
+        elif "weekday" in entry or "weekdays" in entry:
+            names = entry.get("weekdays", [entry.get("weekday")])
+            weekdays = {MANUAL_WEEKDAYS.get((name or "").strip().lower()) for name in names}
             until_str = entry.get("until")
             try:
                 until = datetime.strptime(until_str, "%Y-%m-%d").date() if until_str else cutoff.date()
             except ValueError:
                 until = cutoff.date()
             d = today
-            while d.weekday() != weekday:
-                d += timedelta(days=1)
             while d <= min(until, cutoff.date()):
-                dates.append(d)
-                d += timedelta(days=7)
+                if d.weekday() in weekdays and d.isoformat() not in entry.get("exclude", []):
+                    dates.append(d)
+                d += timedelta(days=1)
 
         for d in dates:
             start = datetime(d.year, d.month, d.day, sh, sm)
             end = datetime(d.year, d.month, d.day, eh, em)
+            if entry.get("all_day"):
+                start = start.replace(hour=0, minute=0)
+                end = start + timedelta(days=1)
             if end <= start:
                 end += timedelta(hours=2)
             if start > cutoff or start.date() < today:
@@ -1838,10 +1840,13 @@ def fetch_manual_events(cutoff: datetime) -> list:
                 title=title,
                 start=start,
                 end=end,
-                all_day=False,
+                all_day=bool(entry.get("all_day")),
                 location=location,
                 url=url,
-                source="Manuelt tilføjet",
+                source=entry.get("source") or "Manuelt tilføjet",
+                image=entry.get("image", ""),
+                details=entry.get("details", ""),
+                is_recurring="date" not in entry,
                 category=category,
                 is_free=is_free,
             ))
@@ -2225,6 +2230,8 @@ def build_ics(events: list, calname: str, caldesc: str) -> str:
             lines.append(f"DTSTART;TZID=Europe/Copenhagen:{ev.start.strftime('%Y%m%dT%H%M%S')}")
             lines.append(f"DTEND;TZID=Europe/Copenhagen:{ev.end.strftime('%Y%m%dT%H%M%S')}")
         lines.append(f"SUMMARY:{title}")
+        if ev.details:
+            lines.append(f"DESCRIPTION:{escape_ics_text(ev.details)}")
         if location:
             lines.append(f"LOCATION:{location}")
         lines.append(f"CATEGORIES:{categories}")
@@ -2349,6 +2356,7 @@ def main():
         "categories": categories_meta,
         "events": [
             {
+                **({"details": ev.details} if ev.details else {}),
                 "uid": ev.uid,
                 "title": ev.title,
                 "start": ev.start.isoformat(),

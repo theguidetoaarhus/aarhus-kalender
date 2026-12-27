@@ -483,7 +483,8 @@ async function main() {
           media.classList.add("has-period");
         } else {
           timeBadge.className = "card-time";
-          timeBadge.textContent = ev.all_day ? "Hele dagen" : formatTime(ev.start);
+          timeBadge.textContent = ev.all_day ? (ev.details ? "Se booking" : "Hele dagen")
+            : ev.details ? formatTime(ev.start) + "–" + formatTime(ev.end) : formatTime(ev.start);
         }
         media.appendChild(timeBadge);
 
@@ -502,6 +503,12 @@ async function main() {
         title.className = "card-title";
         title.textContent = ev.title;
         body.append(title);
+        if (ev.details) {
+          const details = document.createElement("div");
+          details.className = "card-source";
+          details.textContent = ev.details;
+          body.append(details);
+        }
         if (ev.source === "Heromkring" || ev.source === "Aarhus Inside") {
           const sourceTag = document.createElement("div");
           sourceTag.className = "card-source mono";
