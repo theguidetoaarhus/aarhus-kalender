@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hk-20261228-87192728@aarhus-kalender
-DTSTAMP:20261230T102541Z
+UID:hk-20261228-12035304@aarhus-kalender
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20261228T194500
 DTEND;TZID=Europe/Copenhagen:20261228T214500
 SUMMARY:Oplev Javier Bardem i “sit livs præstation” i filmen Den elske
@@ -35,990 +35,8 @@ CATEGORIES:Film\,Heromkring
 URL:https://www.paradisbio.dk/movie_details/15937_date=all_dage
 END:VEVENT
 BEGIN:VEVENT
-UID:aakb-gellerup-bibliotek-arrangementer-film-julebiograf-familier-2026-12
- -30@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T100000
-DTEND;TZID=Europe/Copenhagen:20261230T120000
-SUMMARY:Vinterbiograf for de mindste
-LOCATION:Gellerup Bibliotek
-CATEGORIES:Film\,Aarhus Kommunes Biblioteker\,Gratis
-URL:https://www.aakb.dk/gellerup-bibliotek/arrangementer/film/julebiograf-f
- amilier/2026-12-30
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-ca89987f-d8e8-40d6-9518-72b922fe7ff9@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T113000
-DTEND;TZID=Europe/Copenhagen:20261230T133000
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16177-12:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T120000
-DTEND;TZID=Europe/Copenhagen:20261230T140000
-SUMMARY:The Only Living Pickpocket in New York
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16177_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-12:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T120000
-DTEND;TZID=Europe/Copenhagen:20261230T140000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-b8d62feb-7adf-42dd-9890-d792427c49d1@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T120000
-DTEND;TZID=Europe/Copenhagen:20261230T140000
-SUMMARY:Angry Birds 3 Filmen
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-12:05@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T120500
-DTEND;TZID=Europe/Copenhagen:20261230T140500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15937-12:10@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T121000
-DTEND;TZID=Europe/Copenhagen:20261230T141000
-SUMMARY:Den elskede
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15937_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16075-12:10@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T121000
-DTEND;TZID=Europe/Copenhagen:20261230T141000
-SUMMARY:You Can See Everything
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16075_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15814-12:10@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T121000
-DTEND;TZID=Europe/Copenhagen:20261230T141000
-SUMMARY:De Gaulle: Frihedens stemme
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15814_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-12:10@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T121000
-DTEND;TZID=Europe/Copenhagen:20261230T141000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-fad0aec5-aa40-4412-887a-1c80c70fc1ff@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T121000
-DTEND;TZID=Europe/Copenhagen:20261230T141000
-SUMMARY:Katten med Hatten
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-71476509-4dd3-45c0-8583-cd85bd428527@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T123000
-DTEND;TZID=Europe/Copenhagen:20261230T143000
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-0d030a74-1490-4105-8f73-1c9c3c28ffd8@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T123000
-DTEND;TZID=Europe/Copenhagen:20261230T143000
-SUMMARY:Fornuft og følelse
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15998-12:45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T124500
-DTEND;TZID=Europe/Copenhagen:20261230T144500
-SUMMARY:Leg med Alfons Åberg
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15998_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-12:45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T124500
-DTEND;TZID=Europe/Copenhagen:20261230T144500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-e22b1996-83ce-46c2-94d9-c886a2b27cb0@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T124500
-DTEND;TZID=Europe/Copenhagen:20261230T144500
-SUMMARY:Hexe: Den Magiske Verden
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-2a415c11-625e-4dda-a012-4d7a10bfc44a@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T130000
-DTEND;TZID=Europe/Copenhagen:20261230T150000
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-ddffa882-f98d-474b-92a7-55d4c9956f2f@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T130000
-DTEND;TZID=Europe/Copenhagen:20261230T150000
-SUMMARY:Katten med Hatten
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-7b65e6a3-791b-45e2-a937-ef540c0429cb@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T133000
-DTEND;TZID=Europe/Copenhagen:20261230T153000
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-c812075b-5d1f-48ff-8082-33edeb1c57d0@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T133000
-DTEND;TZID=Europe/Copenhagen:20261230T153000
-SUMMARY:Dune: Del 3
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-87bca1ce-ddee-438a-8fb8-d37eb24109be@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T133000
-DTEND;TZID=Europe/Copenhagen:20261230T153000
-SUMMARY:Hexe: Den Magiske Verden
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-398d9476-0504-4bef-b9d8-877501a0d897@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T134500
-DTEND;TZID=Europe/Copenhagen:20261230T154500
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-ac231b1c-5b39-4d17-b108-62a32f0e58a2@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T134500
-DTEND;TZID=Europe/Copenhagen:20261230T154500
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15899-13:55@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T135500
-DTEND;TZID=Europe/Copenhagen:20261230T155500
-SUMMARY:Rose
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15899_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-13:55@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T135500
-DTEND;TZID=Europe/Copenhagen:20261230T155500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16075-14:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T140000
-DTEND;TZID=Europe/Copenhagen:20261230T160000
-SUMMARY:You Can See Everything
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16075_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16213-14:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T140000
-DTEND;TZID=Europe/Copenhagen:20261230T160000
-SUMMARY:Gratis julefilm for børn!
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16213_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-14:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T140000
-DTEND;TZID=Europe/Copenhagen:20261230T160000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-cc35e7e4-d579-42f2-9675-3205dd4dbde0@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T141000
-DTEND;TZID=Europe/Copenhagen:20261230T161000
-SUMMARY:Katten med Hatten
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-27ed29ad-b1ac-4d59-927f-2a301fb6aa7f@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T141500
-DTEND;TZID=Europe/Copenhagen:20261230T161500
-SUMMARY:Avengers: Doomsday
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-1c74387b-c5ed-4bda-9d38-a942ddf41f3b@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T144000
-DTEND;TZID=Europe/Copenhagen:20261230T164000
-SUMMARY:Angry Birds 3 Filmen
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15937-14:45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T144500
-DTEND;TZID=Europe/Copenhagen:20261230T164500
-SUMMARY:Den elskede
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15937_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-14:45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T144500
-DTEND;TZID=Europe/Copenhagen:20261230T164500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-7cda89a0-f51e-4abd-9cf2-dcdc31ed02bd@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T144500
-DTEND;TZID=Europe/Copenhagen:20261230T164500
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16136-15:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T150000
-DTEND;TZID=Europe/Copenhagen:20261230T170000
-SUMMARY:Markens grøde
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16136_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-15:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T150000
-DTEND;TZID=Europe/Copenhagen:20261230T170000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15819-15:05@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T150500
-DTEND;TZID=Europe/Copenhagen:20261230T170500
-SUMMARY:Fornuft og følelse
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15819_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-15:05@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T150500
-DTEND;TZID=Europe/Copenhagen:20261230T170500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-809124fb-5a1d-4650-a89a-cdf76cec7e69@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T151000
-DTEND;TZID=Europe/Copenhagen:20261230T171000
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15911-15:20@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T152000
-DTEND;TZID=Europe/Copenhagen:20261230T172000
-SUMMARY:Den fremmede
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15911_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-15:20@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T152000
-DTEND;TZID=Europe/Copenhagen:20261230T172000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-55af867e-8e79-4280-81cb-cb2ab9af6e7b@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T152500
-DTEND;TZID=Europe/Copenhagen:20261230T172500
-SUMMARY:Wild Horse Nine
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15891-15:35@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T153500
-DTEND;TZID=Europe/Copenhagen:20261230T173500
-SUMMARY:Wicker
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15891_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-15:35@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T153500
-DTEND;TZID=Europe/Copenhagen:20261230T173500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-52fbe082-52bc-4925-9300-260d2e3815be@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T154500
-DTEND;TZID=Europe/Copenhagen:20261230T174500
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-bcc49183-8920-43ac-a771-2406b64110f4@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T154500
-DTEND;TZID=Europe/Copenhagen:20261230T174500
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-a8560d25-1142-4a3b-9038-d1690f857f1e@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T154500
-DTEND;TZID=Europe/Copenhagen:20261230T174500
-SUMMARY:Faderhuset
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16075-16:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T160000
-DTEND;TZID=Europe/Copenhagen:20261230T180000
-SUMMARY:You Can See Everything
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16075_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-16:00@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T160000
-DTEND;TZID=Europe/Copenhagen:20261230T180000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-c1f87c97-dcb5-4141-91cf-bc9155adb4d5@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T161500
-DTEND;TZID=Europe/Copenhagen:20261230T181500
-SUMMARY:Avengers: Doomsday
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-3fc87951-827c-401e-b1cb-ff837f16b78a@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T163000
-DTEND;TZID=Europe/Copenhagen:20261230T183000
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-a0c7865a-0c34-45a3-ad8d-a3dd8c24f75c@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T163000
-DTEND;TZID=Europe/Copenhagen:20261230T183000
-SUMMARY:Angry Birds 3 Filmen
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-f480589c-4a12-408d-b269-6844e44707c1@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T164500
-DTEND;TZID=Europe/Copenhagen:20261230T184500
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-5c5f9858-2a1b-4e1c-bc16-4baf768523eb@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T164500
-DTEND;TZID=Europe/Copenhagen:20261230T184500
-SUMMARY:Dune: Del 3
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-9b42cc53-cac1-4829-b7c8-206a6fe3ab45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T170000
-DTEND;TZID=Europe/Copenhagen:20261230T190000
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-c2883bf8-c649-4e65-a59e-78a85494b79a@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T170000
-DTEND;TZID=Europe/Copenhagen:20261230T190000
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15863-17:25@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T172500
-DTEND;TZID=Europe/Copenhagen:20261230T192500
-SUMMARY:Den sidste cykeltur
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15863_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-17:25@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T172500
-DTEND;TZID=Europe/Copenhagen:20261230T192500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-17:30@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T173000
-DTEND;TZID=Europe/Copenhagen:20261230T193000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-f2f861a1-2f74-4973-a84d-a624ce82d0ca@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T173000
-DTEND;TZID=Europe/Copenhagen:20261230T193000
-SUMMARY:Avengers: Doomsday
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16177-17:40@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T174000
-DTEND;TZID=Europe/Copenhagen:20261230T194000
-SUMMARY:The Only Living Pickpocket in New York
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16177_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-17:40@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T174000
-DTEND;TZID=Europe/Copenhagen:20261230T194000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16146-17:50@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T175000
-DTEND;TZID=Europe/Copenhagen:20261230T195000
-SUMMARY:Roads
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16146_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15682-17:50@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T175000
-DTEND;TZID=Europe/Copenhagen:20261230T195000
-SUMMARY:Wild Horse Nine
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15682_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-17:50@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T175000
-DTEND;TZID=Europe/Copenhagen:20261230T195000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-867664c4-78bb-4893-ab5f-ec03e020d50a@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T180000
-DTEND;TZID=Europe/Copenhagen:20261230T200000
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-1e9a4f3c-9647-4c19-9e58-2f90721abf55@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T180000
-DTEND;TZID=Europe/Copenhagen:20261230T200000
-SUMMARY:Wild Horse Nine
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16012-18:05@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T180500
-DTEND;TZID=Europe/Copenhagen:20261230T200500
-SUMMARY:Whispers in the Woods
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16012_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-18:05@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T180500
-DTEND;TZID=Europe/Copenhagen:20261230T200500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-32b786ef-2a9f-43ac-8e88-29b3b7b57454@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T181000
-DTEND;TZID=Europe/Copenhagen:20261230T201000
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-ed6382ae-03a7-46b9-bf86-719d6dddb9db@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T181500
-DTEND;TZID=Europe/Copenhagen:20261230T201500
-SUMMARY:Et Særligt Talent
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-692c8bad-f263-4792-b23d-5b2b1f005f4e@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T183000
-DTEND;TZID=Europe/Copenhagen:20261230T203000
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-83d1f939-54b4-46fb-a089-701251e1cae3@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T185500
-DTEND;TZID=Europe/Copenhagen:20261230T205500
-SUMMARY:Wild Horse Nine
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-a5cebeb1-4f74-4098-9f25-09809911b4fe@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T190000
-DTEND;TZID=Europe/Copenhagen:20261230T210000
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-19:25@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T192500
-DTEND;TZID=Europe/Copenhagen:20261230T212500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16075-19:30@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T193000
-DTEND;TZID=Europe/Copenhagen:20261230T213000
-SUMMARY:You Can See Everything
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16075_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-19:30@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T193000
-DTEND;TZID=Europe/Copenhagen:20261230T213000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-ef320bdb-6633-42cd-b49d-fdc19fb8bdde@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T193000
-DTEND;TZID=Europe/Copenhagen:20261230T213000
-SUMMARY:Avengers: Doomsday
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15682-19:40@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T194000
-DTEND;TZID=Europe/Copenhagen:20261230T214000
-SUMMARY:Wild Horse Nine
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15682_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-19:40@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T194000
-DTEND;TZID=Europe/Copenhagen:20261230T214000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15937-19:45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T194500
-DTEND;TZID=Europe/Copenhagen:20261230T214500
-SUMMARY:Den elskede
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15937_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-19:45@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T194500
-DTEND;TZID=Europe/Copenhagen:20261230T214500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15899-19:50@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T195000
-DTEND;TZID=Europe/Copenhagen:20261230T215000
-SUMMARY:Rose
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15899_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-19:50@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T195000
-DTEND;TZID=Europe/Copenhagen:20261230T215000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-bd022e68-bf41-4be7-9ffb-372188df7ff1@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T200000
-DTEND;TZID=Europe/Copenhagen:20261230T220000
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-3cf03597-a8da-48b0-97f3-dadc4b20ee02@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T200000
-DTEND;TZID=Europe/Copenhagen:20261230T220000
-SUMMARY:Avengers: Doomsday
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-e40e4042-dd0f-4450-ba40-0dca8d05cb0b@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T200000
-DTEND;TZID=Europe/Copenhagen:20261230T220000
-SUMMARY:Dune: Del 3
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-16048-20:10@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T201000
-DTEND;TZID=Europe/Copenhagen:20261230T221000
-SUMMARY:Wildwood
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/16048_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-20:10@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T201000
-DTEND;TZID=Europe/Copenhagen:20261230T221000
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:ofp-15829-20:15@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T201500
-DTEND;TZID=Europe/Copenhagen:20261230T221500
-SUMMARY:Gule breve
-LOCATION:Øst for Paradis
-CATEGORIES:Film\,Øst for Paradis
-URL:https://www.paradisbio.dk/movie_details/15829_date=all_dage
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-1f164ec3-47d5-4693-adae-0073f0f5f937@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T201500
-DTEND;TZID=Europe/Copenhagen:20261230T221500
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-86c7bd0c-aaf9-4bee-9cc6-59e7f54a199a@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T201500
-DTEND;TZID=Europe/Copenhagen:20261230T221500
-SUMMARY:You Can See Everything
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-69777951-4773-4421-b8d1-77732a087a17@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T204000
-DTEND;TZID=Europe/Copenhagen:20261230T224000
-SUMMARY:You Can See Everything
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-8dda13d7-1ae9-466b-b6e4-8ee040aaf1f8@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T204500
-DTEND;TZID=Europe/Copenhagen:20261230T224500
-SUMMARY:Et Særligt Talent
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-troejborg-b2f896cb-afca-4adb-ab2a-eebd59d109f0@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T204500
-DTEND;TZID=Europe/Copenhagen:20261230T224500
-SUMMARY:You Can See Everything
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-2215fdcd-7bd8-4f3d-b776-0b9c12fccd7e@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T211500
-DTEND;TZID=Europe/Copenhagen:20261230T231500
-SUMMARY:Dune: Del 3
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-ba312210-bf16-430a-90c4-b648076626ca@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T211500
-DTEND;TZID=Europe/Copenhagen:20261230T231500
-SUMMARY:Jumanji: Open World
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
-UID:nfb-aarhus-bio-53e91543-8d91-4995-97f9-350147ce0054@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20261230T213000
-DTEND;TZID=Europe/Copenhagen:20261230T233000
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-LOCATION:Aarhus Bio
-CATEGORIES:Film\,Aarhus Bio
-URL:https://www.nfbio.dk/biografer/aarhus-bio
-END:VEVENT
-BEGIN:VEVENT
 UID:nfb-aarhus-bio-5e1b77ae-2521-4685-a17d-7a618a41dd91@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T133000
 DTEND;TZID=Europe/Copenhagen:20270101T153000
 SUMMARY:Jumanji: Open World
@@ -1028,7 +46,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-173e4528-2389-4030-a214-95edf7bff91a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T133000
 DTEND;TZID=Europe/Copenhagen:20270101T153000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -1038,7 +56,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d69619de-3d6b-44f1-8416-fd5d707058cd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T133000
 DTEND;TZID=Europe/Copenhagen:20270101T153000
 SUMMARY:Hexe: Den Magiske Verden
@@ -1048,7 +66,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-743b5c8f-a76a-49b4-945f-316379b0c887@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T133000
 DTEND;TZID=Europe/Copenhagen:20270101T153000
 SUMMARY:Dune: Del 3
@@ -1058,7 +76,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-72532cef-b7e9-4d8b-b3f2-f5e6d84fc5bb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T134500
 DTEND;TZID=Europe/Copenhagen:20270101T154500
 SUMMARY:Angry Birds 3 Filmen
@@ -1068,7 +86,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-4ef35597-c062-4d53-9f2e-5759ee83ca0a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T134500
 DTEND;TZID=Europe/Copenhagen:20270101T154500
 SUMMARY:Wild Horse Nine
@@ -1078,7 +96,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-307d27e3-358c-443b-b5f9-a293ec8a16df@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T135000
 DTEND;TZID=Europe/Copenhagen:20270101T155000
 SUMMARY:Avengers: Doomsday
@@ -1088,7 +106,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-badab3f3-0b70-4431-bab2-ba2a3f48d338@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T135000
 DTEND;TZID=Europe/Copenhagen:20270101T155000
 SUMMARY:Katten med Hatten
@@ -1098,7 +116,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d4983032-0e30-41a4-8313-be62f8ce0d93@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T140000
 DTEND;TZID=Europe/Copenhagen:20270101T160000
 SUMMARY:Dune: Del 3
@@ -1108,7 +126,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-e3a886a6-c817-4a64-b158-fcec593b19e3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T140000
 DTEND;TZID=Europe/Copenhagen:20270101T160000
 SUMMARY:Jumanji: Open World
@@ -1118,7 +136,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-5caf1783-910d-4b4d-a732-ceeac94aa49a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T141500
 DTEND;TZID=Europe/Copenhagen:20270101T161500
 SUMMARY:Avengers: Doomsday
@@ -1128,7 +146,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-57ef293f-44a9-4088-bc5d-d33282294fbf@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T143000
 DTEND;TZID=Europe/Copenhagen:20270101T163000
 SUMMARY:Fornuft og følelse
@@ -1138,7 +156,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3ef688f6-0eb9-4346-af77-a96d084ff7ca@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T144500
 DTEND;TZID=Europe/Copenhagen:20270101T164500
 SUMMARY:Avengers: Doomsday
@@ -1148,7 +166,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2fa73f98-1570-4f79-abe4-6d01d415ea5c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T160000
 DTEND;TZID=Europe/Copenhagen:20270101T180000
 SUMMARY:Dune: Del 3
@@ -1158,7 +176,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-093228d1-1110-4f4f-8b95-c7902aa7989f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T160000
 DTEND;TZID=Europe/Copenhagen:20270101T180000
 SUMMARY:Jumanji: Open World
@@ -1168,7 +186,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-b4b1a33a-75c3-446f-8557-ebe8227f52bb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T160000
 DTEND;TZID=Europe/Copenhagen:20270101T180000
 SUMMARY:Katten med Hatten
@@ -1178,7 +196,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f98aa2ee-aa28-450d-87e8-95015b9c31c0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T161000
 DTEND;TZID=Europe/Copenhagen:20270101T181000
 SUMMARY:Jumanji: Open World
@@ -1188,7 +206,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bd24907a-5637-400f-8d82-10b6868cc4c8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T161000
 DTEND;TZID=Europe/Copenhagen:20270101T181000
 SUMMARY:Angry Birds 3 Filmen
@@ -1198,7 +216,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-908de197-473c-47c8-83d9-c110c6d7e020@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T163000
 DTEND;TZID=Europe/Copenhagen:20270101T183000
 SUMMARY:Avengers: Doomsday
@@ -1208,7 +226,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c5607c4b-c7a4-4dde-bd54-0241e7c9323d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T164500
 DTEND;TZID=Europe/Copenhagen:20270101T184500
 SUMMARY:You Can See Everything
@@ -1218,7 +236,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-59644462-f48a-486d-99aa-c7044b8e561f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T164500
 DTEND;TZID=Europe/Copenhagen:20270101T184500
 SUMMARY:Dune: Del 3
@@ -1228,7 +246,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-959d8802-3e05-4914-bc5c-8d5be7ffa230@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T170000
 DTEND;TZID=Europe/Copenhagen:20270101T190000
 SUMMARY:Jumanji: Open World
@@ -1238,7 +256,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-213f6d27-d906-4d51-a88e-00f9ef61a26c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T170000
 DTEND;TZID=Europe/Copenhagen:20270101T190000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -1248,7 +266,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1b5eff15-9bbe-4505-acc5-b6805a04e758@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T171500
 DTEND;TZID=Europe/Copenhagen:20270101T191500
 SUMMARY:Dune: Del 3
@@ -1258,7 +276,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d3469c36-ca25-4794-9dea-19e2927fdfee@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T173000
 DTEND;TZID=Europe/Copenhagen:20270101T193000
 SUMMARY:Avengers: Doomsday
@@ -1268,7 +286,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-881cfe82-46e0-4bd2-9541-6a83aaf7301c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T173000
 DTEND;TZID=Europe/Copenhagen:20270101T193000
 SUMMARY:Wild Horse Nine
@@ -1278,7 +296,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-da26265b-5c98-491e-89d1-48df4012b2f0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T180000
 DTEND;TZID=Europe/Copenhagen:20270101T200000
 SUMMARY:Avengers: Doomsday
@@ -1288,7 +306,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b81a165d-377a-4949-9996-6ed8705ee4e4@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T182000
 DTEND;TZID=Europe/Copenhagen:20270101T202000
 SUMMARY:Dune: Del 3
@@ -1298,7 +316,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ddbc3d27-5a85-40b5-a18a-7a45f7e84a9e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T182000
 DTEND;TZID=Europe/Copenhagen:20270101T202000
 SUMMARY:Et Særligt Talent
@@ -1308,7 +326,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5b29963e-84b5-4402-86a6-d48441763635@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T184500
 DTEND;TZID=Europe/Copenhagen:20270101T204500
 SUMMARY:Jumanji: Open World
@@ -1318,7 +336,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-26a636f0-e6a6-426a-8aca-53a629b42955@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T185000
 DTEND;TZID=Europe/Copenhagen:20270101T205000
 SUMMARY:Wild Horse Nine
@@ -1328,7 +346,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b3c81365-4c10-4cf3-a518-b9279cbc751e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T191000
 DTEND;TZID=Europe/Copenhagen:20270101T211000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -1338,7 +356,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-681e5817-fba9-4d03-9b75-c402080e222a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T194500
 DTEND;TZID=Europe/Copenhagen:20270101T214500
 SUMMARY:Avengers: Doomsday
@@ -1348,7 +366,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-4fc1cd22-7c7b-4a8b-82cb-a72b27a6b3c3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T200000
 DTEND;TZID=Europe/Copenhagen:20270101T220000
 SUMMARY:Dune: Del 3
@@ -1358,7 +376,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b8238c03-cd2d-40c6-9dde-a69c499ce1ef@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T201500
 DTEND;TZID=Europe/Copenhagen:20270101T221500
 SUMMARY:Avengers: Doomsday
@@ -1368,7 +386,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-db6f5fd9-325d-4e36-b9d9-38f429129a95@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T201500
 DTEND;TZID=Europe/Copenhagen:20270101T221500
 SUMMARY:Faderhuset
@@ -1378,7 +396,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-cd93e35d-d18e-42f5-9a1d-97ecfe8f9d58@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T202000
 DTEND;TZID=Europe/Copenhagen:20270101T222000
 SUMMARY:Jumanji: Open World
@@ -1388,7 +406,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-237353dd-4a99-479f-8d31-e744b4010bca@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T203000
 DTEND;TZID=Europe/Copenhagen:20270101T223000
 SUMMARY:Dune: Del 3
@@ -1398,7 +416,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-881abbc4-7aba-473e-9e20-0fc74c25e26e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T204500
 DTEND;TZID=Europe/Copenhagen:20270101T224500
 SUMMARY:Avengers: Doomsday
@@ -1408,7 +426,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-0fc49c0a-553d-48ba-9c83-84d291bcbd8b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T204500
 DTEND;TZID=Europe/Copenhagen:20270101T224500
 SUMMARY:You Can See Everything
@@ -1418,7 +436,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-35a595ce-6508-4a8a-bdee-4727b7752aab@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T211500
 DTEND;TZID=Europe/Copenhagen:20270101T231500
 SUMMARY:Avengers: Doomsday
@@ -1428,7 +446,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6f65ace6-74f7-47d6-b5a1-4be7271e272e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T213000
 DTEND;TZID=Europe/Copenhagen:20270101T233000
 SUMMARY:Jumanji: Open World
@@ -1438,7 +456,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-18fe2238-7a4b-4ae6-93e9-fc16fef61d13@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T213000
 DTEND;TZID=Europe/Copenhagen:20270101T233000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -1448,7 +466,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-81cc1282-ba78-4acf-961c-0e7df32e6420@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270101T213000
 DTEND;TZID=Europe/Copenhagen:20270101T233000
 SUMMARY:Scrooge
@@ -1458,7 +476,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c78ab835-cc66-499e-9c17-17a6f91662b0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T100000
 DTEND;TZID=Europe/Copenhagen:20270102T120000
 SUMMARY:Jumanji: Open World
@@ -1468,7 +486,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-65d1d302-963f-4eee-9523-d16255c94001@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T100000
 DTEND;TZID=Europe/Copenhagen:20270102T120000
 SUMMARY:Angry Birds 3 Filmen
@@ -1478,7 +496,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a534f4ad-597a-4cf5-9acc-ab35aa37b803@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T100000
 DTEND;TZID=Europe/Copenhagen:20270102T120000
 SUMMARY:Leg med Alfons Åberg
@@ -1488,7 +506,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bc91cad9-86aa-4b5f-836a-67b540eacce1@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T100000
 DTEND;TZID=Europe/Copenhagen:20270102T120000
 SUMMARY:Asterix: Kongeriget Nubien
@@ -1498,7 +516,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-844b804e-0ae2-49b9-8211-17582e2f9644@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T100000
 DTEND;TZID=Europe/Copenhagen:20270102T120000
 SUMMARY:Katten med Hatten
@@ -1508,7 +526,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7b1c22be-d80d-41a1-83e6-11de8d17a62a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T101000
 DTEND;TZID=Europe/Copenhagen:20270102T121000
 SUMMARY:Katten med Hatten
@@ -1518,7 +536,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2eca3b9a-2f14-481a-b4e3-a93fa90c417f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T101500
 DTEND;TZID=Europe/Copenhagen:20270102T121500
 SUMMARY:Avengers: Doomsday
@@ -1528,7 +546,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d5a466f4-8427-4d64-8c74-273742f949e8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T101500
 DTEND;TZID=Europe/Copenhagen:20270102T121500
 SUMMARY:Hexe: Den Magiske Verden
@@ -1538,7 +556,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-642acc25-02d5-4cdb-800f-78c04e5226b7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T103000
 DTEND;TZID=Europe/Copenhagen:20270102T123000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -1548,7 +566,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-99734503-a2fa-44e6-9cc7-38920e80359c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T103000
 DTEND;TZID=Europe/Copenhagen:20270102T123000
 SUMMARY:Wild Horse Nine
@@ -1558,7 +576,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-635ab35b-42f1-4e1b-91c3-ed745bb06c56@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T103000
 DTEND;TZID=Europe/Copenhagen:20270102T123000
 SUMMARY:Faderhuset
@@ -1568,7 +586,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-70d17013-2926-4ab8-8e05-417c58ac5f3a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T104500
 DTEND;TZID=Europe/Copenhagen:20270102T124500
 SUMMARY:Dune: Del 3
@@ -1578,7 +596,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-e3ab4f86-78b2-4ef1-a66f-468241e1da55@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T110000
 DTEND;TZID=Europe/Copenhagen:20270102T130000
 SUMMARY:Jumanji: Open World
@@ -1588,7 +606,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-8eaa8886-fef3-407b-b123-2cb0b1e70b92@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T113000
 DTEND;TZID=Europe/Copenhagen:20270102T133000
 SUMMARY:Dune: Del 3
@@ -1598,7 +616,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-9bf91397-ef26-489d-8c23-1f29c5315de1@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T113000
 DTEND;TZID=Europe/Copenhagen:20270102T133000
 SUMMARY:Avengers: Doomsday
@@ -1608,7 +626,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f0cc51b2-6670-4b47-8b66-5fe324f34772@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T120000
 DTEND;TZID=Europe/Copenhagen:20270102T140000
 SUMMARY:Angry Birds 3 Filmen
@@ -1618,7 +636,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ec0c6fa0-802f-4b81-8687-d3b71be115ae@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T121000
 DTEND;TZID=Europe/Copenhagen:20270102T141000
 SUMMARY:Katten med Hatten
@@ -1628,7 +646,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f3cf832c-941b-4203-81ad-22638c6dae6a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T122500
 DTEND;TZID=Europe/Copenhagen:20270102T142500
 SUMMARY:You Can See Everything
@@ -1638,7 +656,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-506f2800-15c7-4809-9473-e3847ad590dd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T123000
 DTEND;TZID=Europe/Copenhagen:20270102T143000
 SUMMARY:Avengers: Doomsday
@@ -1648,7 +666,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-adfde57e-cb74-4cba-bd29-2dac3335cb3a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T124000
 DTEND;TZID=Europe/Copenhagen:20270102T144000
 SUMMARY:Hexe: Den Magiske Verden
@@ -1658,7 +676,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-5d9b0293-58e7-439c-8bbc-f637a7c960f0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T124500
 DTEND;TZID=Europe/Copenhagen:20270102T144500
 SUMMARY:Katten med Hatten
@@ -1668,7 +686,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-18cabd32-060e-49cb-a111-26ff1f87e2c3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T130000
 DTEND;TZID=Europe/Copenhagen:20270102T150000
 SUMMARY:Jumanji: Open World
@@ -1678,7 +696,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-893adbdb-b4ee-46c2-89c2-cc46d1a2acfb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T133000
 DTEND;TZID=Europe/Copenhagen:20270102T153000
 SUMMARY:Avengers: Doomsday
@@ -1688,7 +706,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-8d22594e-35f5-4c0f-8e73-03288b86c609@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T133000
 DTEND;TZID=Europe/Copenhagen:20270102T153000
 SUMMARY:Hexe: Den Magiske Verden
@@ -1698,7 +716,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-9523b61b-ed3f-4e74-94a3-b72f6f50a9ab@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T134500
 DTEND;TZID=Europe/Copenhagen:20270102T154500
 SUMMARY:Dune: Del 3
@@ -1708,7 +726,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-983d9c80-bd0e-4772-ad6f-171b88cccd4a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T134500
 DTEND;TZID=Europe/Copenhagen:20270102T154500
 SUMMARY:Avengers: Doomsday
@@ -1718,7 +736,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-fd3d81e3-182b-4659-b938-de5e0e6da8f4@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T140000
 DTEND;TZID=Europe/Copenhagen:20270102T160000
 SUMMARY:Dune: Del 3
@@ -1728,7 +746,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-15c9079b-2e85-493d-a287-575b79eaac8c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T141000
 DTEND;TZID=Europe/Copenhagen:20270102T161000
 SUMMARY:Katten med Hatten
@@ -1738,7 +756,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d4590311-ecb6-4d5c-b146-1d16ba25e2ae@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T143000
 DTEND;TZID=Europe/Copenhagen:20270102T163000
 SUMMARY:Angry Birds 3 Filmen
@@ -1748,7 +766,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-50f8c461-4d25-4e85-bcec-da24c77fcf14@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T144500
 DTEND;TZID=Europe/Copenhagen:20270102T164500
 SUMMARY:Dune: Del 3
@@ -1758,7 +776,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-791c5c78-f0b9-421b-9db7-e99f18d97b98@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T144500
 DTEND;TZID=Europe/Copenhagen:20270102T164500
 SUMMARY:Avengers: Doomsday
@@ -1768,7 +786,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c71b59d4-6e0b-4281-90ac-7b458044765e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T151000
 DTEND;TZID=Europe/Copenhagen:20270102T171000
 SUMMARY:Jumanji: Open World
@@ -1778,7 +796,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f91959a1-2e8d-4b15-b7dd-c9e0a7d6ac64@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T151000
 DTEND;TZID=Europe/Copenhagen:20270102T171000
 SUMMARY:Wild Horse Nine
@@ -1788,7 +806,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3bc0268b-ae7c-4c22-ac7d-db114b42babd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T154500
 DTEND;TZID=Europe/Copenhagen:20270102T174500
 SUMMARY:Jumanji: Open World
@@ -1798,7 +816,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-64e8082a-7119-4ed2-9428-34c37e5dfaab@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T154500
 DTEND;TZID=Europe/Copenhagen:20270102T174500
 SUMMARY:Avengers: Doomsday
@@ -1808,7 +826,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-8b8febd1-8cf8-414f-8414-798447008cf6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T160000
 DTEND;TZID=Europe/Copenhagen:20270102T180000
 SUMMARY:Faderhuset
@@ -1818,7 +836,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-91494592-28bc-4c3a-8994-30a7394a66de@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T161500
 DTEND;TZID=Europe/Copenhagen:20270102T181500
 SUMMARY:Avengers: Doomsday
@@ -1828,7 +846,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a9adda16-bbf1-4bf8-b06c-eb03dd7d0fb2@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T163000
 DTEND;TZID=Europe/Copenhagen:20270102T183000
 SUMMARY:Hexe: Den Magiske Verden
@@ -1838,7 +856,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c2649657-1b10-4947-b4e7-8910c0e5d293@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T164000
 DTEND;TZID=Europe/Copenhagen:20270102T184000
 SUMMARY:You Can See Everything
@@ -1848,7 +866,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0f6c61cb-f398-4e87-9057-3538d275d99c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T164500
 DTEND;TZID=Europe/Copenhagen:20270102T184500
 SUMMARY:Avengers: Doomsday
@@ -1858,7 +876,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d5e3d255-d230-411a-860e-8dcc4df5ffac@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T170000
 DTEND;TZID=Europe/Copenhagen:20270102T190000
 SUMMARY:Dune: Del 3
@@ -1868,7 +886,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-40a33d53-5cc2-411b-86ee-c310d477c44d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T170000
 DTEND;TZID=Europe/Copenhagen:20270102T190000
 SUMMARY:Jumanji: Open World
@@ -1878,7 +896,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-8e8e0f23-e138-4d8b-adfe-558035292178@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T171500
 DTEND;TZID=Europe/Copenhagen:20270102T191500
 SUMMARY:Dune: Del 3
@@ -1888,7 +906,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-fd4c3afe-d3cc-4ed0-b4cb-643b7ad93dd0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T175000
 DTEND;TZID=Europe/Copenhagen:20270102T195000
 SUMMARY:Wild Horse Nine
@@ -1898,7 +916,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c66e7568-1233-4c77-9053-7973f77be0b9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T180000
 DTEND;TZID=Europe/Copenhagen:20270102T200000
 SUMMARY:Dune: Del 3
@@ -1908,7 +926,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0bf74629-9d5b-48bd-b710-6bb3b1d58397@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T181000
 DTEND;TZID=Europe/Copenhagen:20270102T201000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -1918,7 +936,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-13d41fee-6745-4730-993d-8ddc0cb53a7f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T181500
 DTEND;TZID=Europe/Copenhagen:20270102T201500
 SUMMARY:Et Særligt Talent
@@ -1928,7 +946,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-48687c24-1e8a-43f8-90f5-875d4820c2db@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T183000
 DTEND;TZID=Europe/Copenhagen:20270102T203000
 SUMMARY:Jumanji: Open World
@@ -1938,7 +956,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f91d3371-d20c-47a1-979e-6f5d153396ae@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T185500
 DTEND;TZID=Europe/Copenhagen:20270102T205500
 SUMMARY:Wild Horse Nine
@@ -1948,7 +966,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-03c438bd-11e2-4c75-b124-ff1b1a4acada@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T190000
 DTEND;TZID=Europe/Copenhagen:20270102T210000
 SUMMARY:Avengers: Doomsday
@@ -1958,7 +976,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ab62ec64-5ce2-4009-9da2-7bf06953cfe7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T193000
 DTEND;TZID=Europe/Copenhagen:20270102T213000
 SUMMARY:Avengers: Doomsday
@@ -1968,7 +986,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2f15d4d1-3f37-43f9-b618-1ef6527291ba@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T194500
 DTEND;TZID=Europe/Copenhagen:20270102T214500
 SUMMARY:Avengers: Doomsday
@@ -1978,7 +996,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-fb00e83d-7bbb-46a4-9219-ef9c2f501500@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T200000
 DTEND;TZID=Europe/Copenhagen:20270102T220000
 SUMMARY:Avengers: Doomsday
@@ -1988,7 +1006,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-af887010-5530-465c-9d8b-49f10e5ae829@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T201500
 DTEND;TZID=Europe/Copenhagen:20270102T221500
 SUMMARY:Dune: Del 3
@@ -1998,7 +1016,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-38cf4bba-1a00-48f3-9742-d070bdaf11ba@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T201500
 DTEND;TZID=Europe/Copenhagen:20270102T221500
 SUMMARY:Jumanji: Open World
@@ -2008,7 +1026,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1a4180f9-54bd-4b92-9b18-0bf59a0a7547@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T203000
 DTEND;TZID=Europe/Copenhagen:20270102T223000
 SUMMARY:Avengers: Doomsday
@@ -2018,7 +1036,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ca79cbd0-760f-4fbb-9406-0033a4133a36@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T203000
 DTEND;TZID=Europe/Copenhagen:20270102T223000
 SUMMARY:You Can See Everything
@@ -2028,7 +1046,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-10dd2ed8-1212-4a3f-84c2-7afb7ad0d613@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T204500
 DTEND;TZID=Europe/Copenhagen:20270102T224500
 SUMMARY:Dune: Del 3
@@ -2038,7 +1056,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7a4affd0-26b9-4bd3-988c-d3e8b35e8866@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T211500
 DTEND;TZID=Europe/Copenhagen:20270102T231500
 SUMMARY:Dune: Del 3
@@ -2048,7 +1066,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-03a61bed-d13d-4d7b-9588-b02c59c705ed@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T211500
 DTEND;TZID=Europe/Copenhagen:20270102T231500
 SUMMARY:Jumanji: Open World
@@ -2058,7 +1076,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-8d5e6ca5-7f63-47bf-91be-a785ec6ba26c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T213000
 DTEND;TZID=Europe/Copenhagen:20270102T233000
 SUMMARY:Avengers: Doomsday
@@ -2068,7 +1086,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6a74d91c-ba17-4ff2-988c-114c3cd309f7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270102T213000
 DTEND;TZID=Europe/Copenhagen:20270102T233000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -2078,7 +1096,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-9f0459e5-e6b3-430c-8ad1-6d8f559046c9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T100000
 DTEND;TZID=Europe/Copenhagen:20270103T120000
 SUMMARY:Jumanji: Open World
@@ -2088,7 +1106,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-85eacb58-11eb-4493-bda1-6e7afcd9865b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T100000
 DTEND;TZID=Europe/Copenhagen:20270103T120000
 SUMMARY:Angry Birds 3 Filmen
@@ -2098,7 +1116,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-22fb8402-400b-4009-89f3-f48fbd4cea54@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T100000
 DTEND;TZID=Europe/Copenhagen:20270103T120000
 SUMMARY:Festlig sjov med Gurli
@@ -2108,7 +1126,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-45892605-b172-4cf9-93b9-9167a60b73ea@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T100000
 DTEND;TZID=Europe/Copenhagen:20270103T120000
 SUMMARY:Hexe: Den Magiske Verden
@@ -2118,7 +1136,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b79b0b99-5ff3-4c19-abb2-9f1dc159e0e9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T101000
 DTEND;TZID=Europe/Copenhagen:20270103T121000
 SUMMARY:Katten med Hatten
@@ -2128,7 +1146,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7f1663bc-73c2-4096-8b77-74a981053b88@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T101000
 DTEND;TZID=Europe/Copenhagen:20270103T121000
 SUMMARY:Jagten på julens magi
@@ -2138,7 +1156,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-16cb5f68-66e7-40e8-83d6-c52379ff9130@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T101500
 DTEND;TZID=Europe/Copenhagen:20270103T121500
 SUMMARY:Avengers: Doomsday
@@ -2148,7 +1166,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-da3bcd10-1e2e-4aac-8e3b-40392af8b830@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T101500
 DTEND;TZID=Europe/Copenhagen:20270103T121500
 SUMMARY:Hexe: Den Magiske Verden
@@ -2158,7 +1176,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1e9a914e-0c5a-4403-b2cb-e907ed6ef57f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T101500
 DTEND;TZID=Europe/Copenhagen:20270103T121500
 SUMMARY:Dune: Del 3
@@ -2168,7 +1186,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e8fc5eed-968f-49b3-b2de-27a36f5d00d8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T101500
 DTEND;TZID=Europe/Copenhagen:20270103T121500
 SUMMARY:Faderhuset
@@ -2178,7 +1196,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f4f0d930-cf1c-4804-8eee-177ae6170cdc@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T103000
 DTEND;TZID=Europe/Copenhagen:20270103T123000
 SUMMARY:Dune: Del 3
@@ -2188,7 +1206,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-0827aa21-70a6-460f-92ef-2a68f54b84cb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T103000
 DTEND;TZID=Europe/Copenhagen:20270103T123000
 SUMMARY:Wild Horse Nine
@@ -2198,7 +1216,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-187ba070-72fb-4c71-a88d-6b7efb19510d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T110000
 DTEND;TZID=Europe/Copenhagen:20270103T130000
 SUMMARY:Jumanji: Open World
@@ -2208,7 +1226,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d461dc9c-4f9d-46ec-bdff-0688c8d6b1be@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T110000
 DTEND;TZID=Europe/Copenhagen:20270103T130000
 SUMMARY:Avengers: Doomsday
@@ -2218,7 +1236,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2fc059cb-ca72-4d33-bb34-721e25eb3e1f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T113000
 DTEND;TZID=Europe/Copenhagen:20270103T133000
 SUMMARY:Dune: Del 3
@@ -2228,7 +1246,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-59461683-afe5-4fb0-a380-ddb9a2e5d16d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T120000
 DTEND;TZID=Europe/Copenhagen:20270103T140000
 SUMMARY:Angry Birds 3 Filmen
@@ -2238,7 +1256,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-42a72759-b0d4-4471-9c93-e258bbab9e43@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T121000
 DTEND;TZID=Europe/Copenhagen:20270103T141000
 SUMMARY:Katten med Hatten
@@ -2248,7 +1266,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-cbc43f8e-b273-490b-a553-4499e64e3270@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T122500
 DTEND;TZID=Europe/Copenhagen:20270103T142500
 SUMMARY:You Can See Everything
@@ -2258,7 +1276,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-46d47a64-902b-46c1-8142-63577b7750da@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T123000
 DTEND;TZID=Europe/Copenhagen:20270103T143000
 SUMMARY:Avengers: Doomsday
@@ -2268,7 +1286,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2885717c-18f0-440e-a240-94e10a5b06b0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T124500
 DTEND;TZID=Europe/Copenhagen:20270103T144500
 SUMMARY:Hexe: Den Magiske Verden
@@ -2278,7 +1296,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1aa18141-40e9-4b0d-93f2-4f688b9b6255@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T124500
 DTEND;TZID=Europe/Copenhagen:20270103T144500
 SUMMARY:Katten med Hatten
@@ -2288,7 +1306,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f4abe352-968e-40cf-a803-90582d9bc490@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T130000
 DTEND;TZID=Europe/Copenhagen:20270103T150000
 SUMMARY:Jumanji: Open World
@@ -2298,7 +1316,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-efd2f8c9-405e-4d94-bcd7-91b5bab2f38b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T133000
 DTEND;TZID=Europe/Copenhagen:20270103T153000
 SUMMARY:Avengers: Doomsday
@@ -2308,7 +1326,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-0a9b4a8c-b6b7-4bbd-a5f5-6429287a2913@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T133000
 DTEND;TZID=Europe/Copenhagen:20270103T153000
 SUMMARY:Dune: Del 3
@@ -2318,7 +1336,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ccf4ca51-81a2-4fab-aaec-1a98048abb00@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T133000
 DTEND;TZID=Europe/Copenhagen:20270103T153000
 SUMMARY:Hexe: Den Magiske Verden
@@ -2328,7 +1346,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0df549e7-8467-476a-8c8d-668e51cfd275@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T134500
 DTEND;TZID=Europe/Copenhagen:20270103T154500
 SUMMARY:Dune: Del 3
@@ -2338,7 +1356,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-214f693c-01ae-4d10-bb9f-808ce717c621@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T134500
 DTEND;TZID=Europe/Copenhagen:20270103T154500
 SUMMARY:Jumanji: Open World
@@ -2348,7 +1366,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879679@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T140000
 DTEND;TZID=Europe/Copenhagen:20270103T154000
 SUMMARY:Søndagsfilm
@@ -2358,7 +1376,7 @@ URL:https://dokk1.dk/det-sker/soendagsfilm-15
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-76fc15e5-8556-4390-b53c-5b9f02e77c73@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T141000
 DTEND;TZID=Europe/Copenhagen:20270103T161000
 SUMMARY:Katten med Hatten
@@ -2368,7 +1386,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e3c53725-a098-4118-b52a-5ceb2c3450c9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T141500
 DTEND;TZID=Europe/Copenhagen:20270103T161500
 SUMMARY:Avengers: Doomsday
@@ -2378,7 +1396,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-386ea61a-90d6-4141-9e89-9cd0b70f565c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T143000
 DTEND;TZID=Europe/Copenhagen:20270103T163000
 SUMMARY:Angry Birds 3 Filmen
@@ -2388,7 +1406,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d5b43ac1-4032-4af1-8d23-d7643b6790e0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T144500
 DTEND;TZID=Europe/Copenhagen:20270103T164500
 SUMMARY:Dune: Del 3
@@ -2398,7 +1416,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-468572f4-f0e8-47d7-8621-80862ebdce26@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T151000
 DTEND;TZID=Europe/Copenhagen:20270103T171000
 SUMMARY:Jumanji: Open World
@@ -2408,7 +1426,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-c2a79dc5-149d-4335-9025-19af02dc68cd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T151500
 DTEND;TZID=Europe/Copenhagen:20270103T171500
 SUMMARY:Wild Horse Nine
@@ -2418,7 +1436,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6a001bd6-0361-41f1-8a5e-2c3cf093bb55@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T154500
 DTEND;TZID=Europe/Copenhagen:20270103T174500
 SUMMARY:Jumanji: Open World
@@ -2428,7 +1446,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-40849e18-7c8a-4e19-aa93-96913b6a941b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T154500
 DTEND;TZID=Europe/Copenhagen:20270103T174500
 SUMMARY:Avengers: Doomsday
@@ -2438,7 +1456,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-b8c3b879-6869-4c54-bcf3-41d3dd9841d7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T160000
 DTEND;TZID=Europe/Copenhagen:20270103T180000
 SUMMARY:Faderhuset
@@ -2448,7 +1466,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e26ae1c6-6bb4-47cb-b89c-8623412dc828@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T161500
 DTEND;TZID=Europe/Copenhagen:20270103T181500
 SUMMARY:Avengers: Doomsday
@@ -2458,7 +1476,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1661e258-849a-419e-8a02-24be99fa0447@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T163000
 DTEND;TZID=Europe/Copenhagen:20270103T183000
 SUMMARY:Avengers: Doomsday
@@ -2468,7 +1486,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-71f896de-bed1-40d7-adcb-e9910eada026@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T163000
 DTEND;TZID=Europe/Copenhagen:20270103T183000
 SUMMARY:Hexe: Den Magiske Verden
@@ -2478,7 +1496,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-53de78c5-091a-462d-8b73-b0b05d555fb8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T164000
 DTEND;TZID=Europe/Copenhagen:20270103T184000
 SUMMARY:You Can See Everything
@@ -2488,7 +1506,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-64d6951c-2799-4bae-a3ed-1203f450fd83@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T164500
 DTEND;TZID=Europe/Copenhagen:20270103T184500
 SUMMARY:Avengers: Doomsday
@@ -2498,7 +1516,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1e99c56e-bfe5-4723-b258-b7b2c68471b5@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T164500
 DTEND;TZID=Europe/Copenhagen:20270103T184500
 SUMMARY:Dune: Del 3
@@ -2508,7 +1526,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-83019d5b-06b8-4d4e-aa61-6c6766f40f38@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T170000
 DTEND;TZID=Europe/Copenhagen:20270103T190000
 SUMMARY:Dune: Del 3
@@ -2518,7 +1536,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-039d2b4a-6f55-4fe2-9461-f57932e05e41@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T173000
 DTEND;TZID=Europe/Copenhagen:20270103T193000
 SUMMARY:Avengers: Doomsday
@@ -2528,7 +1546,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d664d2fe-3a4a-4647-96dc-4d17f970c963@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T180000
 DTEND;TZID=Europe/Copenhagen:20270103T200000
 SUMMARY:Dune: Del 3
@@ -2538,7 +1556,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-7c5bb027-543f-4727-9b5f-c3a7c6f1d662@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T180000
 DTEND;TZID=Europe/Copenhagen:20270103T200000
 SUMMARY:Wild Horse Nine
@@ -2548,7 +1566,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5d8a2347-d646-48cd-8146-081002e3ae71@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T181000
 DTEND;TZID=Europe/Copenhagen:20270103T201000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -2558,7 +1576,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-bfc76664-2912-4195-866d-451959798fbc@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T181500
 DTEND;TZID=Europe/Copenhagen:20270103T201500
 SUMMARY:Et Særligt Talent
@@ -2568,7 +1586,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7ed543d7-7c8d-49a8-9de1-6d637657b729@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T183000
 DTEND;TZID=Europe/Copenhagen:20270103T203000
 SUMMARY:Jumanji: Open World
@@ -2578,7 +1596,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3c7e83a8-55af-4f2d-97fd-29f1394536e6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T185500
 DTEND;TZID=Europe/Copenhagen:20270103T205500
 SUMMARY:Wild Horse Nine
@@ -2588,7 +1606,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1c4625e5-ed81-4e89-9b79-17b4bd51532f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T190000
 DTEND;TZID=Europe/Copenhagen:20270103T210000
 SUMMARY:Avengers: Doomsday
@@ -2598,7 +1616,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-bbb1c3cc-2561-4695-8788-7b5d78dd1f74@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T193000
 DTEND;TZID=Europe/Copenhagen:20270103T213000
 SUMMARY:Avengers: Doomsday
@@ -2608,7 +1626,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7fc4b30a-d704-4bef-a108-fe4c8898a1f7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T200000
 DTEND;TZID=Europe/Copenhagen:20270103T220000
 SUMMARY:Jumanji: Open World
@@ -2618,7 +1636,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-9f36ee78-faf3-4b19-90df-add810b35c6f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T200000
 DTEND;TZID=Europe/Copenhagen:20270103T220000
 SUMMARY:Avengers: Doomsday
@@ -2628,7 +1646,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-78ddafb4-298c-46d3-894d-38e3e1804832@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T200000
 DTEND;TZID=Europe/Copenhagen:20270103T220000
 SUMMARY:Dune: Del 3
@@ -2638,7 +1656,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bd4c0b4b-8293-4cb7-a0af-cecaf3eaa6c0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T201500
 DTEND;TZID=Europe/Copenhagen:20270103T221500
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -2648,7 +1666,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-75683278-5810-4ece-963c-cdc341c93fde@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T201500
 DTEND;TZID=Europe/Copenhagen:20270103T221500
 SUMMARY:Focker In-Law
@@ -2658,7 +1676,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-55c970ae-84ae-4b30-9701-2f9ccfb9e63f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T204000
 DTEND;TZID=Europe/Copenhagen:20270103T224000
 SUMMARY:Cute
@@ -2668,7 +1686,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1fbb5f8d-03f3-4f4b-9d3e-2e122ad372e2@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T204500
 DTEND;TZID=Europe/Copenhagen:20270103T224500
 SUMMARY:Avengers: Doomsday
@@ -2678,7 +1696,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-44ce678e-2a22-4a35-a89b-1a9571696b88@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T204500
 DTEND;TZID=Europe/Copenhagen:20270103T224500
 SUMMARY:Et Særligt Talent
@@ -2688,7 +1706,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a87ab78e-2d94-4b83-9933-2a6e04a4119c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T211500
 DTEND;TZID=Europe/Copenhagen:20270103T231500
 SUMMARY:Dune: Del 3
@@ -2698,7 +1716,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bcd0771b-9a2f-4956-8d08-a8ed1e680ddf@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T211500
 DTEND;TZID=Europe/Copenhagen:20270103T231500
 SUMMARY:Jumanji: Open World
@@ -2708,7 +1726,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0b5b4bc8-c5a2-4fc2-86a2-e1bc48803ac8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T213000
 DTEND;TZID=Europe/Copenhagen:20270103T233000
 SUMMARY:Avengers: Doomsday
@@ -2718,7 +1736,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-afa7f24c-350c-468f-8f2a-28ae5a674bf9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270103T213000
 DTEND;TZID=Europe/Copenhagen:20270103T233000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -2728,7 +1746,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d6274755-8fdf-40cd-868b-59861fe0e888@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T113000
 DTEND;TZID=Europe/Copenhagen:20270104T133000
 SUMMARY:Dune: Del 3
@@ -2738,7 +1756,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-15368eb5-d8b2-436b-8a01-c73dce7b64fe@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T113000
 DTEND;TZID=Europe/Copenhagen:20270104T133000
 SUMMARY:Angry Birds 3 Filmen
@@ -2748,7 +1766,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d271a95f-8ccd-4aee-8bce-fc318c7aa104@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T113000
 DTEND;TZID=Europe/Copenhagen:20270104T133000
 SUMMARY:Katten med Hatten
@@ -2758,7 +1776,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-78c5c1da-f517-438f-bb79-501e18086d09@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T113000
 DTEND;TZID=Europe/Copenhagen:20270104T133000
 SUMMARY:Wild Horse Nine
@@ -2768,7 +1786,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e095fb26-d0bb-4ae2-a230-8ffb21f0c385@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T113000
 DTEND;TZID=Europe/Copenhagen:20270104T133000
 SUMMARY:Hexe: Den Magiske Verden
@@ -2778,7 +1796,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c2449e8b-2fce-43f4-b38a-394eef2cfc1f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T114500
 DTEND;TZID=Europe/Copenhagen:20270104T134500
 SUMMARY:Jumanji: Open World
@@ -2788,7 +1806,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-23f31346-e550-43c0-b8b7-c1e8b67a7107@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T114500
 DTEND;TZID=Europe/Copenhagen:20270104T134500
 SUMMARY:Hexe: Den Magiske Verden
@@ -2798,7 +1816,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7a9d5b49-b239-4bd4-a28e-baf203ba42b8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T120000
 DTEND;TZID=Europe/Copenhagen:20270104T140000
 SUMMARY:Dune: Del 3
@@ -2808,7 +1826,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-acef839e-2326-484f-ade8-97618a3aa370@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T120000
 DTEND;TZID=Europe/Copenhagen:20270104T140000
 SUMMARY:Leg med Alfons Åberg
@@ -2818,7 +1836,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-18c0db43-aa75-4b41-a53d-cde28c60b3c4@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T120000
 DTEND;TZID=Europe/Copenhagen:20270104T140000
 SUMMARY:Et Særligt Talent
@@ -2828,7 +1846,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a1558bd2-c3e3-4bdf-8133-8face948c61c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T121500
 DTEND;TZID=Europe/Copenhagen:20270104T141500
 SUMMARY:Avengers: Doomsday
@@ -2838,7 +1856,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-57cd6577-754f-401a-b9d2-9d5a512e97ff@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T121500
 DTEND;TZID=Europe/Copenhagen:20270104T141500
 SUMMARY:Fornuft og følelse
@@ -2848,7 +1866,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c591ab23-b725-496a-8ec4-80fa0f9a9bcd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T124500
 DTEND;TZID=Europe/Copenhagen:20270104T144500
 SUMMARY:Jumanji: Open World
@@ -2858,7 +1876,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-835cc72f-e05c-4816-9c41-e5c147da0e8a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T124500
 DTEND;TZID=Europe/Copenhagen:20270104T144500
 SUMMARY:Dune: Del 3
@@ -2868,7 +1886,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-597b6583-8d45-4a35-88e0-c39e2486c1dd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T134500
 DTEND;TZID=Europe/Copenhagen:20270104T154500
 SUMMARY:Avengers: Doomsday
@@ -2878,7 +1896,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-37cb2415-0146-4fe4-b304-4cc70fd88f93@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T134500
 DTEND;TZID=Europe/Copenhagen:20270104T154500
 SUMMARY:Angry Birds 3 Filmen
@@ -2888,7 +1906,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7cc5cfd1-8e2d-4af6-a68b-4d90d8659285@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T135000
 DTEND;TZID=Europe/Copenhagen:20270104T155000
 SUMMARY:Jumanji: Open World
@@ -2898,7 +1916,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-13d9e2d1-aa16-42fa-a99f-634a62155175@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T140000
 DTEND;TZID=Europe/Copenhagen:20270104T160000
 SUMMARY:Faderhuset
@@ -2908,7 +1926,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-224f1d9b-db5e-4167-99eb-01b5b7844bef@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T141500
 DTEND;TZID=Europe/Copenhagen:20270104T161500
 SUMMARY:Hexe: Den Magiske Verden
@@ -2918,7 +1936,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ab3677d6-2d9f-4709-aed6-c26023ed0d8d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T141500
 DTEND;TZID=Europe/Copenhagen:20270104T161500
 SUMMARY:Avengers: Doomsday
@@ -2928,7 +1946,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-19d10701-a395-425d-9c1d-7750a3ba0be5@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T143000
 DTEND;TZID=Europe/Copenhagen:20270104T163000
 SUMMARY:Jumanji: Open World
@@ -2938,7 +1956,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d17f4cf0-d229-484b-8f79-d0062fff37bd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T143000
 DTEND;TZID=Europe/Copenhagen:20270104T163000
 SUMMARY:You Can See Everything
@@ -2948,7 +1966,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-31a7567e-e9d4-4a17-87df-747f82e68719@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T144500
 DTEND;TZID=Europe/Copenhagen:20270104T164500
 SUMMARY:Dune: Del 3
@@ -2958,7 +1976,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-5d3655cf-5178-4bc6-98f4-9ad9f379e2d3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T151500
 DTEND;TZID=Europe/Copenhagen:20270104T171500
 SUMMARY:Wild Horse Nine
@@ -2968,7 +1986,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-32e9f42c-8835-4ace-a6c2-cfde88abdc28@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T153000
 DTEND;TZID=Europe/Copenhagen:20270104T173000
 SUMMARY:Jumanji: Open World
@@ -2978,7 +1996,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-cd61088e-5c46-49ac-9d75-29313467c90a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T154500
 DTEND;TZID=Europe/Copenhagen:20270104T174500
 SUMMARY:Avengers: Doomsday
@@ -2988,7 +2006,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ce12f2c7-d0d7-41c6-85b8-ce53229f9a21@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T154500
 DTEND;TZID=Europe/Copenhagen:20270104T174500
 SUMMARY:Angry Birds 3 Filmen
@@ -2998,7 +2016,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ff344c87-b7f5-488d-999e-eb664e8c2c81@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T160000
 DTEND;TZID=Europe/Copenhagen:20270104T180000
 SUMMARY:Dune: Del 3
@@ -3008,7 +2026,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a7133676-d527-4b4c-ae12-2b24e6e8253d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T163000
 DTEND;TZID=Europe/Copenhagen:20270104T183000
 SUMMARY:Katten med Hatten
@@ -3018,7 +2036,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-82c4e327-01f1-4999-bdef-ede5b54dfb69@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T163000
 DTEND;TZID=Europe/Copenhagen:20270104T183000
 SUMMARY:Faderhuset
@@ -3028,7 +2046,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0ad2a886-cb0d-492f-b1ac-60152034f09f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T165000
 DTEND;TZID=Europe/Copenhagen:20270104T185000
 SUMMARY:You Can See Everything
@@ -3038,7 +2056,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b93d03e5-aff8-4379-a85a-cee1357fb7e8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T171500
 DTEND;TZID=Europe/Copenhagen:20270104T191500
 SUMMARY:Jumanji: Open World
@@ -3048,7 +2066,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2ee49307-6083-4ccd-859a-39d0ee97f716@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T171500
 DTEND;TZID=Europe/Copenhagen:20270104T191500
 SUMMARY:Avengers: Doomsday
@@ -3058,7 +2076,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-7e0771a2-0465-47f4-a777-37153353e407@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T173000
 DTEND;TZID=Europe/Copenhagen:20270104T193000
 SUMMARY:Avengers: Doomsday
@@ -3068,7 +2086,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ece919c2-dac0-46a7-80cf-8da99fe5a5cf@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T180000
 DTEND;TZID=Europe/Copenhagen:20270104T200000
 SUMMARY:Dune: Del 3
@@ -3078,7 +2096,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-704fbd7f-6f87-47d9-9d46-ef3b999d38f2@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T180000
 DTEND;TZID=Europe/Copenhagen:20270104T200000
 SUMMARY:Wild Horse Nine
@@ -3088,7 +2106,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-9e3ccd87-1a76-4026-8890-62b1eea535a4@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T181500
 DTEND;TZID=Europe/Copenhagen:20270104T201500
 SUMMARY:Dune: Del 3
@@ -3098,7 +2116,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-08f60b13-24cf-49f0-bce8-fc497de9815f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T181500
 DTEND;TZID=Europe/Copenhagen:20270104T201500
 SUMMARY:Jumanji: Open World
@@ -3108,7 +2126,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1453d6eb-3df3-45ad-9901-e09c70e061aa@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T181500
 DTEND;TZID=Europe/Copenhagen:20270104T201500
 SUMMARY:Et Særligt Talent
@@ -3118,7 +2136,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-83797dde-33d8-4aa9-a592-b37d3f2ae777@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T185000
 DTEND;TZID=Europe/Copenhagen:20270104T205000
 SUMMARY:Wild Horse Nine
@@ -3128,7 +2146,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-b320d387-e3c6-412e-8e15-4c7c36a57ff2@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T185000
 DTEND;TZID=Europe/Copenhagen:20270104T205000
 SUMMARY:You Can See Everything
@@ -3138,7 +2156,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c33a928f-8583-4f45-99a3-6f3e88c52675@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T190000
 DTEND;TZID=Europe/Copenhagen:20270104T210000
 SUMMARY:Avengers: Doomsday
@@ -3148,7 +2166,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6cc14812-460b-4374-aaec-17539ef3e992@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T191500
 DTEND;TZID=Europe/Copenhagen:20270104T211500
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -3158,7 +2176,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-091d4dc1-952f-4467-acdb-538e88779840@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T191500
 DTEND;TZID=Europe/Copenhagen:20270104T211500
 SUMMARY:Dune: Del 3
@@ -3168,7 +2186,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d3c4da5e-0261-486d-81a7-7f7670bfd8a0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T200000
 DTEND;TZID=Europe/Copenhagen:20270104T220000
 SUMMARY:Avengers: Doomsday
@@ -3178,7 +2196,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f02fd538-bdf3-48b9-98f4-8ac47cbdd179@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T203000
 DTEND;TZID=Europe/Copenhagen:20270104T223000
 SUMMARY:Dune: Del 3
@@ -3188,7 +2206,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-11cf883e-9ba0-464e-a947-cbb0ace44465@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T204000
 DTEND;TZID=Europe/Copenhagen:20270104T224000
 SUMMARY:Cute
@@ -3198,7 +2216,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3a70b470-fe0e-413c-a749-87d191c1165e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T204500
 DTEND;TZID=Europe/Copenhagen:20270104T224500
 SUMMARY:Avengers: Doomsday
@@ -3208,7 +2226,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-1016358d-bec6-4847-addc-b6a4f7a1cf26@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T204500
 DTEND;TZID=Europe/Copenhagen:20270104T224500
 SUMMARY:Et Særligt Talent
@@ -3218,7 +2236,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-13c8b146-8188-4088-8fcf-f710eece488e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T210000
 DTEND;TZID=Europe/Copenhagen:20270104T230000
 SUMMARY:Jumanji: Open World
@@ -3228,7 +2246,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d060de59-1e80-40f3-81e1-a75b01ee913b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T211500
 DTEND;TZID=Europe/Copenhagen:20270104T231500
 SUMMARY:Dune: Del 3
@@ -3238,7 +2256,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f25deeb6-8ea8-4031-beb0-e4325931b8c9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T213000
 DTEND;TZID=Europe/Copenhagen:20270104T233000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -3248,7 +2266,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d0419a11-d1cf-4bdb-9d8f-65c2886b296d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270104T213000
 DTEND;TZID=Europe/Copenhagen:20270104T233000
 SUMMARY:Focker In-Law
@@ -3258,7 +2276,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7ee34381-efc0-4b76-9b80-f86ba272a3cd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T113000
 DTEND;TZID=Europe/Copenhagen:20270105T133000
 SUMMARY:Dune: Del 3
@@ -3268,7 +2286,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-83be6911-60b7-498a-a219-f45a6e573bd7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T113000
 DTEND;TZID=Europe/Copenhagen:20270105T133000
 SUMMARY:Katten med Hatten
@@ -3278,7 +2296,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f3cf913a-8efa-49e3-a0f6-43c235f94054@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T113000
 DTEND;TZID=Europe/Copenhagen:20270105T133000
 SUMMARY:Wild Horse Nine
@@ -3288,7 +2306,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-09c8c09f-4834-49bb-8094-65679bbcd726@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T114500
 DTEND;TZID=Europe/Copenhagen:20270105T134500
 SUMMARY:Jumanji: Open World
@@ -3298,7 +2316,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ba481e69-f4f6-4f1d-a294-9ce33eb19983@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T114500
 DTEND;TZID=Europe/Copenhagen:20270105T134500
 SUMMARY:Hexe: Den Magiske Verden
@@ -3308,7 +2326,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d2c2c72d-37c0-4bbb-b8c1-fc679b386668@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T120000
 DTEND;TZID=Europe/Copenhagen:20270105T140000
 SUMMARY:Leg med Alfons Åberg
@@ -3318,7 +2336,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-a04b9322-cb5c-47bd-a835-c8697f6d3cf6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T120000
 DTEND;TZID=Europe/Copenhagen:20270105T140000
 SUMMARY:Hexe: Den Magiske Verden
@@ -3328,7 +2346,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-73116d57-b9b3-4a6b-a636-798367f82e8f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T121500
 DTEND;TZID=Europe/Copenhagen:20270105T141500
 SUMMARY:Dune: Del 3
@@ -3338,7 +2356,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3de8faab-3307-4376-bd1a-56a603a485cb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T121500
 DTEND;TZID=Europe/Copenhagen:20270105T141500
 SUMMARY:Jumanji: Open World
@@ -3348,7 +2366,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5d5bb67d-5889-4aff-a98f-015461ad0bd3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T123000
 DTEND;TZID=Europe/Copenhagen:20270105T143000
 SUMMARY:Angry Birds 3 Filmen
@@ -3358,7 +2376,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-5f46d4d6-1cea-4d04-9e80-eb175ae03174@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T123000
 DTEND;TZID=Europe/Copenhagen:20270105T143000
 SUMMARY:Faderhuset
@@ -3368,7 +2386,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-bbb11b5a-248e-4fca-8ec3-efc6a63c67a0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T124500
 DTEND;TZID=Europe/Copenhagen:20270105T144500
 SUMMARY:Dune: Del 3
@@ -3378,7 +2396,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3574a73e-91c4-4d20-8afa-ffffff15e5bb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T130000
 DTEND;TZID=Europe/Copenhagen:20270105T150000
 SUMMARY:Focker In-Law
@@ -3388,7 +2406,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3cb986da-ede5-4a9d-b433-57e078e90170@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T134500
 DTEND;TZID=Europe/Copenhagen:20270105T154500
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -3398,7 +2416,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7113d379-4b31-4988-a127-efb4a1feb16d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T135000
 DTEND;TZID=Europe/Copenhagen:20270105T155000
 SUMMARY:Katten med Hatten
@@ -3408,7 +2426,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f971fc69-234a-407a-a128-659418bc3a78@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T140000
 DTEND;TZID=Europe/Copenhagen:20270105T160000
 SUMMARY:You Can See Everything
@@ -3418,7 +2436,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-12676994-e880-4f3b-a476-be285ffe8897@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T141500
 DTEND;TZID=Europe/Copenhagen:20270105T161500
 SUMMARY:Hexe: Den Magiske Verden
@@ -3428,7 +2446,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-97836d8d-f353-4e65-8ade-76cd11078729@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T141500
 DTEND;TZID=Europe/Copenhagen:20270105T161500
 SUMMARY:Avengers: Doomsday
@@ -3438,7 +2456,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1aa6efe6-40d6-403d-848e-36a9849b02f6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T143000
 DTEND;TZID=Europe/Copenhagen:20270105T163000
 SUMMARY:Jumanji: Open World
@@ -3448,7 +2466,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-fba7d29b-0518-4fd7-9ca7-c3243fa675a3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T143000
 DTEND;TZID=Europe/Copenhagen:20270105T163000
 SUMMARY:Faderhuset
@@ -3458,7 +2476,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bc37b1c8-c340-411c-a5e4-13f168241f37@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T144500
 DTEND;TZID=Europe/Copenhagen:20270105T164500
 SUMMARY:Dune: Del 3
@@ -3468,7 +2486,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-292450f5-cd2a-415b-aa60-89d640e4cfc6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T144500
 DTEND;TZID=Europe/Copenhagen:20270105T164500
 SUMMARY:Angry Birds 3 Filmen
@@ -3478,7 +2496,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-176f044b-d404-4472-9761-5ae09f83df6b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T150000
 DTEND;TZID=Europe/Copenhagen:20270105T170000
 SUMMARY:Dune: Del 3
@@ -3488,7 +2506,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f21597e1-f505-4ba1-896d-f43f53dbece8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T150000
 DTEND;TZID=Europe/Copenhagen:20270105T170000
 SUMMARY:Wild Horse Nine
@@ -3498,7 +2516,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6875e93d-66f7-4303-b19d-db119767c43d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T153000
 DTEND;TZID=Europe/Copenhagen:20270105T173000
 SUMMARY:Jumanji: Open World
@@ -3508,7 +2526,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b219a8c5-b12e-44f0-a7a9-cd0e7be83b29@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T154500
 DTEND;TZID=Europe/Copenhagen:20270105T174500
 SUMMARY:Avengers: Doomsday
@@ -3518,7 +2536,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d49dadf7-be4c-4c94-9c8c-29c9ad435b91@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T160000
 DTEND;TZID=Europe/Copenhagen:20270105T180000
 SUMMARY:Dune: Del 3
@@ -3528,7 +2546,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-4a918108-7b96-4c06-9c38-f5671ac472be@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T164500
 DTEND;TZID=Europe/Copenhagen:20270105T184500
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -3538,7 +2556,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3c1f2d3c-1b60-45bc-b416-146dde8cfcdd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T170000
 DTEND;TZID=Europe/Copenhagen:20270105T190000
 SUMMARY:Angry Birds 3 Filmen
@@ -3548,7 +2566,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e6d931e3-f4ed-4dce-8079-bdfb9aee6f1a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T170000
 DTEND;TZID=Europe/Copenhagen:20270105T190000
 SUMMARY:Cute
@@ -3558,7 +2576,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-54877e90-3517-42b8-a818-f2952cf0d17e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T171500
 DTEND;TZID=Europe/Copenhagen:20270105T191500
 SUMMARY:Jumanji: Open World
@@ -3568,7 +2586,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-64ddfefd-a96a-4b97-af0c-f20fe5130a8a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T171500
 DTEND;TZID=Europe/Copenhagen:20270105T191500
 SUMMARY:Avengers: Doomsday
@@ -3578,7 +2596,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-6a82f6df-77c0-4381-a4a9-a42789206b46@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T173000
 DTEND;TZID=Europe/Copenhagen:20270105T193000
 SUMMARY:Avengers: Doomsday
@@ -3588,7 +2606,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d8dbee68-d2c7-43aa-9508-db6d2e4af59f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T174500
 DTEND;TZID=Europe/Copenhagen:20270105T194500
 SUMMARY:Wild Horse Nine
@@ -3598,7 +2616,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-76d071eb-8cef-4fee-add2-67ec9fbae7c5@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T180000
 DTEND;TZID=Europe/Copenhagen:20270105T200000
 SUMMARY:Dune: Del 3
@@ -3608,7 +2626,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-7793a770-684d-48f8-b941-48ccd74c4597@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T180000
 DTEND;TZID=Europe/Copenhagen:20270105T200000
 SUMMARY:Et Særligt Talent
@@ -3618,7 +2636,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-9db62dd7-020a-4e9f-963b-6587f224cc36@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T181500
 DTEND;TZID=Europe/Copenhagen:20270105T201500
 SUMMARY:Dune: Del 3
@@ -3628,7 +2646,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-552b2843-31bd-409c-b3af-f0c0b4cc6a99@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T181500
 DTEND;TZID=Europe/Copenhagen:20270105T201500
 SUMMARY:Jumanji: Open World
@@ -3638,7 +2656,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-148304ad-0c21-4228-8db8-2ebffdf50f84@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T190000
 DTEND;TZID=Europe/Copenhagen:20270105T210000
 SUMMARY:Avengers: Doomsday
@@ -3648,7 +2666,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-6126710b-1672-4bef-84e6-c60f7289e629@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T191500
 DTEND;TZID=Europe/Copenhagen:20270105T211500
 SUMMARY:Dune: Del 3
@@ -3658,7 +2676,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-eaabcd21-4925-432a-8b4d-8f08ffade258@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T193000
 DTEND;TZID=Europe/Copenhagen:20270105T213000
 SUMMARY:Dune: Del 3
@@ -3668,7 +2686,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-b3df3e05-f093-41be-b4af-ec8d6f7bd151@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T193000
 DTEND;TZID=Europe/Copenhagen:20270105T213000
 SUMMARY:You Can See Everything
@@ -3678,7 +2696,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a3d4d05f-99fa-4787-bc66-73cd6d767437@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T194500
 DTEND;TZID=Europe/Copenhagen:20270105T214500
 SUMMARY:Wild Horse Nine
@@ -3688,7 +2706,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f09a2b2d-15e9-439b-a2f1-5789f30ee3b8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T200000
 DTEND;TZID=Europe/Copenhagen:20270105T220000
 SUMMARY:Avengers: Doomsday
@@ -3698,7 +2716,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-493ffc7f-2f94-4048-8ff2-e69d27fbdc83@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T201500
 DTEND;TZID=Europe/Copenhagen:20270105T221500
 SUMMARY:You Can See Everything
@@ -3708,7 +2726,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e6068173-7ee3-4962-b10d-1addad8105bc@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T203000
 DTEND;TZID=Europe/Copenhagen:20270105T223000
 SUMMARY:Wild Horse Nine
@@ -3718,7 +2736,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-533d7d82-7667-431b-a11f-166fdff28e09@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T203000
 DTEND;TZID=Europe/Copenhagen:20270105T223000
 SUMMARY:Et Særligt Talent
@@ -3728,7 +2746,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c9a7402f-85d2-4604-8edc-45b4946cf490@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T204500
 DTEND;TZID=Europe/Copenhagen:20270105T224500
 SUMMARY:Avengers: Doomsday
@@ -3738,7 +2756,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0bafae72-33ff-49d8-8c34-40659563d0d6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T210000
 DTEND;TZID=Europe/Copenhagen:20270105T230000
 SUMMARY:Jumanji: Open World
@@ -3748,7 +2766,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-955eb80e-186c-4dea-97f2-3b9386347240@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T211500
 DTEND;TZID=Europe/Copenhagen:20270105T231500
 SUMMARY:Dune: Del 3
@@ -3758,7 +2776,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-76e9c5f7-43fd-4375-98f5-d8c2329dc0fa@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270105T213000
 DTEND;TZID=Europe/Copenhagen:20270105T233000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -3768,7 +2786,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-657f5ceb-3aab-481d-8ed6-d274f202f4ec@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T113000
 DTEND;TZID=Europe/Copenhagen:20270106T133000
 SUMMARY:Dune: Del 3
@@ -3778,7 +2796,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-45c0648e-376f-4594-907a-cb3135bc3a0a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T113000
 DTEND;TZID=Europe/Copenhagen:20270106T133000
 SUMMARY:Angry Birds 3 Filmen
@@ -3788,7 +2806,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1285463a-d4dd-4a6e-bfeb-6e3d144facd3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T113000
 DTEND;TZID=Europe/Copenhagen:20270106T133000
 SUMMARY:Katten med Hatten
@@ -3798,7 +2816,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-98ed07af-ca30-4089-8e95-7c869cb388dd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T113000
 DTEND;TZID=Europe/Copenhagen:20270106T133000
 SUMMARY:Wild Horse Nine
@@ -3808,7 +2826,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-9df1b570-6171-4e6d-ac0c-d461750b59cd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T113000
 DTEND;TZID=Europe/Copenhagen:20270106T133000
 SUMMARY:Hexe: Den Magiske Verden
@@ -3818,7 +2836,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-290d44c2-167a-4f72-a7ee-4c1ec7566f5f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T114500
 DTEND;TZID=Europe/Copenhagen:20270106T134500
 SUMMARY:Jumanji: Open World
@@ -3828,7 +2846,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c1e76030-cd90-4efd-80c7-e16949d73a1f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T114500
 DTEND;TZID=Europe/Copenhagen:20270106T134500
 SUMMARY:Hexe: Den Magiske Verden
@@ -3838,7 +2856,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c4fa8d98-99b5-47a6-aeeb-2811c154eb1f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T120000
 DTEND;TZID=Europe/Copenhagen:20270106T140000
 SUMMARY:Avengers: Doomsday
@@ -3848,7 +2866,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-dcbf3973-c837-4faa-a764-b91418d0af1e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T120000
 DTEND;TZID=Europe/Copenhagen:20270106T140000
 SUMMARY:Leg med Alfons Åberg
@@ -3858,7 +2876,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-fe9f702e-0747-4b0f-9d10-e6311fb32d15@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T120000
 DTEND;TZID=Europe/Copenhagen:20270106T140000
 SUMMARY:Et Særligt Talent
@@ -3868,7 +2886,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-877bfa23-c7e7-4350-ad0f-641511dea800@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T123000
 DTEND;TZID=Europe/Copenhagen:20270106T143000
 SUMMARY:Dune: Del 3
@@ -3878,7 +2896,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3d0b6719-c323-4e54-8463-068d3902ed5c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T124500
 DTEND;TZID=Europe/Copenhagen:20270106T144500
 SUMMARY:Jumanji: Open World
@@ -3888,7 +2906,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-fd2efba2-374c-4b9c-a811-2b459a8246fb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T124500
 DTEND;TZID=Europe/Copenhagen:20270106T144500
 SUMMARY:Dune: Del 3
@@ -3898,7 +2916,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0c8467e4-ce69-4cf4-a136-473c5fc95895@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T134500
 DTEND;TZID=Europe/Copenhagen:20270106T154500
 SUMMARY:Angry Birds 3 Filmen
@@ -3908,7 +2926,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-589ad32e-df0d-48ab-845b-3493846bbad0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T135000
 DTEND;TZID=Europe/Copenhagen:20270106T155000
 SUMMARY:Jumanji: Open World
@@ -3918,7 +2936,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-e1e049c4-f08c-42b6-ab5f-4638d2ced342@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T140000
 DTEND;TZID=Europe/Copenhagen:20270106T160000
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -3928,7 +2946,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f5016408-f89b-4f23-b265-d46de2ceebbb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T140000
 DTEND;TZID=Europe/Copenhagen:20270106T160000
 SUMMARY:Faderhuset
@@ -3938,7 +2956,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-643088d3-27c7-46bc-aef6-2387bf088f38@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T141500
 DTEND;TZID=Europe/Copenhagen:20270106T161500
 SUMMARY:Hexe: Den Magiske Verden
@@ -3948,7 +2966,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-3003e58e-d605-4118-b269-762d5512f8c7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T141500
 DTEND;TZID=Europe/Copenhagen:20270106T161500
 SUMMARY:Avengers: Doomsday
@@ -3958,7 +2976,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5773f27c-6bba-4c80-b46c-1d268e9bed0e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T143000
 DTEND;TZID=Europe/Copenhagen:20270106T163000
 SUMMARY:Jumanji: Open World
@@ -3968,7 +2986,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-7b888b15-3b35-472c-8072-d4eacb9b0be7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T143000
 DTEND;TZID=Europe/Copenhagen:20270106T163000
 SUMMARY:You Can See Everything
@@ -3978,7 +2996,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-4dbe097f-b75c-427e-8a17-0b2cd4673045@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T144500
 DTEND;TZID=Europe/Copenhagen:20270106T164500
 SUMMARY:Dune: Del 3
@@ -3988,7 +3006,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-af226aaf-eec4-4356-826f-10118b811f8d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T151500
 DTEND;TZID=Europe/Copenhagen:20270106T171500
 SUMMARY:Wild Horse Nine
@@ -3998,7 +3016,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-15b98583-4aee-4a12-8ba2-d60e1d122166@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T152000
 DTEND;TZID=Europe/Copenhagen:20270106T172000
 SUMMARY:Avengers: Doomsday
@@ -4008,7 +3026,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1f05b64c-9ae5-4dc3-9c20-7a36ded02386@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T154500
 DTEND;TZID=Europe/Copenhagen:20270106T174500
 SUMMARY:Jumanji: Open World
@@ -4018,7 +3036,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a82a096b-cf28-4918-b8f4-874200a518d9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T154500
 DTEND;TZID=Europe/Copenhagen:20270106T174500
 SUMMARY:Angry Birds 3 Filmen
@@ -4028,7 +3046,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-75aebbd9-4b8c-4ffd-abf3-e78edabebd48@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T160000
 DTEND;TZID=Europe/Copenhagen:20270106T180000
 SUMMARY:Dune: Del 3
@@ -4038,7 +3056,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5a31a88e-054e-4414-b9f2-6c8e0fd4d084@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T163000
 DTEND;TZID=Europe/Copenhagen:20270106T183000
 SUMMARY:Katten med Hatten
@@ -4048,7 +3066,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-515d9d64-11d6-4118-96bf-57dc1dd0f986@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T163000
 DTEND;TZID=Europe/Copenhagen:20270106T183000
 SUMMARY:Faderhuset
@@ -4058,7 +3076,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0d793190-bfef-48ab-88a4-8cb97f8709df@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T165000
 DTEND;TZID=Europe/Copenhagen:20270106T185000
 SUMMARY:You Can See Everything
@@ -4068,7 +3086,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a10c286a-78c2-423b-b4ef-102be0e3e5c0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T171500
 DTEND;TZID=Europe/Copenhagen:20270106T191500
 SUMMARY:Jumanji: Open World
@@ -4078,7 +3096,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-4e58578e-5822-4ca1-b723-d34c1988b9eb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T171500
 DTEND;TZID=Europe/Copenhagen:20270106T191500
 SUMMARY:Avengers: Doomsday
@@ -4088,7 +3106,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-a1178ab1-eab3-4e90-b4bf-e819e42ef66d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T173000
 DTEND;TZID=Europe/Copenhagen:20270106T193000
 SUMMARY:Avengers: Doomsday
@@ -4098,7 +3116,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bea40f3e-0268-4d97-a9ca-119085eb2789@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T180000
 DTEND;TZID=Europe/Copenhagen:20270106T200000
 SUMMARY:Dune: Del 3
@@ -4108,7 +3126,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f159f1c2-0e6e-43cc-a94c-eba7a8b657fd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T180000
 DTEND;TZID=Europe/Copenhagen:20270106T200000
 SUMMARY:Wild Horse Nine
@@ -4118,7 +3136,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a307d0e4-3d78-459f-b2c9-7f5ca3c3b1a6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T181500
 DTEND;TZID=Europe/Copenhagen:20270106T201500
 SUMMARY:Dune: Del 3
@@ -4128,7 +3146,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-0798e422-fe0b-40e0-9a97-fd4654c71f82@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T181500
 DTEND;TZID=Europe/Copenhagen:20270106T201500
 SUMMARY:Et Særligt Talent
@@ -4138,7 +3156,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1799ca37-167e-4a6f-ada4-f92e6fa5c5ef@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T183000
 DTEND;TZID=Europe/Copenhagen:20270106T203000
 SUMMARY:Jumanji: Open World
@@ -4148,7 +3166,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5c836a0d-066a-42d9-9cee-bd8960708e97@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T184500
 DTEND;TZID=Europe/Copenhagen:20270106T204500
 SUMMARY:Avengers: Doomsday
@@ -4158,7 +3176,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-11bc9e3d-e9e3-4562-8d2a-786c6d6439b0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T185000
 DTEND;TZID=Europe/Copenhagen:20270106T205000
 SUMMARY:Wild Horse Nine
@@ -4168,7 +3186,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-eb5ea93e-cb79-4317-a1d0-daed7af30c46@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T185000
 DTEND;TZID=Europe/Copenhagen:20270106T205000
 SUMMARY:You Can See Everything
@@ -4178,7 +3196,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-8c7b3c7b-e81c-46a1-aa0f-e06aee35808f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T191500
 DTEND;TZID=Europe/Copenhagen:20270106T211500
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -4188,7 +3206,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-445ebabe-5225-4482-be43-1dde81ee2edb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T191500
 DTEND;TZID=Europe/Copenhagen:20270106T211500
 SUMMARY:Dune: Del 3
@@ -4198,7 +3216,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0884dea8-69a4-440e-afe2-e02365681749@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T200000
 DTEND;TZID=Europe/Copenhagen:20270106T220000
 SUMMARY:Avengers: Doomsday
@@ -4208,7 +3226,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-4486b31e-4587-4c39-b3f4-d07c41636e9f@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T203000
 DTEND;TZID=Europe/Copenhagen:20270106T223000
 SUMMARY:Dune: Del 3
@@ -4218,7 +3236,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ade744a6-84d5-461a-9634-dedd12972acf@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T204000
 DTEND;TZID=Europe/Copenhagen:20270106T224000
 SUMMARY:Cute
@@ -4228,7 +3246,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7add7fc0-d64b-498a-89d2-863241e6a6f6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T204500
 DTEND;TZID=Europe/Copenhagen:20270106T224500
 SUMMARY:Avengers: Doomsday
@@ -4238,7 +3256,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-02b0ed07-b524-49d1-8007-701bf6e0c8e0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T204500
 DTEND;TZID=Europe/Copenhagen:20270106T224500
 SUMMARY:Et Særligt Talent
@@ -4248,7 +3266,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b21189f6-103e-4799-8f9b-d614c0362fc8@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T211500
 DTEND;TZID=Europe/Copenhagen:20270106T231500
 SUMMARY:Dune: Del 3
@@ -4258,7 +3276,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3a8db31b-a3f1-48cd-aba3-87b17854f3ab@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T212000
 DTEND;TZID=Europe/Copenhagen:20270106T232000
 SUMMARY:Jumanji: Open World
@@ -4268,7 +3286,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-24b45376-b5e0-4adc-8f80-a5fb209fb565@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T213000
 DTEND;TZID=Europe/Copenhagen:20270106T233000
 SUMMARY:Avengers: Doomsday
@@ -4278,7 +3296,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-4f0b8b32-498d-4a7c-a70f-d7589abb10b3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270106T213000
 DTEND;TZID=Europe/Copenhagen:20270106T233000
 SUMMARY:Focker In-Law
@@ -4288,7 +3306,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3cd68da5-9b8b-4e07-9db8-b20460ff1708@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T123000
 DTEND;TZID=Europe/Copenhagen:20270107T143000
 SUMMARY:Dune: Del 3
@@ -4298,7 +3316,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-ae8b040b-5670-4873-af5e-dd5d7e8dd288@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T140000
 DTEND;TZID=Europe/Copenhagen:20270107T160000
 SUMMARY:Hvad stiller vi op med far?
@@ -4308,7 +3326,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-65a7c7b5-04d7-44be-ae7b-2e7f277d5d76@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T143000
 DTEND;TZID=Europe/Copenhagen:20270107T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -4318,7 +3336,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b303cba1-3354-4b87-9523-5bc82eda183a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T160000
 DTEND;TZID=Europe/Copenhagen:20270107T180000
 SUMMARY:Dune: Del 3
@@ -4328,7 +3346,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-be285d06-86dd-4cb0-aa22-d8ec25e659e1@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T161500
 DTEND;TZID=Europe/Copenhagen:20270107T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -4338,7 +3356,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-95b21420-35d6-43d4-a252-4c551ac718a5@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T164500
 DTEND;TZID=Europe/Copenhagen:20270107T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -4348,7 +3366,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-2b4dc5f1-4b39-4113-840c-b29b5d5add16@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T183000
 DTEND;TZID=Europe/Copenhagen:20270107T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -4358,7 +3376,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-15b9ab13-b147-4435-a921-1d8ce360beb0@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T190000
 DTEND;TZID=Europe/Copenhagen:20270107T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -4368,7 +3386,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d9e25a1f-17c5-4f86-a86d-38f52b9b8c95@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T193000
 DTEND;TZID=Europe/Copenhagen:20270107T213000
 SUMMARY:Dune: Del 3
@@ -4378,7 +3396,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ad867f96-4838-4b86-9a9c-4f1426af9904@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T201000
 DTEND;TZID=Europe/Copenhagen:20270107T221000
 SUMMARY:Hvad stiller vi op med far?
@@ -4388,7 +3406,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d6bf412d-9fdd-4c05-859f-c97cc7b09b62@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270107T204500
 DTEND;TZID=Europe/Copenhagen:20270107T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -4398,7 +3416,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-36fbd7f4-82b5-4258-b627-91a042f3d0b9@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T120000
 DTEND;TZID=Europe/Copenhagen:20270108T140000
 SUMMARY:Avengers: Doomsday
@@ -4408,7 +3426,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-2cdddc77-52a4-4e19-8ed7-d67a6d328e23@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T120000
 DTEND;TZID=Europe/Copenhagen:20270108T140000
 SUMMARY:Dune: Del 3
@@ -4418,7 +3436,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-487e4695-d795-4f2f-88d5-45cb96469c0b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T120000
 DTEND;TZID=Europe/Copenhagen:20270108T140000
 SUMMARY:Et Særligt Talent
@@ -4428,7 +3446,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-4caa96b4-e644-4046-ac4f-1871e9f70512@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T123000
 DTEND;TZID=Europe/Copenhagen:20270108T143000
 SUMMARY:Dune: Del 3
@@ -4438,7 +3456,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c21324d6-7cf3-447f-8cb0-dc8584fd538b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T143000
 DTEND;TZID=Europe/Copenhagen:20270108T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -4448,7 +3466,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-887041b7-7a10-4d04-bcdc-1211f199ea83@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T160000
 DTEND;TZID=Europe/Copenhagen:20270108T180000
 SUMMARY:Dune: Del 3
@@ -4458,7 +3476,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-c575c957-24e1-4f23-bfff-7f772a8d92e7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T161500
 DTEND;TZID=Europe/Copenhagen:20270108T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -4468,7 +3486,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-833037c6-ca78-4873-b79a-f477dcac9d6d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T164500
 DTEND;TZID=Europe/Copenhagen:20270108T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -4478,7 +3496,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f229e385-575b-45f7-942f-5d6b6a0dfb7d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T183000
 DTEND;TZID=Europe/Copenhagen:20270108T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -4488,7 +3506,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-144f95c7-511b-4a25-a761-b5e868348e4c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T190000
 DTEND;TZID=Europe/Copenhagen:20270108T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -4498,7 +3516,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bcbc4dfc-9280-4d22-a8e4-b323e95f35e4@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T193000
 DTEND;TZID=Europe/Copenhagen:20270108T213000
 SUMMARY:Dune: Del 3
@@ -4508,7 +3526,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1425ad5f-93bb-4e8c-a1ac-adfcd2de2406@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T201500
 DTEND;TZID=Europe/Copenhagen:20270108T221500
 SUMMARY:Hvad stiller vi op med far?
@@ -4518,7 +3536,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-de5ccfda-43f8-44bd-a840-cf4f43878c5c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270108T204500
 DTEND;TZID=Europe/Copenhagen:20270108T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -4528,7 +3546,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-499d5b80-0470-4ac3-aabe-7bd14c382df6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T123000
 DTEND;TZID=Europe/Copenhagen:20270109T143000
 SUMMARY:Dune: Del 3
@@ -4538,7 +3556,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-08f3a09c-56be-4cfd-8199-3c6747181281@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T140000
 DTEND;TZID=Europe/Copenhagen:20270109T160000
 SUMMARY:Hvad stiller vi op med far?
@@ -4548,7 +3566,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-3bb03a48-d962-4f42-8a0f-58556307f870@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T143000
 DTEND;TZID=Europe/Copenhagen:20270109T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -4558,7 +3576,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f6b69702-223b-4bb4-9120-ab44b5d3d61d@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T153000
 DTEND;TZID=Europe/Copenhagen:20270109T173000
 SUMMARY:Blue Lock
@@ -4568,7 +3586,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f282c776-3060-419c-88c8-f289cea4be41@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T160000
 DTEND;TZID=Europe/Copenhagen:20270109T180000
 SUMMARY:Dune: Del 3
@@ -4578,7 +3596,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-3d7f0167-dbd4-43e4-8307-f528ec51e33e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T161500
 DTEND;TZID=Europe/Copenhagen:20270109T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -4588,7 +3606,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1e4ec646-af31-4947-a2c7-0e358ae0889b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T164500
 DTEND;TZID=Europe/Copenhagen:20270109T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -4598,7 +3616,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-9e6ce2b6-48f5-4b4a-8fae-1a55eb20f38a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T183000
 DTEND;TZID=Europe/Copenhagen:20270109T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -4608,7 +3626,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-52fb4afb-71c4-412d-bfe8-88f700b5f964@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T190000
 DTEND;TZID=Europe/Copenhagen:20270109T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -4618,7 +3636,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-b101ec62-9fb4-41e3-a9f0-a8cf31ef09c2@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T193000
 DTEND;TZID=Europe/Copenhagen:20270109T213000
 SUMMARY:Dune: Del 3
@@ -4628,7 +3646,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6ddd309e-3734-4080-9540-3a128eb4ecc6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T201500
 DTEND;TZID=Europe/Copenhagen:20270109T221500
 SUMMARY:Hvad stiller vi op med far?
@@ -4638,7 +3656,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-832daa1c-c10e-4d52-b44f-4a6e9cf7292a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270109T204500
 DTEND;TZID=Europe/Copenhagen:20270109T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -4648,7 +3666,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-a2ce428e-4d95-4b51-98d3-3249d6373208@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T123000
 DTEND;TZID=Europe/Copenhagen:20270110T143000
 SUMMARY:Dune: Del 3
@@ -4658,7 +3676,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-60851961-8621-4ff8-8588-c3ef6589cd38@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T140000
 DTEND;TZID=Europe/Copenhagen:20270110T160000
 SUMMARY:Hvad stiller vi op med far?
@@ -4668,7 +3686,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ff85f798-f3ca-4c05-b0d6-629438ac74c7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T143000
 DTEND;TZID=Europe/Copenhagen:20270110T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -4678,7 +3696,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f2eb6680-83b5-4529-bf85-423590e00fe7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T160000
 DTEND;TZID=Europe/Copenhagen:20270110T180000
 SUMMARY:Dune: Del 3
@@ -4688,7 +3706,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d5b846e3-ae0f-4f88-b972-35cd31aa78be@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T161500
 DTEND;TZID=Europe/Copenhagen:20270110T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -4698,7 +3716,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0c63a7ef-48e2-40e9-bfa8-c5065580adb6@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T164500
 DTEND;TZID=Europe/Copenhagen:20270110T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -4708,7 +3726,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-0a130961-859a-4e93-a58f-6dd8cf5ba310@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T183000
 DTEND;TZID=Europe/Copenhagen:20270110T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -4718,7 +3736,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-2fa42e33-84fc-48a2-8c0c-31bd34955d68@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T190000
 DTEND;TZID=Europe/Copenhagen:20270110T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -4728,7 +3746,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d7a118df-b98a-4766-80ed-26ec0acc3738@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T193000
 DTEND;TZID=Europe/Copenhagen:20270110T213000
 SUMMARY:Dune: Del 3
@@ -4738,7 +3756,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-f750d988-cadc-41bf-a494-738392d882cd@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T201500
 DTEND;TZID=Europe/Copenhagen:20270110T221500
 SUMMARY:Hvad stiller vi op med far?
@@ -4748,7 +3766,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-726038e3-e299-492e-95e8-60e8d5b50dca@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270110T204500
 DTEND;TZID=Europe/Copenhagen:20270110T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -4758,7 +3776,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-0cd7b432-4546-4ff9-acd4-44624caa65ff@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T123000
 DTEND;TZID=Europe/Copenhagen:20270111T143000
 SUMMARY:Dune: Del 3
@@ -4768,7 +3786,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-d1ab94cb-a43a-4df0-87f1-34c2d228a833@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T140000
 DTEND;TZID=Europe/Copenhagen:20270111T160000
 SUMMARY:Hvad stiller vi op med far?
@@ -4778,7 +3796,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-bab6262f-975a-48c6-888a-f6550f60cb54@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T143000
 DTEND;TZID=Europe/Copenhagen:20270111T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -4788,7 +3806,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-6bab1e9f-eee2-45c2-b44a-e1736e8586dc@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T160000
 DTEND;TZID=Europe/Copenhagen:20270111T180000
 SUMMARY:Dune: Del 3
@@ -4798,7 +3816,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-6dbe4ac2-2725-4ab3-9dd8-59754ac00d3a@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T161500
 DTEND;TZID=Europe/Copenhagen:20270111T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -4808,7 +3826,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-fe9a0483-b1fa-4687-b24f-b65c626335c3@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T164500
 DTEND;TZID=Europe/Copenhagen:20270111T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -4818,7 +3836,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-ea6cd70b-fb06-4d45-8c3e-ab4e0a33b30e@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T180000
 DTEND;TZID=Europe/Copenhagen:20270111T200000
 SUMMARY:I Play Rocky
@@ -4828,7 +3846,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-b1d45e4a-63ec-4407-8a37-1c357d4008a7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T183000
 DTEND;TZID=Europe/Copenhagen:20270111T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -4838,7 +3856,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c8de84f3-a8e1-4806-94b2-7f13079af307@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T190000
 DTEND;TZID=Europe/Copenhagen:20270111T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -4848,7 +3866,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-1a9a60d0-0d10-46e3-aa2e-562334ab6063@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T193000
 DTEND;TZID=Europe/Copenhagen:20270111T213000
 SUMMARY:Dune: Del 3
@@ -4858,7 +3876,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-fe70585b-390a-49db-aff9-a736c926c352@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T201500
 DTEND;TZID=Europe/Copenhagen:20270111T221500
 SUMMARY:Hvad stiller vi op med far?
@@ -4868,7 +3886,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-67368354-da91-4337-8f31-b9153f022a39@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270111T204500
 DTEND;TZID=Europe/Copenhagen:20270111T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -4878,7 +3896,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c946e699-b55a-4b52-9080-414b7579f1cf@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T123000
 DTEND;TZID=Europe/Copenhagen:20270112T143000
 SUMMARY:Dune: Del 3
@@ -4888,7 +3906,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-3f975e2c-4704-4483-aba4-161855db50bb@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T140000
 DTEND;TZID=Europe/Copenhagen:20270112T160000
 SUMMARY:Hvad stiller vi op med far?
@@ -4898,7 +3916,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-c248dcc3-9088-41d4-87fc-ff421f0c683b@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T143000
 DTEND;TZID=Europe/Copenhagen:20270112T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -4908,7 +3926,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-7862367a-1622-4397-b447-9d118e90cb79@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T160000
 DTEND;TZID=Europe/Copenhagen:20270112T180000
 SUMMARY:Dune: Del 3
@@ -4918,7 +3936,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-3ee907b2-ee77-4df5-885e-f8d3142bc6ef@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T161500
 DTEND;TZID=Europe/Copenhagen:20270112T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -4928,7 +3946,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d5215476-c2cf-4abf-ab8c-d190297c7439@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T164500
 DTEND;TZID=Europe/Copenhagen:20270112T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -4938,7 +3956,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-918bf46d-9354-4a22-bbb2-8faae600dfaa@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T183000
 DTEND;TZID=Europe/Copenhagen:20270112T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -4948,7 +3966,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-642f7209-4028-48bf-919b-7f48ebd1b570@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T190000
 DTEND;TZID=Europe/Copenhagen:20270112T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -4958,7 +3976,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-08c9f138-0af4-4dc0-90ab-4c9ea437eac1@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T193000
 DTEND;TZID=Europe/Copenhagen:20270112T213000
 SUMMARY:Dune: Del 3
@@ -4968,7 +3986,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-55a7ba20-391d-4520-9866-9d14fc813645@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T201500
 DTEND;TZID=Europe/Copenhagen:20270112T221500
 SUMMARY:Hvad stiller vi op med far?
@@ -4978,7 +3996,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-0c4bf971-1a73-4c44-9e83-6a6f8c3a33de@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270112T204500
 DTEND;TZID=Europe/Copenhagen:20270112T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -4988,7 +4006,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-5356968e-2eb5-4bf5-8896-ff1b17a237b2@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T140000
 DTEND;TZID=Europe/Copenhagen:20270113T160000
 SUMMARY:Hvad stiller vi op med far?
@@ -4998,7 +4016,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-d63004d3-4a5a-46e7-9a2e-1d6f204a8811@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T143000
 DTEND;TZID=Europe/Copenhagen:20270113T163000
 SUMMARY:Hvad stiller vi op med far?
@@ -5008,7 +4026,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-f6c16287-5ff0-4e60-90ce-8e42c0363b70@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T161500
 DTEND;TZID=Europe/Copenhagen:20270113T181500
 SUMMARY:Hvad stiller vi op med far?
@@ -5018,7 +4036,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-fc8e8e4a-a18a-40c3-a0c6-06271dc9b757@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T164500
 DTEND;TZID=Europe/Copenhagen:20270113T184500
 SUMMARY:Hvad stiller vi op med far?
@@ -5028,7 +4046,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-97f6d325-14f6-49e0-95e3-d636e2e4b27c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T183000
 DTEND;TZID=Europe/Copenhagen:20270113T203000
 SUMMARY:Hvad stiller vi op med far?
@@ -5038,7 +4056,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-10cc99c2-e89e-4161-befb-0cef75a2aa71@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T190000
 DTEND;TZID=Europe/Copenhagen:20270113T210000
 SUMMARY:Hvad stiller vi op med far?
@@ -5048,7 +4066,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-5c7a3883-dcbc-475b-bf6a-10845d1309a1@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T200000
 DTEND;TZID=Europe/Copenhagen:20270113T220000
 SUMMARY:Hvad stiller vi op med far?
@@ -5058,7 +4076,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-e26f9505-17bf-4fdc-b36d-1e91c2aadc71@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270113T204500
 DTEND;TZID=Europe/Copenhagen:20270113T224500
 SUMMARY:Hvad stiller vi op med far?
@@ -5067,18 +4085,8 @@ CATEGORIES:Film\,Trøjborg
 URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
-UID:nfb-troejborg-f7b3dd8e-03d1-490e-828b-45d5197fb209@aarhus-kalender
-DTSTAMP:20261230T102541Z
-DTSTART;TZID=Europe/Copenhagen:20270115T120000
-DTEND;TZID=Europe/Copenhagen:20270115T140000
-SUMMARY:Avengers: Doomsday
-LOCATION:Trøjborg
-CATEGORIES:Film\,Trøjborg
-URL:https://www.nfbio.dk/biografer/troejborg
-END:VEVENT
-BEGIN:VEVENT
 UID:nfb-troejborg-c2fcd809-e6fa-4a09-966e-4f82a6f40b12@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270115T120000
 DTEND;TZID=Europe/Copenhagen:20270115T140000
 SUMMARY:Hvad stiller vi op med far?
@@ -5087,8 +4095,18 @@ CATEGORIES:Film\,Trøjborg
 URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
+UID:nfb-troejborg-f7b3dd8e-03d1-490e-828b-45d5197fb209@aarhus-kalender
+DTSTAMP:20261231T101348Z
+DTSTART;TZID=Europe/Copenhagen:20270115T120000
+DTEND;TZID=Europe/Copenhagen:20270115T140000
+SUMMARY:Avengers: Doomsday
+LOCATION:Trøjborg
+CATEGORIES:Film\,Trøjborg
+URL:https://www.nfbio.dk/biografer/troejborg
+END:VEVENT
+BEGIN:VEVENT
 UID:nfb-troejborg-1d3a8524-9c22-42f9-afc8-784c38a6857c@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270115T120000
 DTEND;TZID=Europe/Copenhagen:20270115T140000
 SUMMARY:Fjord
@@ -5098,7 +4116,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879477@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270118T090000
 DTEND;TZID=Europe/Copenhagen:20270118T101500
 SUMMARY:Små væsner\, store eventyr
@@ -5108,7 +4126,7 @@ URL:https://dokk1.dk/det-sker/smaa-vaesner-store-eventyr-0
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879218@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270118T120000
 DTEND;TZID=Europe/Copenhagen:20270118T134500
 SUMMARY:A Fox Under a Pink Moon
@@ -5118,7 +4136,7 @@ URL:https://dokk1.dk/det-sker/fox-under-pink-moon-0
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-8431ef5b-9496-4187-b4a4-1eee9a3bc3d7@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270131T200000
 DTEND;TZID=Europe/Copenhagen:20270131T220000
 SUMMARY:Kvinde Ukendt
@@ -5128,7 +4146,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879520@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270207T140000
 DTEND;TZID=Europe/Copenhagen:20270207T155000
 SUMMARY:Søndagsfilm
@@ -5138,7 +4156,7 @@ URL:https://dokk1.dk/det-sker/soendagsfilm-16
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879521@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270307T140000
 DTEND;TZID=Europe/Copenhagen:20270307T155000
 SUMMARY:Søndagsfilm
@@ -5148,7 +4166,7 @@ URL:https://dokk1.dk/det-sker/soendagsfilm-17
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-aarhus-bio-8b13509e-e741-45eb-9fbc-d81853b5f931@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270309T190000
 DTEND;TZID=Europe/Copenhagen:20270309T210000
 SUMMARY:Oplev Tankelæsning Live - Malthe Brag
@@ -5158,7 +4176,7 @@ URL:https://www.nfbio.dk/biografer/aarhus-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879517@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270404T140000
 DTEND;TZID=Europe/Copenhagen:20270404T155000
 SUMMARY:Søndagsfilm
@@ -5168,7 +4186,7 @@ URL:https://dokk1.dk/det-sker/soendagsfilm-13
 END:VEVENT
 BEGIN:VEVENT
 UID:nfb-troejborg-3fd9c750-0ed3-4f45-8b39-910ce0f8b421@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270428T170000
 DTEND;TZID=Europe/Copenhagen:20270428T190000
 SUMMARY:Autisme-mor. Superhelt & Supertræt
@@ -5178,7 +4196,7 @@ URL:https://www.nfbio.dk/biografer/troejborg
 END:VEVENT
 BEGIN:VEVENT
 UID:dokk1-2879518@aarhus-kalender
-DTSTAMP:20261230T102541Z
+DTSTAMP:20261231T101348Z
 DTSTART;TZID=Europe/Copenhagen:20270502T140000
 DTEND;TZID=Europe/Copenhagen:20270502T155000
 SUMMARY:Søndagsfilm
